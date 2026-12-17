@@ -1,0 +1,6 @@
+name = "r124"
+version = "0.1.0"
+defaultTargets = ["R124"]
+
+[[lean_lib]]
+name = "R124"

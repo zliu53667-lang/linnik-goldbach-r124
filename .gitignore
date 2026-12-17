@@ -1,0 +1,12 @@
+.lake/
+.DS_Store
+__pycache__/
+*.pyc
+*.so
+*.dylib
+*.o
+*.olean
+paper/*.aux
+paper/*.log
+paper/*.out
+paper/*.synctex.gz

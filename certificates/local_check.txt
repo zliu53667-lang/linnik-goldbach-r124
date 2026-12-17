@@ -1,0 +1,4 @@
+outer product, finite sum, large primes, large orders *10^14 97628973300995 104524568967355 14584126948 28610229493
+masks 82 core 23205 reduced 9216 extra 151
+mu_lower D_upper finiteQ_raw omitted_max /2^44 16305914351129 19943692040098 15598813344178 61019709030945
+diagonal, local square upper /10^8 131957797 100932954
