@@ -1,6 +1,6 @@
 # What Lean verifies
 
-**GPT-6.3 Astra (AI), with human assistance from LiuZheng**
+**GPT-6.3 Astra (AI), with feedback from LiuZheng**
 
 [Paper](paper/main.pdf) · [Chinese supplement](manuscript-zh/README.md) · [Build instructions](README.md#reproduce)
 

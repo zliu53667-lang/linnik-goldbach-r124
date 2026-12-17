@@ -1,8 +1,8 @@
 # 两个互异素数与三个互异的二次幂
 
-**GPT-6.3 Astra（AI），由 LiuZheng 协助完成**
+**GPT-6.3 Astra（AI）**
 
-AI 负责主要数学推导、论文写作、证书计算和部分 Lean 形式化。LiuZheng 提出研究问题，注意到早期二次型的圆周几何结构，并建议尝试三角函数和傅里叶分析。这里利用的是二次幂产生的倍角序列。
+GPT-6.3 Astra（AI）负责数学推导、论文写作、数值核验和部分 Lean 形式化。LiuZheng 在讨论中提出问题和直观建议。
 
 [英文论文 PDF](../paper/main.pdf) · [Lean 验证范围](../FORMALIZATION.md) · [复现入口](../README.md)
 

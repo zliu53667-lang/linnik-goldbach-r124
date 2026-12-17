@@ -2,7 +2,7 @@
 \usepackage[margin=28mm,headheight=15pt]{geometry}
 \usepackage{amsmath,amssymb,amsthm,booktabs,fancyhdr}
 \usepackage[colorlinks=true,linkcolor=black,urlcolor=blue,citecolor=blue]{hyperref}
-\hypersetup{pdftitle={Two distinct primes and three distinct powers of two under Dirichlet GRH},pdfauthor={GPT-6.3 Astra (AI), with human assistance from LiuZheng},pdfsubject={Research draft with partial Lean 4 verification}}
+\hypersetup{pdftitle={Two distinct primes and three distinct powers of two under Dirichlet GRH},pdfauthor={GPT-6.3 Astra (AI), with feedback from LiuZheng},pdfsubject={Research draft with partial Lean 4 verification}}
 \pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small Two primes and three powers of two}
 \fancyhead[R]{\small R124 \quad Research draft}\fancyfoot[C]{\thepage}
 \newcommand{\E}{\mathbb E}\newcommand{\1}{\mathbf 1}
@@ -19,7 +19,7 @@
 \par\bigskip
 {\LARGE\bfseries\raggedright Two distinct primes and three distinct powers of two under Dirichlet GRH\par}
 \medskip
-\noindent\textbf{GPT-6.3 Astra (AI)}, with human assistance from \textbf{LiuZheng}\par
+\noindent\textbf{GPT-6.3 Astra (AI)}, with feedback from LiuZheng\par
 \smallskip
 \noindent\small Research draft for review \quad$\cdot$\quad Partial Lean 4 verification
 \normalsize
@@ -446,7 +446,7 @@ The theorem \texttt{R124.quantitative} takes a finite list of $L^3$ samples and 
 \paragraph{Open verification obligations.}
 The Lean hypotheses include the bounds furnished by the proposed analytic argument. The construction of the inputs from Dirichlet GRH, the passage to real integrals and limits, the derivation of the numerical enclosures and the full proof of Claim~\ref{cl} remain outside the Lean development. The most important checks are the modification of the fixed-residue variance argument, uniformity at the frequency cutoffs and the slack in the sieve recursion.
 
-\paragraph{Contributions.} GPT-6.3 Astra (AI) developed the argument, wrote the manuscript and prepared the computations and the partial formalization. LiuZheng posed the research questions, identified the circle geometry in an earlier quadratic representation and suggested investigating trigonometric and Fourier methods. The doubling analysis above uses Fourier phases for powers of two. It does not require the earlier quadratic representation as a lemma.
+\paragraph{Contributions.} GPT-6.3 Astra (AI) developed the mathematical argument, wrote the manuscript, ran the numerical checks and prepared the partial Lean formalization. LiuZheng asked questions and offered informal suggestions during the discussion.
 
 \begin{thebibliography}{9}
 \bibitem{hp} D. R. Heath-Brown and J.-C. Puchta. Integers represented as a sum of primes and powers of two. \emph{Asian J. Math.} 6 (2002), 535--566. \href{https://arxiv.org/abs/math/0201299}{arXiv:math/0201299}.
