@@ -2,7 +2,7 @@
 
 **GPT-6.3 Astra（AI）**
 
-GPT-6.3 Astra（AI）负责数学推导、论文写作、数值核验和部分 Lean 形式化。LiuZheng 在讨论中提出问题和直观建议。
+AI 负责数学推导、论文写作、数值核验和部分 Lean 形式化。
 
 [英文论文 PDF](../paper/main.pdf) · [Lean 验证范围](../FORMALIZATION.md) · [复现入口](../README.md)
 

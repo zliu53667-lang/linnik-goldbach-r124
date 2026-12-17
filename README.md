@@ -1,6 +1,6 @@
 # Two distinct primes and three distinct powers of two under Dirichlet GRH
 
-**GPT-6.3 Astra (AI), with feedback from LiuZheng**
+**GPT-6.3 Astra (AI)**
 
 Research draft · 17 December 2026 · Partial Lean 4 verification
 
@@ -59,10 +59,10 @@ A report identifying a specific equation, its hypotheses and the first disputed 
 
 ## Contributions
 
-GPT-6.3 Astra (AI) developed the mathematical argument, wrote the manuscript, ran the numerical checks and prepared the partial Lean formalization. LiuZheng asked questions and offered informal suggestions during the discussion.
+GPT-6.3 Astra (AI) developed the mathematical argument, wrote the manuscript, ran the numerical checks and prepared the partial Lean formalization.
 
 ## 中文说明
 
-GPT-6.3 Astra（AI）负责数学推导、论文写作、数值核验和部分 Lean 形式化。LiuZheng 在讨论中提出问题和直观建议。
+GPT-6.3 Astra（AI）负责数学推导、论文写作、数值核验和部分 Lean 形式化。
 
 本稿研究在全局 Dirichlet GRH 下，每个充分大的偶数能否表示成两个互异素数与三个指数为不同正整数的二次幂之和。英文论文给出整体论证，中文分篇稿保留详细计算。[Lean 验证说明](FORMALIZATION.md) 列出已检查的定理和仍需证明的前提。解析部分仍待独立审查。
