@@ -1,0 +1,3514 @@
+{
+  "archive_sha256": "2b1469aecc372f5a1a7ab1529becbfd2620f7d9207028bb7cf1570cf5f85c492",
+  "submission_source_sha256": "bbc72d34deb0e323821d2d0fa48f136044651ca2e96040bd828924ecf5b0923d",
+  "task": "L-goldbach-linnik-three-unconditional",
+  "verified_statement": "∃ N₀ : ℕ, ∀ N : ℕ, N₀ ≤ N → Even N → ∃ p q : ℕ, Nat.Prime p ∧ Nat.Prime q ∧ ∃ a : Fin 3 → ℕ, N = p + q + ∑ i : Fin 3, 2 ^ (a i + 1)",
+  "statement_sha256": "7539c2f9e6d227889e63f3c6e5c34db112cd56d425f5f824c3a2a5fab77bf476",
+  "repo": "6d7dc04b174b805041b200b9a9facbb46e4c3c9c",
+  "toolchain": "Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "locked_revisions": {
+    "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+    "plausible": "054b228ce0ac61d767c6e71ba73a24728f191b72",
+    "LeanSearchClient": "4fb58e749ef3fc0395fe274f6cab70c2ea85f1c9",
+    "importGraph": "8370c640afcd1cc3fb1cb9bf1560cc66eafee5e0",
+    "proofwidgets": "2f0f3520daeac2d9310ff25b7a877a0e5cdaa203",
+    "aesop": "66ff77cf0c4c898799e4b94d14db55f7a02d0c5a",
+    "Qq": "ff055a2fcc835935e0ae607339b455a5f5896b4b",
+    "batteries": "b4b25a3886a16daacaf6615c2eea7170a6e8f458",
+    "Cli": "50810f72af7618bee62fe9800dc26e806c188703"
+  },
+  "community_imports": {
+    "Conjectures.Cuts.Taskba08eb3c3998330911d98843": "93e7d48b38a3e8b847a3d885bea7f2773bee5b02f05396d79076bb383e963657",
+    "Conjectures.Cuts.Taske724d7d203de1af512de02c5": "a104ea01f3c8752a1891e3bd872629f4d30ddd895771c3f95a1feb965522d541",
+    "Conjectures.EmberEdisonNumberTheory.BuchstabK2Ray.BuchstabSwitchingK2.External.LargeSieve.AdditiveLargeSieve": "2aba7d75cc3b7c3e7f4a2ecd7f1957dbf704b05ca65e545cdb78311ed4eb3c37",
+    "Conjectures.Goldbach.BettinChandee2018TrilinearKloostermanFractions.Common": "ad7d5016604c7b60ef36eec1eac658287b87f7f90a832f630e5912cd0c36f1bb",
+    "Conjectures.Goldbach.BettinChandee2018TrilinearKloostermanFractions.IncompleteKloosterman": "c88dca401d42d956c2fd8666fb7907a0456275d42bc986e2123fe8972ebda5c0",
+    "Conjectures.Goldbach.CentralSieveUpper": "7487dad329408522551ae4636d32541bd303fd9a9173f28946ac58ffd3c28f06",
+    "Conjectures.Goldbach.Dyadic2kLitHighModulusGhClosure.Part001": "c230b73cb8abb5f79f0245e7101cc35c9e0e23e7ced868c376c3813d978472f6",
+    "Conjectures.Goldbach.Dyadic2kLitHighModulusGhClosure.Part002": "f2f66ab835fb4c0e1a2f7bd5db290f9df6407aa09a3c84d34aa9383a0d578bf4",
+    "Conjectures.Goldbach.Dyadic2kLitHighModulusGhClosure.Part003": "9b83713e825fe840f6cc4da8fc37757e4e89bba524fe15c4bfaf14d053ea8530",
+    "Conjectures.Goldbach.Dyadic2kLitHighModulusGhClosure.Part004": "4fea3ad2f04054cb25294689aa57cbe52716269863cdfcb1f4b41361ce8c3507",
+    "Conjectures.Goldbach.Dyadic2kLitHighModulusGhClosure.Part005": "8d571915db532bf4bb766da0c3b3838d55c6bccae823d486555525c6ef9eadf4",
+    "Conjectures.Goldbach.Dyadic2kLitHighModulusGhClosure.Part006": "50b9f5323425be1f5a54b6a4ade0d99d9da4d65bffebba9ddfcf07e1eced5463",
+    "Conjectures.Goldbach.Dyadic2kLitHighModulusGhClosure.Part007": "bfb5b36990020714473762199c908281711a66a1dec0e4daade17ca64f53e39a",
+    "Conjectures.Goldbach.Dyadic2kLitHighModulusGhClosure.Part008": "faa6cb387174d9ba437da4a5018cfd6c32233c41cc619fe219995d7f65bee6d5",
+    "Conjectures.Goldbach.Dyadic2kLitHighModulusGhClosure.Part009": "c97f5b1cc5d42fded1d74fc1bb9bb1bec0961a536181fa88c6b12db5369cb720",
+    "Conjectures.Goldbach.Dyadic2kLitHighModulusGhClosure.Part010": "66dda442a8e1d2b0b0f33e09ece6393d89997721ec9e20204abb6986d094a1fd",
+    "Conjectures.Goldbach.Dyadic2kLitHighModulusGhClosure.Part011": "d87f0a70fe4122c5aa4b0068a4ccfd1f7466458cb8cc30954526969c2c8cd95a",
+    "Conjectures.Goldbach.Dyadic2kLitHighModulusGhClosure.Part012": "dea8fc96f6a2ccd8cf194c16b8cfacf45af6f86b49e1352151f37c3ea6abede0",
+    "Conjectures.Goldbach.Dyadic2kLitHighModulusGhClosure.Part013": "6a010f2e5efd22361905713286000d832a184e94326098706196c85ebc0f5867",
+    "Conjectures.Goldbach.Dyadic2kLitHighModulusGhClosure.Part014": "e9de5153b220172501a06392369da6aca669d3bf0bcae6cc0fef52c54f4eb2f4",
+    "Conjectures.Goldbach.Dyadic2kLitHighModulusGhClosure.Part015": "6c5908e9c9550955c375284cb3e658d29c93106e9aee349ac597e3bd57df4558",
+    "Conjectures.Goldbach.Dyadic2kLitHighModulusGhClosure.Part016": "72b27292ab5c534651dc14ff9251a5bb80b473edd228903977582b7dec10a945",
+    "Conjectures.Goldbach.Dyadic2kLitHighModulusGhClosure.Part017": "de278249622ee167646470507b7f237ae9badffdde4a9d6dd42043dcc6929b91",
+    "Conjectures.Goldbach.Dyadic2kLitHighModulusGhClosure.Part018": "d327fdc898503f55ba55c341138a0f2114b534c6b258d09efc73b748462235a3",
+    "Conjectures.Goldbach.Dyadic2kLitHighModulusGhClosure.Part019": "2d45bd7c8948a8646315f8905f77a9406db49d4e0974b59d22db6feba30d7420",
+    "Conjectures.Goldbach.Dyadic2kLitHighModulusGhClosure.Part020": "e3d46cf017a3122863f1ba39551043dc786120fb105e0798c7d25394bd01b294",
+    "Conjectures.Goldbach.Dyadic2kLitHighModulusGhClosure.Part021": "7b89fbacd3c554b6cec25e51acc92c76eb014dfb7b6cedc0345404817065739e",
+    "Conjectures.Goldbach.Dyadic2kLitHighModulusGhClosure.Part022": "64d407f15861b23c8ccf83cf593c5ef1de53ee975a03c968427fb750e8d26bdb",
+    "Conjectures.Goldbach.Dyadic2kLitHighModulusGhClosure.Part023": "e63b1fc36b5d43c8adc77c37b66d592c7720e8f62207147558635b1d6646506f",
+    "Conjectures.Goldbach.Dyadic2kLitHighModulusGhClosure.Part024": "008ae2f75534aa5654a2f0bdc9213778141c542dfa1d59275589b7ca5f1d872e",
+    "Conjectures.Goldbach.Dyadic2kLitHighModulusGhClosure.Part025": "419a2367a9d2cec71d38ad87f731b9d5a707225d9f6bb93a4a4700b893ac51be",
+    "Conjectures.Goldbach.Dyadic2kLitHighModulusGhClosure.Part026": "8917bf57a1137a60c4df6948d14d5f7bf3f5ec34f35e97faedad8650bc21a696",
+    "Conjectures.Goldbach.Dyadic2kLitHighModulusGhClosure.Part027": "c07cfeda47aa6aaff348b8615d78cb458d48293ad3acb627202f018a0484bcc4",
+    "Conjectures.Goldbach.Dyadic2kLitHighModulusGhClosure.Part028": "4d5f53fbdbee3cc7db79f5031c16cc25810672d27ae7660a22300f0a07e66a93",
+    "Conjectures.Goldbach.Dyadic2kLitHighModulusGhClosure.Part029": "1d19a29ee914ce30cf4cce40ed463252eb93cc151c7efeb40cb0d1f61af8cc5e",
+    "Conjectures.Goldbach.Dyadic2kLitHighModulusGhClosure.Part030": "8273f1b4453ef24d55db48b1aa12b1a4131e2f444b2e652f28052342c6996344",
+    "Conjectures.Goldbach.Dyadic2kLitHighModulusGhClosure.Part031": "453a5e52fbba679d611b4e2e01b5b1cfc8323c21401b991121d6758d0fe7d1c4",
+    "Conjectures.Goldbach.Dyadic2kLitHighModulusGhClosure.Part032": "44f7b5390504254ece7c207cdb808107b831959dc2a8de1833ccbe3c0b4aa78c",
+    "Conjectures.Goldbach.Dyadic2kLitHighModulusGhClosure.Part033": "fcd0168c7e4c51706ec42af1d7a9219a45fe9b47166df83de87d56c855d14a6f",
+    "Conjectures.Goldbach.Dyadic2kLitHighModulusGhClosure.Part034": "a46d2b51e06a2ce536ac6dc5a447f1a6418d34fc0597c698ccad9b53d9df996a",
+    "Conjectures.Goldbach.Dyadic2kLitHighModulusGhClosure.Part035": "b7f5cf0ef4e212aebdacaff5f1b19a103314d8b3a40a52719cfa36c4cfb1c981",
+    "Conjectures.Goldbach.Dyadic2kLitHighModulusGhClosure.Part036": "8e49abf87127fcae7ce5dda67a463deca61d02f8fa53c32a7a9003a2f92f1865",
+    "Conjectures.Goldbach.Dyadic2kLitHighModulusGhClosure.Part037": "8cade96df941caf53f66d75e4ad395c00667e9ef767ab20f3ec3225ee0f84b50",
+    "Conjectures.Goldbach.Dyadic2kLitHighModulusGhClosure.Part038": "ab5084aad88fb1e17d80397e15d5fd5d6ae552ff78aa5c92a317bb3010e4db2a",
+    "Conjectures.Goldbach.Dyadic2kLitHighModulusGhClosure.Part039": "5b68c79007171d790579fbeda6cc1f2da5c9ed5c56f831ab40ee2b9cb2ca8732",
+    "Conjectures.Goldbach.Dyadic2kLitHighModulusGhClosure.Part040": "2abc47411c9a1d9513064f5b8ab79ba37876d595d9126b9202f222b0050f8ce6",
+    "Conjectures.Goldbach.Dyadic2kLitHighModulusGhClosure.Part041": "d208fee3ba0f79ddf3d4b7581f31ff79a80d7ab799f5e2e6e233a37839f31844",
+    "Conjectures.Goldbach.Dyadic2kLitHighModulusGhClosure.Part042": "0ec36592dc5ad16ed0e173a39e455fa2fd75226fc9d081ebf6d9685041ad63ba",
+    "Conjectures.Goldbach.Dyadic2kLitHighModulusGhClosure.Part043": "2e171f090081e4513503137ead71d2a1e26140a2ddae92c98186aefc51669c02",
+    "Conjectures.Goldbach.Dyadic2kLitHighModulusGhClosure.Part044": "e1c6e84b53bac69a4501b5be8165c12be9f89d2258382c92dc0d89377157d8b2",
+    "Conjectures.Goldbach.Dyadic2kLitHighModulusGhClosure.Part045": "7c629d931d13c4cd02e458296a882632ccd05050ba7ef8a909ab89255f90a53d",
+    "Conjectures.Goldbach.Dyadic2kLitHighModulusGhClosure.Part046": "64eb62d50b4067bab17a02e5af5365c3960af613e426c66347de57f6555ce128",
+    "Conjectures.Goldbach.Dyadic2kLitHighModulusGhClosure.Part047": "b88e56274aa0b1a750260ff14c98ac38332f1060919e89f391b610a36cd03b1f",
+    "Conjectures.Goldbach.Dyadic2kLitHighModulusGhClosure.Part048": "90add2be00c9174244dcbf0649fe2c3672e990c73129bbb265e2d5d2c42573a1",
+    "Conjectures.Goldbach.Dyadic2kLitHighModulusGhClosure.Part049": "e8b0c34cf393e19550e4606893264f5de359f0c87500548a79edbab9169c619a",
+    "Conjectures.Goldbach.Dyadic2kLitHighModulusGhClosure.Part050": "42f1322db534320bd1692ae340167cc9e4289263b4ad0e7673c9312580d19aa1",
+    "Conjectures.Goldbach.Dyadic2kLitHighModulusGhClosure.Part051": "9eef61de23682d6fb27711a655c2632fd56240abf293f00438224bd1bc762c85",
+    "Conjectures.Goldbach.Dyadic2kLitHighModulusGhClosure.Part052": "12fb5610fb80bfe2694b370d58951089844103ecb19922dcec58355820045553",
+    "Conjectures.Goldbach.Dyadic2kLitHighModulusGhClosure.Part053": "70ba01a8373b2c54a765c9b0a6e16c691d7e7d34ca290b5cfe16d4d59e7b4752",
+    "Conjectures.Goldbach.Dyadic2kLitHighModulusGhClosure.Part054": "d431b07c47fe8435ce714b1f951fbe45a5d530eac45928b0086fcad66bad469f",
+    "Conjectures.Goldbach.Dyadic2kLitHighModulusGhClosure.Part055": "8479d5e8015b9d11a78f3aabb74115a045855825ad32ccfadca6a5d9a1ef726c",
+    "Conjectures.Goldbach.Dyadic2kLitRiNarrowStripSieve.RI.BrunBlocks": "c0f98d84dc60c9a7fdd9dd2f2bdb6776dfd646ac75f45c8d52d0ee81fda790d7",
+    "Conjectures.Goldbach.Dyadic2kLitRiNarrowStripSieve.RI.NarrowStripReduction": "3834496a35eb1f3c780afd19ad276250048c6d235e77a6b0f3edfa02b2eb1bb8",
+    "Conjectures.Goldbach.Dyadic2kLitRiNarrowStripSieve.RI.NumericalMargin": "2ee882dff4fc1b3a2b76026715d98f4596d547721fe26e87735f32cb3b02268e",
+    "Conjectures.Goldbach.Dyadic2kLitRiNarrowStripSieve.RI.RealBoxDecomposition": "8429800eae23ea523b4c57241e468be68fee9f97592db04c3c50c4218c5c909e",
+    "Conjectures.Goldbach.Dyadic2kLitRiNarrowStripSieve.RI.SupportLevels": "9f8f1fc8d334b5f17d6497d3d007b117db5d5c43e116fb631f74add68b3db2a0",
+    "Conjectures.Goldbach.Dyadic2kLitRiNarrowStripSieve.RI.TotientDensity": "da8a33d76aa4f9a6da407b07886770b4342422cb5ec69c9ee400fbb0f902df8f",
+    "Conjectures.Goldbach.Dyadic2kLitRiNarrowStripSieve.RI.VectorSieve": "5409d43785b98ff7810bf9c358b843cb8e25e63b1e6c24e11548f447be82fd4e",
+    "Conjectures.Goldbach.EstermannAlmostAllPolylog": "75f5a5116112cba5344220d099f497e66618df419ead6ba0b26f6369e2fe9a22",
+    "Conjectures.Goldbach.FareyCubeSqrtDensityRatio": "fe26a3a39cb3f69382c1261ac6bd08c7e674f78d3f02bced2017b29bb061d321",
+    "Conjectures.Goldbach.FouvryRadziwill2022CompositeModuliUnbalancedConvolutions.Defs": "38f86e4da2bff1b68c17b3bb78cd3c9cf0593fb22cd7180304cba6d0056cb473",
+    "Conjectures.Goldbach.FouvryRadziwill2022CompositeModuliUnbalancedConvolutions.LandreauShiu": "b803c2d3ae282a0a21a7355f722a8e96efd13dd28169194f061b15d0d5d553a9",
+    "Conjectures.Goldbach.FouvryRadziwill2022PrimeModuliUnbalancedConvolutions.Defs": "df61e8ef3b3501d5cf8ec97da8a7a260cf64316eebf420966c8bbfb112c4695e",
+    "Conjectures.Goldbach.FouvryRadziwill2022PrimeModuliUnbalancedConvolutions.DivisorMoments": "f23821871ff685293f364750ff76cb4780c5cf68895df3ff5137709f73db69e3",
+    "Conjectures.Goldbach.GrhProgressionError": "c068ac8761ef5ef9c7fe3111830f3956f806bf88445924acbc7dcb0fb900e7c5",
+    "Conjectures.Goldbach.Lichtman2023MovingResidueTwf153over256.MrDefs": "b490afea2087645b89f982da1433cd6ac75e2652144f90ebbd22d3fb29f6c40a",
+    "Conjectures.Goldbach.Lichtman2023MovingResidueTwf153over256.MrDualPacketCut": "7f80aef3b1524a04806e138148392e78744a2c458dbf5c1f7f79e90c7972a517",
+    "Conjectures.Goldbach.Lichtman2023MovingResidueTwf153over256.MrGeoBound": "e52f33a74a07e11ae22360bf79866f1af6aabc57e530cb6175781c8d768e8355",
+    "Conjectures.Goldbach.Lichtman2023MovingResidueTwf153over256.MrGeoDefs": "9d9e22a7cee82d19ce4126f9c5949161f3e4d3845f385abdea6b13d4d7126b10",
+    "Conjectures.Goldbach.Lichtman2023MovingResidueTwf153over256.MrGeoDiagonal": "e0043ec544bf33349ef61dd3998cba3ff00e74f398d7bbd0b77ef23ca7e9ba53",
+    "Conjectures.Goldbach.Lichtman2023MovingResidueTwf153over256.MrGeoKernel": "99eff0b328ca80adfce6d432da65d8e66f3b8d12e220684e7b21d80e4d239b86",
+    "Conjectures.Goldbach.Lichtman2023MovingResidueTwf153over256.MrGeoRating": "39dabeb61acf2000258a4b2d3f4e922af708de6c944b36fefafec5943ef4f02a",
+    "Conjectures.Goldbach.Lichtman2023MovingResidueTwf153over256.MrGeoResolution": "3d0427319fb99ead351c6ca486bbb20e7e741f0c83687efd4329e1d763ea4cd0",
+    "Conjectures.Goldbach.Lichtman2023MovingResidueTwf153over256.MrGeoResolved": "c1c787b83d2f9bd2de30a9daf12a99c07c05f97f4d8c3c0de216546c71f0d0e8",
+    "Conjectures.Goldbach.Lichtman2023MovingResidueTwf153over256.MrGeoSingle": "2a943d11a8d5d99e3868b3991874a0036bb45361b08e6a6bb0f32dbb306ccd72",
+    "Conjectures.Goldbach.Lichtman2023MovingResidueTwf153over256.MrJOrth": "6683afc2f45014b0bbfd32653221274b4517e17dac898144b32cb3da2af79d6d",
+    "Conjectures.Goldbach.Lichtman2023MovingResidueTwf153over256.MrMixArray": "1fe72ca24b02ae87a5832aeb81fa0664ffc6f3969c4d8a2c2441ec5ac8862103",
+    "Conjectures.Goldbach.Lichtman2023MovingResidueTwf153over256.MrProfileArray": "a809d66e8b5521eca4b07382571001b78a201dada237cc2aac68a6ae2dc7d134",
+    "Conjectures.Goldbach.Lichtman2023MovingResidueTwf153over256.MrProfileBlock": "dbea67ba095f6e28e69b63a756aa1870d582fa6337d2684090af51088b3ba361",
+    "Conjectures.Goldbach.Lichtman2023MovingResidueTwf153over256.MrProfileBlockDefs": "03f9990bddb30d259006e0714f0f84d67af14607c39ada73aa076ac58dbdd188",
+    "Conjectures.Goldbach.Lichtman2023MovingResidueTwf153over256.MrProfileFinish": "6c8b9504be7fa82757f22c77c94b739d330856b90647971936a722c291e4543b",
+    "Conjectures.Goldbach.Lichtman2023MovingResidueTwf153over256.MrProfileReg": "044282268dbd599019843b40b22b7dfc6928282640d62ca84acc44b086f446aa",
+    "Conjectures.Goldbach.Lichtman2023MovingResidueTwf153over256.MrProfileScaleDefs": "0ec8230d2c2dbc4e39c597dad8f2836cbe953d232613ae371578afb2094368c7",
+    "Conjectures.Goldbach.Lichtman2023MovingResidueTwf153over256.MrProfileSigned": "19e8efa6054adb37a2c90de86559f1671606daae5553ca09ee51ca0b4e11a730",
+    "Conjectures.Goldbach.Lichtman2023MovingResidueTwf153over256.MrProfileTransfer": "7d7c7c3debfc67d1211dbf2906445dc92d31a7bbe26e73ee37d7ec092f6501d2",
+    "Conjectures.Goldbach.Lichtman2023MovingResidueTwf153over256.MrSecondExpense": "3a8b52141c1b6f3a0357e2a7b56dfb4aa5ad9f24b8a24441516abd1281e196b8",
+    "Conjectures.Goldbach.Lichtman2023MovingResidueTwf153over256.MrSecondSampleBound": "c495f7f4d8bd37b713e33402fdeece42b7424836cbfb6a0f19c0d1f2d9926189",
+    "Conjectures.Goldbach.Lichtman2023MovingResidueTwf153over256.MrSelAbel": "213bf0ddd3b06dda87e8e9086a4ef60e26c53772e81f4be9ce3b2c6e5285f00d",
+    "Conjectures.Goldbach.Lichtman2023MovingResidueTwf153over256.MrSelBound": "5ab2aef38ab9771a907c639e23ac8152b2d89d2fc37e2b0ce7f3713042f5cf83",
+    "Conjectures.Goldbach.Lichtman2023MovingResidueTwf153over256.MrSelDefs": "4eee28f72585fd0cd7bfe101972226f5125ddcd6620b9b91f2d3e957d8fdc002",
+    "Conjectures.Goldbach.Lichtman2023MovingResidueTwf153over256.MrSelDyad": "3ec27b6fe08fd5bd2504b16f2bdb307b756b8ac65e384ca4e15ac79d633f3f10",
+    "Conjectures.Goldbach.Lichtman2023MovingResidueTwf153over256.MrSelDyadBound": "2fa1d83c239e1efcf57b9b1a1693708ff2ed187429bf74f67b56773a0dec650d",
+    "Conjectures.Goldbach.Lichtman2023MovingResidueTwf153over256.MrSelDyadDefs": "15dab9ad9121ba1e5a61784230f2606e56e4783928b8051bb7cf59f51b1d025d",
+    "Conjectures.Goldbach.Lichtman2023MovingResidueTwf153over256.MrSelDyadScale": "7d7d4eaf6b9ca544b1ae4f0d8d4ddb28e96590e3523abe1b91d5b171d568bf87",
+    "Conjectures.Goldbach.Lichtman2023MovingResidueTwf153over256.MrSeparateIntegral": "ef50a48a94a4c7bf2d64f83685392e3030929d9e662d277fd77cb9a6e3dcfd55",
+    "Conjectures.Goldbach.Lichtman2023MovingResidueTwf153over256.MrSrcArtinBand": "123d0bb059d2b08242c3e76ec5da044f2cef24e5eb9086eaed7ed03b609c039e",
+    "Conjectures.Goldbach.Lichtman2023MovingResidueTwf153over256.MrSrcArtinExc": "753b2e95867cd603b541df76ce635c98f5c6f24940da38e9dd29ad6f1c5f1b7e",
+    "Conjectures.Goldbach.Lichtman2023MovingResidueTwf153over256.MrSrcArtinSpectrum": "8f1e7d8e1782983e727d3555abd2d7d43a119f364093c0b5e618de10f5297394",
+    "Conjectures.Goldbach.Lichtman2023MovingResidueTwf153over256.MrSrcHBSpectral": "1d795d1179abd1f0375c039b30304f752d180eb35243f8d9daecb1f619ebd001",
+    "Conjectures.Goldbach.Lichtman2023MovingResidueTwf153over256.MrSrcHBSpectralBound": "7f7615b49b212577b1238a270a0aace27f531bf924386f96cb32b0b514124667",
+    "Conjectures.Goldbach.Lichtman2023MovingResidueTwf153over256.MrSrcHBSpectralBox": "0687b77b5f2149253de529cf6ee40941d340ad8c6b8cab9e32c86884c23e1a6e",
+    "Conjectures.Goldbach.Lichtman2023MovingResidueTwf153over256.MrTailDefs": "d4b8676e56e55c4490074a753abf9e99c083d41e8f41ececb33d0c01965c4935",
+    "Conjectures.Goldbach.Lichtman2023MovingResidueTwf153over256.MrTailMoment": "2611221d32c98996853e54849575b49c0cb9ccc209b385a87202025a880eabf5",
+    "Conjectures.Goldbach.PortWangSieveS1BaseCountLowerPremise.Allocation": "6d0c74807a9d59f36cd08a144ecd0964e48e3b7e0f41c579b912faa3ccab46be",
+    "Conjectures.Goldbach.PortWangSieveS1BaseCountLowerPremise.ArithmeticSums": "15fac3968f4286c05a401313058e4759ca010e3ae6be49b3c32ee2d839d8fbba",
+    "Conjectures.Goldbach.PortWangSieveS1BaseCountLowerPremise.Coordinates": "0021a2090c5216acf594460891a026c8c5719551cef5cd37a43251de90875054",
+    "Conjectures.Goldbach.PortWangSieveS1BaseCountLowerPremise.Density": "59833bbb5ed68158620af48738ab454b040939060a53f774f548c4ef5b33ad60",
+    "Conjectures.Goldbach.PortWangSieveS1BaseCountLowerPremise.Expansion": "5725e39ad822dd4ce5eaf144e78d1e7285374786111698152b57b262cc3d3450",
+    "Conjectures.Goldbach.PortWangSieveS1BaseCountLowerPremise.Geometry": "15ea5cd6df5dd0d34020f29d70646d0b3732cafdb6980791e256e481b0ddcb13",
+    "Conjectures.Goldbach.PortWangSieveS1BaseCountLowerPremise.Integrals": "c2b4e23b4c0ed2e904ce343001b1d1e06e17f48405c37b9bcf7d3588f60218a5",
+    "Conjectures.Goldbach.PortWangSieveS1BaseCountLowerPremise.LongFactors": "e803312247c910afba2383341de38a7dbbc20cb1523d77e311ead787a28a5938",
+    "Conjectures.Goldbach.PortWangSieveS1BaseCountLowerPremise.MainTerm": "1c029427678a89c1978925a997c3dd29128bcf645eac1d7a32d8f6779d93e49b",
+    "Conjectures.Goldbach.PortWangSieveS1BaseCountLowerPremise.MeanSquare": "5de66e32c59bb141522f897f41b8b78493fde05dec6a08bba6661af990bc9e93",
+    "Conjectures.Goldbach.PortWangSieveS1BaseCountLowerPremise.MixedMoment": "df4d3c7497f0507c71eff62c26136a0022e10adce26ed2377b6b18788966f9d8",
+    "Conjectures.Goldbach.PortWangSieveS1BaseCountLowerPremise.MotionEstimates": "be003cc57792b5b639a1dce094e8e59e951bdd22882b569566a7548587818f11",
+    "Conjectures.Goldbach.PortWangSieveS1BaseCountLowerPremise.Movement": "91bef2226fd5a1af9ab5671568f58576970ab6813589fe925b0bce13e1fcf516",
+    "Conjectures.Goldbach.PortWangSieveS1BaseCountLowerPremise.Prefixes": "5a00129930b27d156c595cfc5582a23d9a5b04aa2f752e1ca8df367b47b15267",
+    "Conjectures.Goldbach.PortWangSieveS1BaseCountLowerPremise.Reciprocity": "20205abf5131b75231095336f90a4fa6196bc0938c1adc26450c6ada46702aa5",
+    "Conjectures.Goldbach.PortWangSieveS1BaseCountLowerPremise.Sieve": "2228b3767506fb9ba7b1429ae1bf92fa46c57091318c5f1d6e9f18a60da81069",
+    "Conjectures.Goldbach.PortWangSieveS1BaseCountLowerPremise.SieveBlocks": "7ab36d35714b38c8087adee2fff4d6fc94360b4a2e70122b0625ae7a9c81b8af",
+    "Conjectures.Goldbach.PortWangSieveS1BaseCountLowerPremise.SieveCharacters": "adf1a92c8f38cbc75c5473cf153d32663d8e5981263534c8e0df07d5ac8d30be",
+    "Conjectures.Goldbach.PortWangSieveS1BaseCountLowerPremise.SieveLayers": "efa3b4c02833c89fa7ba5a6bb1ceaac1416d9ddf6f15bdb2a8e38679a4adf42b",
+    "Conjectures.Goldbach.PortWangSieveS1BaseCountLowerPremise.SieveRegions": "22019104981416045d61c71f91431a5883d2d919a09b6999ea7a47d802a9e4b7",
+    "Conjectures.Goldbach.PortWangSieveS1BaseCountLowerPremise.Termination": "862da02d6c6d4ff8a4a1a134e876e8de142d770a51644589fa09d33def815594",
+    "Conjectures.Goldbach.PortWangSieveS1BaseCountLowerPremise.UpperWeights": "03c733c0650bfb8abf9df1d4f3233ec2786b2cf3865098151a010b173188f34d",
+    "Conjectures.Goldbach.PortWangSieveS1BaseCountLowerPremise.Windows": "5e2e165f1a00c0ba3b0c4098c1d514ff51876f997459c953491455a0ee5b29c9",
+    "Conjectures.Goldbach.PortWangSieveSbbSameBandPairLowerPremise.DualAmplitude": "55f4d739fcb03e02feee1551ecb8a85032122e88c6c1d19fb9d5562fe77baa71",
+    "Conjectures.Goldbach.PortWangSieveSbbSameBandPairLowerPremise.DualKernel": "99dd2753252585d982a08f9d8f79bcd8eeeba7e80aff614f126d50f3517922a5",
+    "Conjectures.Goldbach.PortWangSieveSbbSameBandPairLowerPremise.DualPacketCut": "96a0f519e5025b1287d5a409db75b2e5aed10f47b6f194436cc1ae28a2c5bf31",
+    "Conjectures.Goldbach.PortWangSieveSbbSameBandPairLowerPremise.DualPositive": "94fb05bb744dce464f44cd40f62255ef07a5dcabee6a8d3179246c8cde8e73a5",
+    "Conjectures.Goldbach.PortWangSieveSbbSameBandPairLowerPremise.DualZero": "0636ea13f59c36128f6e60fc736a5b5dc697f7d711ec763d43ff40b678b81b79",
+    "Conjectures.Goldbach.PortWangSieveSbbSameBandPairLowerPremise.FirstLarge": "fd70f316fd08e3e8478bc53f9f7811105711b94f0f448e67318ccb906259d8de",
+    "Conjectures.Goldbach.PortWangSieveSbbSameBandPairLowerPremise.FirstPoisson": "c69c4bd5c40c0cde23247a15d30a886313442d7a84123a2731507ce3382acc91",
+    "Conjectures.Goldbach.PortWangSieveSbbSameBandPairLowerPremise.GeoBound": "66f83a79a01e2c0a401f89341ba2dbb4b535f34d0a6eb1101a52d3e48f4ce329",
+    "Conjectures.Goldbach.PortWangSieveSbbSameBandPairLowerPremise.HBLong": "42cfe38721624370c1c4c31ca9ead9ee9f3ed47e1824b27790b12fc5afc953c6",
+    "Conjectures.Goldbach.PortWangSieveSbbSameBandPairLowerPremise.HBMedium": "f2eb01320fc61fd0285c55cfcc65eb902811ff0f0edbd9e51af4c4639bf1c15e",
+    "Conjectures.Goldbach.PortWangSieveSbbSameBandPairLowerPremise.HBTheta": "5016c740572ccd8dcedb3812516b38d2507fc69bba84a4f723783401e1a47b62",
+    "Conjectures.Goldbach.PortWangSieveSbbSameBandPairLowerPremise.HFullOpen": "1674bcaff8c15a214c173ac90124540fd41d3698b053d307988555a08def9177",
+    "Conjectures.Goldbach.PortWangSieveSbbSameBandPairLowerPremise.HFullZero": "b6f0b7a97eaf90b8c499e11db87d5dd9122e139c83c75579a3955883ed4c721b",
+    "Conjectures.Goldbach.PortWangSieveSbbSameBandPairLowerPremise.Lattice": "09b7ea8f0a25ebc72e15c1d757fc07d09930e1b324badd4316cec21e79827542",
+    "Conjectures.Goldbach.PortWangSieveSbbSameBandPairLowerPremise.LineProfile": "63a451ab3d33e7f38f32a36b97ca474a26e3391548374bc37939ead4c637d87c",
+    "Conjectures.Goldbach.PortWangSieveSbbSameBandPairLowerPremise.MCutWeight": "09033a1980eef31f4241c2b34c74cbccf0f0a51c14a7920c2b31f8b64e45c008",
+    "Conjectures.Goldbach.PortWangSieveSbbSameBandPairLowerPremise.MZero": "8bbaefb4c2ca9733891d785baffe1b1c06b4642b3904cbd8871fb02870ae7cc0",
+    "Conjectures.Goldbach.PortWangSieveSbbSameBandPairLowerPremise.MZeroZeroPair": "af8582e59e2115d1d8c776967b1b55187152ae6f385fd1464e40b6c9f68abe02",
+    "Conjectures.Goldbach.PortWangSieveSbbSameBandPairLowerPremise.MixBound": "a878a4307a2eeee394d26fd4a50110ed710113135744cf760088cf02369d6d9b",
+    "Conjectures.Goldbach.PortWangSieveSbbSameBandPairLowerPremise.MixBox": "addfac6d91e8a9352577118e0773cbd87c9cceb873d8bb4ac6f3e8672acd09e3",
+    "Conjectures.Goldbach.PortWangSieveSbbSameBandPairLowerPremise.MixDefs": "a5538d24e72d4f2f6982112632bd709c3a64572ff5e3cb4d7feff85952adf049",
+    "Conjectures.Goldbach.PortWangSieveSbbSameBandPairLowerPremise.MixRange": "b3a47ec4aaf8defe428fcb5a8e301daf36e30b5e825914ca118bc53306eb14cd",
+    "Conjectures.Goldbach.PortWangSieveSbbSameBandPairLowerPremise.MomentFinal": "3ee05083a602061455ce5f699ce6504c9788ebdd012eb7e61941e2ad87de08f2",
+    "Conjectures.Goldbach.PortWangSieveSbbSameBandPairLowerPremise.MomentGood": "3255c23732b7e60d40f2f3252104156c685c96143ae0786ef6ca579efb1fac87",
+    "Conjectures.Goldbach.PortWangSieveSbbSameBandPairLowerPremise.MomentIndex": "bc355d5826c756a68487d34ae579ef16fdc56ce5330d9e7095d4b6b7e42306e6",
+    "Conjectures.Goldbach.PortWangSieveSbbSameBandPairLowerPremise.MoveFinal": "50fcc62a85388bb9f31feb8c4bf452240e12e9b6c01dd7c1819d53cf06cdc045",
+    "Conjectures.Goldbach.PortWangSieveSbbSameBandPairLowerPremise.MoveMixed": "e060e869de862cbbcff783e9331e4d16e86625da4924d07bd7bab6b09366a4fa",
+    "Conjectures.Goldbach.PortWangSieveSbbSameBandPairLowerPremise.MoveSigned": "c53704d91c7e910d3f7a1064b30ad2e95640b2878d8ebf339aac2fa6ae77090d",
+    "Conjectures.Goldbach.PortWangSieveSbbSameBandPairLowerPremise.PackExpansion": "19f96bb33200d91d59683f3ee20a82cb8aeba073690128a1f23b24849a925769",
+    "Conjectures.Goldbach.PortWangSieveSbbSameBandPairLowerPremise.PackMedium": "aa86786d3dc386a16b72164c384506237ae47c66bdd10c7d6c75e4578e005b4c",
+    "Conjectures.Goldbach.PortWangSieveSbbSameBandPairLowerPremise.ProfileArray": "a6aa54258855c3a57eae1ef50cef50f6e2c58c7431bf7962ffb50eeda50b3962",
+    "Conjectures.Goldbach.PortWangSieveSbbSameBandPairLowerPremise.ProfileArrayDefs": "fac9d29a4bc6ab3fb4dff0103eebb2dbedf7a31c987ff5fee292b975d4bfbd2e",
+    "Conjectures.Goldbach.PortWangSieveSbbSameBandPairLowerPremise.ProfileBlock": "c83baf7df345cdc9b94c9d6f62362072386d918e02ddea466460ced7d1f3bda1",
+    "Conjectures.Goldbach.PortWangSieveSbbSameBandPairLowerPremise.ProfileFinish": "76e1f6e07a987b172824f3e9ec196091905d56082a96e7fe4ef92edec6488693",
+    "Conjectures.Goldbach.PortWangSieveSbbSameBandPairLowerPremise.ProfileReg": "62e585a944ab050a256db10de042832ffa3e16be16c5bdbfe3d3158042bf0a69",
+    "Conjectures.Goldbach.PortWangSieveSbbSameBandPairLowerPremise.ProfileScales": "92b5b44d0ce138904531b28f956c05497acfecd17bb51b40ce8720af39aaaee2",
+    "Conjectures.Goldbach.PortWangSieveSbbSameBandPairLowerPremise.ProfileTail": "e5dc935b5b7413447d581c10a6c1c2f496644ebdb414f0cba3362265e271a530",
+    "Conjectures.Goldbach.PortWangSieveSbbSameBandPairLowerPremise.SecondBranch": "4b3dcedd4092ff34c99c5759c88861c4efa8d91bb35c48499d6771a426d985c2",
+    "Conjectures.Goldbach.PortWangSieveSbbSameBandPairLowerPremise.SecondCore": "96d59135ac725877dcbe2fa561d9b0ea4adc58eebcbfca84efb3c88acd626ef6",
+    "Conjectures.Goldbach.PortWangSieveSbbSameBandPairLowerPremise.SecondFinal": "874dd7e764ffe1db0e31ff48cfb61b5001287a52702c0ab36bed9b3befd2b351",
+    "Conjectures.Goldbach.PortWangSieveSbbSameBandPairLowerPremise.SecondLine": "62c908a941600f7035cba9a8c45385500310e76f2a7116d3d07dcc8974776866",
+    "Conjectures.Goldbach.PortWangSieveSbbSameBandPairLowerPremise.SecondPacketCost": "c808f1c88e36365d07d07394cfc52dc1c10c9a4d2040d90d31dac6bab987e65b",
+    "Conjectures.Goldbach.PortWangSieveSbbSameBandPairLowerPremise.SecondSample": "575fa2684a09841335a2281e97f14d87897aa171028cb241f565e20608ffec3e",
+    "Conjectures.Goldbach.PortWangSieveSbbSameBandPairLowerPremise.SelAbel": "3c1070831b2f5fa093ab7c41db328915f8d0b52eb42ef2581c6eba0f92176465",
+    "Conjectures.Goldbach.PortWangSieveSbbSameBandPairLowerPremise.SelBound": "760cd2f7f1dddbab819d358d8691053bd74dc83608b157b497d33d1f66ea01ee",
+    "Conjectures.Goldbach.PortWangSieveSbbSameBandPairLowerPremise.SelDyadBound": "989544ed9355b89e542bd4308b8dd6ef09ca13c6d039dd3d25f5227fff2f68c9",
+    "Conjectures.Goldbach.PortWangSieveSbbSameBandPairLowerPremise.SelSlow": "1f0863626f77dd39b3946c7657dc5412f0688f64f47c971e04295d9e49c96707",
+    "Conjectures.Goldbach.PortWangSieveSbbSameBandPairLowerPremise.Separate": "22ac3a5b4087a825c08fba25361eb1836acd03736b396241519c67acff9fa31c",
+    "Conjectures.Goldbach.PortWangSieveSbbSameBandPairLowerPremise.UnitFiber": "1770d105ccf80af2793de3e9ebeceb316aff36ba07735819e4530dd2fd3ba3ee",
+    "Conjectures.Goldbach.PortWangSieveSbbSameBandPairLowerPremise.WindowRect": "0aa11c9c612134dd76aee13d8a98a43a26384b716aea77ad96cec5756425a8bc",
+    "Conjectures.Goldbach.ReflectedContinuousDistribution": "89f3867e962973cb4d7e0ef1361234d41dd7962044b6ccffb15f83ea6e8b8a86",
+    "Conjectures.Goldbach.ReflectedLowerTailDensity": "68ed463427c5be4595fdf74e304447f907420821f21be40a6e01d73799db20a5",
+    "Conjectures.Goldbach.ReflectedMajorSharpFloor": "12758f1619ff9dbb3500ce79f38f65ff908e9d02f3cc3654c1c29e5f641d6576",
+    "Conjectures.Goldbach.ReflectedShiftedPairMoment": "546ded4a3cf43e17e667ff33f7fcbf779678ecab8914e143ac00e80ca181644f",
+    "Conjectures.Goldbach.RoughFifthMass": "b8f46d9b17ca4aba9ee16ec9d22d124d4763a57b59aacbde50837083eab92f24",
+    "Conjectures.Goldbach.RoughSemiprimeJointTenth.MovingResidue": "1d2745a2d108dc16defc4a04df87c64214e1489bf6a5d02ed39b6607deedc180",
+    "Conjectures.Goldbach.RoughSemiprimeJointTenth.OuterAverages": "70ecc429cdb2b0efb3f2749e1ce3801b5b9d6ec1cfba377a32204ff7828ec762",
+    "Conjectures.Goldbach.RoughSemiprimeJointTenth.RosserAllocation": "6f6b34f3e11286f132d5871048777cfca95d2703281b196c537f9bc7035372f7",
+    "Conjectures.Goldbach.RoughSemiprimeJointTenth.SmoothBox": "ad91a87279b660da10f22bc408526e6f579bae2c3e2c995ccea4e441b2f432a8",
+    "Conjectures.Goldbach.RoughSemiprimeJointTenth.SpectralMoment": "f9e415cd34924922c1048ebdd984a699459b4aa191996deb228659ce57d092fa",
+    "Conjectures.Goldbach.WeakChenLi2026S1SieveLower.Boxes.Estimate": "58618d3c925bb320a8a04eaaeecb73f49010fa5f77e08f2c1d7d111fb8495c4a",
+    "Conjectures.Goldbach.WeakChenLi2026S1SieveLower.Boxes.Selberg": "32669a146ac5d341ae78ef5c812b74f2c06fd9132b2659a1dbb09244403226d8",
+    "Conjectures.Goldbach.WeakChenLi2026S1SieveLower.Boxes.Square": "546a1258290735a48875f39db837ff6dd3c7a28582cff4bf7a72ad87a9a4645e",
+    "Conjectures.Goldbach.WeakChenLi2026S1SieveLower.Boxes.Statement": "bad7eb564ab66efb6a1fcd3bd5bb62dfa92521f6d77a744ef3eeb2d58726a892",
+    "Conjectures.Goldbach.WeakChenLi2026S1SieveLower.Distribution.Identity": "a9f2c49770ffd7d23895612623f3fb08971cc03cc89177242d27e7a65a07f00b",
+    "Conjectures.Goldbach.WeakChenLi2026S1SieveLower.Distribution.Moments": "cee0fa65b40e618d366458be7a60dc709ee55460b14dbb326015f6fa23aa8a4a",
+    "Conjectures.Goldbach.WeakChenLi2026S1SieveLower.Distribution.Progressions": "4067da09d329853aab442cc8c100598c4e0068c65dca2b3b67f9c7fa82a7acd3",
+    "Conjectures.Goldbach.WeakChenLi2026S1SieveLower.Distribution.Shape": "7c9a29718597030cb6d79fb16671b4cf4780ba83d775c57c5beddea2c304a015",
+    "Conjectures.Goldbach.WeakChenLi2026S1SieveLower.Distribution.Split": "663f0353f96869113d3c3be0ce5ae7d7dfed9ad884d1b1d46c6b9caac4fa6de7",
+    "Conjectures.Goldbach.WeakChenLi2026S1SieveLower.Sieve.Weights": "1b19e4267dfa7c5367e89cd4524e90756367715684894732f74e9fb9fe28a205",
+    "Conjectures.Goldbach.WeakChenLi2026S1SieveLower.Spectrum.Bands": "69a6767aeb26cc30306f75733000daeaa29e8c12c17400f3fdb6d9be01874795",
+    "Conjectures.Goldbach.WeakChenLi2026S1SieveLower.Spectrum.Diagonal": "a06891096556681dd35b2c7d65079de7f0beae77f32aec138715b64627fab904",
+    "Conjectures.Goldbach.WeakChenLi2026S1SieveLower.Spectrum.Petersson": "e75033261102d91e82b197afc809f9bdcc3a96ea9d59ada466e5ec7cb73be3c0",
+    "Conjectures.Goldbach.WeakChenLi2026S1SieveLower.Spectrum.Transform": "9b162b7aec7ec0e1de080beb2a0a208b5e8e040a3ec514092e056df85a2b195e",
+    "Conjectures.Goldbach.WeakChenLi2026S2SieveLower.CentralCount": "df1e8bcd8191cb725b7c8180be6eeef74e3c0f11298f79f069d43a2017fe7b18",
+    "Conjectures.Goldbach.WeakChenLi2026S2SieveLower.Certificate": "4280965ca9d87215f7935ed8b619d95045bc2807ae50d3f55c46dbebcfbe5425",
+    "Conjectures.Goldbach.WeakChenLi2026S2SieveLower.CountTarget": "2c9003426b7f8c414420013dfbefb273c4a287e31a939d058067c27abea0ba6e",
+    "Conjectures.Goldbach.WeakChenLi2026S2SieveLower.CountVolume": "8041fb4d12a1791ff66168e26c7e26df7211b332523fe107f5a5f4a7bed4bc60",
+    "Conjectures.Goldbach.WeakChenLi2026S2SieveLower.Levels": "8046bffd01ecd6e4a59f45da58edae36135b109074959cd0cf2fd7a4225ba964",
+    "Conjectures.Goldbach.WeakChenLi2026S2SieveLower.LongFactors": "10987c44b40a58bc6c1ef83c9704d1f1eccff54f4a1764547dd4e43d16b7078c",
+    "Conjectures.Goldbach.WeakChenLi2026S2SieveLower.MediumFactors": "67e661083362c1ae30fcae14d132e973e1a0c4d87da07d5c275811a59c5fe1fd",
+    "Conjectures.Goldbach.WeakChenLi2026S2SieveLower.MovingResidue": "e2b118ce3d082c8f5da86ebd6e95cbfbaf2f92dfc2956f37333d3d687166ae80",
+    "Conjectures.Goldbach.WeakChenLi2026S2SieveLower.Packet": "a19c088248d56d6e7ddb226a0824b4d051d64d1eab124241ae1c0906e5492940",
+    "Conjectures.Goldbach.WeakChenLi2026S2SieveLower.PrimeDistribution": "8916c40c6e9203f2707c859d2d5891ae77c5fdce059c61cdbab5d128cf5c8948",
+    "Conjectures.Goldbach.WeakChenLi2026S2SieveLower.SparseWindows": "b997f9e53780017a5cda0b8284094c43c4615762ded6b0d12b61dfb4b1e7ef14",
+    "Conjectures.Goldbach.WeakChenLi2026S2SieveLower.SpectralMoment": "59c2868fe5c43143dd0795bba813106c4f818f2fe6b24dfcb3da96fc8ea128d0",
+    "Conjectures.Goldbach.WeakChenLi2026S2SieveLower.WeightedDistribution": "d92cda5ddb619196f3b7a4cb189a93a5b5b6de0065947703580465957813a64c",
+    "Conjectures.SieveParity.KloostermanGeneralWeilBound": "f9be1f3430b3f27ebf226693bf35b5eb1ee1cc188de3ddb2b51404d7ec886c02"
+  },
+  "direct_community_imports": [
+    "Conjectures.EmberEdisonNumberTheory.BuchstabK2Ray.BuchstabSwitchingK2.External.LargeSieve.AdditiveLargeSieve",
+    "Conjectures.Goldbach.Dyadic2kLitHighModulusGhClosure.Part011",
+    "Conjectures.Goldbach.GrhProgressionError",
+    "Conjectures.Goldbach.Lichtman2023MovingResidueTwf153over256.MrDefs",
+    "Conjectures.Goldbach.Lichtman2023MovingResidueTwf153over256.MrMixArray",
+    "Conjectures.Goldbach.Lichtman2023MovingResidueTwf153over256.MrProfileArray",
+    "Conjectures.Goldbach.Lichtman2023MovingResidueTwf153over256.MrProfileFinish",
+    "Conjectures.Goldbach.Lichtman2023MovingResidueTwf153over256.MrProfileScaleDefs",
+    "Conjectures.Goldbach.Lichtman2023MovingResidueTwf153over256.MrSecondExpense",
+    "Conjectures.Goldbach.Lichtman2023MovingResidueTwf153over256.MrSecondSampleBound",
+    "Conjectures.Goldbach.Lichtman2023MovingResidueTwf153over256.MrSeparateIntegral",
+    "Conjectures.Goldbach.Lichtman2023MovingResidueTwf153over256.MrTailMoment",
+    "Conjectures.Goldbach.PortWangSieveSbbSameBandPairLowerPremise.FirstLarge",
+    "Conjectures.Goldbach.PortWangSieveSbbSameBandPairLowerPremise.HFullOpen",
+    "Conjectures.Goldbach.PortWangSieveSbbSameBandPairLowerPremise.MZero",
+    "Conjectures.Goldbach.PortWangSieveSbbSameBandPairLowerPremise.MZeroZeroPair",
+    "Conjectures.Goldbach.PortWangSieveSbbSameBandPairLowerPremise.MixBound",
+    "Conjectures.Goldbach.PortWangSieveSbbSameBandPairLowerPremise.MixBox",
+    "Conjectures.Goldbach.PortWangSieveSbbSameBandPairLowerPremise.MomentFinal",
+    "Conjectures.Goldbach.PortWangSieveSbbSameBandPairLowerPremise.MomentGood",
+    "Conjectures.Goldbach.PortWangSieveSbbSameBandPairLowerPremise.MomentIndex",
+    "Conjectures.Goldbach.PortWangSieveSbbSameBandPairLowerPremise.MoveMixed",
+    "Conjectures.Goldbach.PortWangSieveSbbSameBandPairLowerPremise.SecondFinal",
+    "Conjectures.SieveParity.KloostermanGeneralWeilBound"
+  ],
+  "grh_source_git_blobs": {
+    "Lib/Adelic/Adeles/AdditiveCharacter.lean": "22030e66d2266357774b3cf06eeefc2434ff1c1f",
+    "Lib/Adelic/Adeles/Basic.lean": "ec22d01fb2327642d93926679cd06b3e0ecfcc79",
+    "Lib/Adelic/Adeles/IdeleModulus.lean": "9db22f755150e5bc60a92721c3a2ce58a3441d00",
+    "Lib/Adelic/Adeles/LocalFactors.lean": "b86d5e49188b9404e9227b2a5d883ab247c14f6e",
+    "Lib/Adelic/Adeles/SemilocalProducts.lean": "95563e6303e5da6a47a18745f008c25c43c2c6b9",
+    "Lib/Adelic/Adeles/StrongApproximation.lean": "49b5702b21eab7592d4057b42cf909b1bd1327fd",
+    "Lib/Adelic/AutomorphicForms/AutomorphicAsAlgebraic.lean": "f00f096d3fda49bddcd19550b5afc59e3dad6095",
+    "Lib/Adelic/AutomorphicForms/Basic.lean": "b6bfcb938993dad68bf6f3421bcb53bdb68c5623",
+    "Lib/Adelic/AutomorphicForms/BlockPeriods.lean": "6f3a29be9e12c8cf2f8042781e36d1041620e1f2",
+    "Lib/Adelic/AutomorphicForms/Cuspidality.lean": "aa3ba584f9dd27059dd785fb856c7a29581e689c",
+    "Lib/Adelic/AutomorphicForms/HeckeEigenforms.lean": "3cfd3796b58e1cba0748ec0b2c3c2c314523a52d",
+    "Lib/Adelic/AutomorphicForms/PAdicGauge.lean": "6ccc52e0d455622842ebc05b4213ce3e6cbade63",
+    "Lib/Adelic/AutomorphicForms/RealConvolution.lean": "67bdae8d448a622c559512d9259419e354d32070",
+    "Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean": "eae8aeee0f2ce44e750145943d80ef40c559530c",
+    "Lib/Adelic/AutomorphicForms/UnipotentRadical.lean": "4f4648df7e062e78a90e172c5c6d53a7b27308be",
+    "Lib/Adelic/Hecke/Basic.lean": "9b5986af75627dc49100dcd51dd4eaa3b69fd210",
+    "Lib/Adelic/Hecke/ClassSums.lean": "c04088a51dc245cc1778d47723b768c22d10aeab",
+    "Lib/Adelic/Landherr.lean": "118b2a750e97b4695bcdbef844f412e19cb2879c",
+    "Lib/Adelic/QuotientMeasure/Basic.lean": "cd8ab8962e07afe3ab7c74d7b0ca659b83a9f730",
+    "Lib/Adelic/QuotientMeasure/IwasawaUnfolding.lean": "4f6adc6900061629cca19cac13f7214be8812199",
+    "Lib/Adelic/QuotientMeasure/MovingTheQuotient.lean": "279feae087454a92935df792419f6004d30e6bab",
+    "Lib/Adelic/QuotientMeasure/UnfoldingInStages.lean": "dfa436edab6caccdb3996f9db96059078b8a3aa8",
+    "Lib/Adelic/Reduction/DefiniteClassSums.lean": "39867f77e7c5c807180a74a811a1641bff823b70",
+    "Lib/Adelic/Reduction/FiniteVolume.lean": "e62517f56aff448eae013603f08474609bbb34f2",
+    "Lib/Adelic/Reduction/FirstMinimumShortBases.lean": "3ba3db511908f335676aaee7ace9fe578faff7cb",
+    "Lib/Adelic/Reduction/MinkowskiTheorems.lean": "0a5acfe9332540d14d91f7c5216fedf9627c04d1",
+    "Lib/Adelic/TraceFormula/ChangingSigns.lean": "342bd2265813c98780ff6f2283f7ed9315897038",
+    "Lib/Adelic/TraceFormula/Convergence.lean": "3cb34791531ce66a1f343fd53c25b217a173b622",
+    "Lib/Adelic/TraceFormula/CoprimeFactors.lean": "ed02768d6480abd83bd570f6e0549bfb7ada149b",
+    "Lib/Adelic/TraceFormula/CuspidalComparison.lean": "c1b39c0996731bfa7e105bdd4e8962216fa457cf",
+    "Lib/Adelic/TraceFormula/CuspidalType.lean": "e111020ef26aa34adaf7d903424d519cb5982cab",
+    "Lib/Adelic/TraceFormula/FibreIntegral.lean": "473dd471f616987ac555c0d9b56a6024000a04cf",
+    "Lib/Adelic/TraceFormula/IsotropicStabiliser.lean": "f047415ebdff6f0860834ba83b100cf6ec3764a9",
+    "Lib/Adelic/TraceFormula/KernelBound.lean": "443e70273a24c67fe5f61590b6afdadd23388a3e",
+    "Lib/Adelic/TraceFormula/LevelAlgebra.lean": "fb7c870e32f1242c903eb79982312a7345ecf005",
+    "Lib/Adelic/TraceFormula/LevelCut.lean": "7e6a7937df358626f20cd0453086646c6a177219",
+    "Lib/Adelic/TraceFormula/LineCount.lean": "29abed04dda02c9d08e856e732e4eb22f7257f05",
+    "Lib/Adelic/TraceFormula/LineDeterminant.lean": "aa71d259f7917685a5460782ed8dd258f81a63fa",
+    "Lib/Adelic/TraceFormula/LineStabiliser.lean": "d69ac8514de3a6daf5f918583c3ff244bdd2cada",
+    "Lib/Adelic/TraceFormula/OffPlace.lean": "46a81638613e15cf20d5b43d28a5e37cc7e58a0a",
+    "Lib/Adelic/TraceFormula/OrbitalUnfolding.lean": "c9c6cddcfe62c08206e0034bba0c63a14ad511c6",
+    "Lib/Adelic/TraceFormula/ReduciblePolynomials.lean": "f5b82378ce1ab3cbadf16c049c762c4cc6af12ed",
+    "Lib/Adelic/TraceFormula/Stretch.lean": "f22c190e499ca83468924519425983468a1f5080",
+    "Lib/Adelic/TraceFormula/TestFunction.lean": "d2547c4e48145f2a490444e9a8a220cc68662da2",
+    "Lib/Adelic/TraceFormula/TraceComparison.lean": "e23df3ff69e52b25ee48976972b830334b359144",
+    "Lib/Adelic/Unitary/ComponentsAndBlockSums.lean": "6754119ed20337fa2842c441e55d1bf01d211cfb",
+    "Lib/Adelic/Unitary/CongruenceLevels.lean": "d596923198b3c9cc00d5a809e34b1ecc6e4aac29",
+    "Lib/Adelic/Unitary/Defs.lean": "a1ae2030f34ca0dc697a4c7f21259a7710c06682",
+    "Lib/Adelic/Unitary/GramMatrix.lean": "992224f113789b34e8e7fa7a99c067c5469a284d",
+    "Lib/Adelic/Unitary/RationalPoints.lean": "f9879a927dd7582c1cf6025557033ebe63201cfd",
+    "Lib/Adelic/Unitary/WeakApproximation.lean": "592a8cc563c8904f5142fc6eb25f0d6333f18cbf",
+    "Lib/Adelic/Witt/IwasawaDecomposition.lean": "5d19000318957195c1d4176e2bc9d351f25639e8",
+    "Lib/Adelic/Witt/SmoothWitt.lean": "b649fb818f6d92a7d27cad6609c41bfc54e8df9b",
+    "Lib/Adelic/Witt/WittTheorem.lean": "767c90916374f5f9f4f612682f868adb81bc93c7",
+    "Lib/Analytic/DirichletTheta.lean": "bc8e01b9ca9eedd1d22819579a97ba1ac5bc9354",
+    "Lib/Analytic/EntireLFunction.lean": "1f4354050330c61245ab1c075c32f3ead9baa9ce",
+    "Lib/Analytic/Landau.lean": "82f02212e0b4574396bc8198c3e84b6f36df9d9b",
+    "Lib/Analytic/PolyaVinogradov.lean": "66a04ad926fd117788f62703c15595668b7a51a4",
+    "Lib/Analytic/PrimeNumberTheorem/LFunctionGrowth.lean": "627944b53f747358a438fe6a403c4e05d2923ea0",
+    "Lib/Analytic/PrimeNumberTheorem/Tauberian.lean": "6548e074589ed4026af9465861d53ce2f28d6e82",
+    "Lib/Analytic/PrimeNumberTheorem/ZeroFreeRegion.lean": "df5c18a5ea002ee3f4b66f312e82db452b5dd3aa",
+    "Lib/Analytic/Primes.lean": "b7644ce550a43a6f15b1cc637429a54f5a9a5121",
+    "Lib/Analytic/QuadraticTwist.lean": "6c26399571ac6b026c5bb144e65951bdaf20f796",
+    "Lib/Analytic/ZeroSymmetry.lean": "30cedd0a5db4a7b68b3bab22981457f7bea944d2",
+    "Lib/Base.lean": "748625ad79ea75427d52be90f0d1ab92b9092e89",
+    "Lib/CM/ChowlaSelberg.lean": "43e85e95a45b8761b5d3fa6948f57e5952e3eca2",
+    "Lib/CM/ConjugateCurve.lean": "57cdc875440bfb5cb46ab67915289432d9e1621b",
+    "Lib/CM/FiniteLattices.lean": "c612327f8e3543e355ffb52d13f31cab9e1d909d",
+    "Lib/CM/FormalGroup/FormalParameter.lean": "24eb9778818f2e2c21722fb92110aa7029b86dfc",
+    "Lib/CM/FormalGroup/InseparableDegree.lean": "4616cdc882e977f55f757e8d1e2471a3226d3838",
+    "Lib/CM/FormalGroup/IntegralParameter.lean": "0bb8060ce5e17bb00a49a8c36cfef80e54996624",
+    "Lib/CM/FormalGroup/PrimeNotation.lean": "7c1bfd38b7b01b423462913db8e52e0275336bcc",
+    "Lib/CM/GoodReduction.lean": "0839580b5d56dd2006efd6d3a7b61b61935abeb9",
+    "Lib/CM/Integrality/Doubling.lean": "af727523fca0c1c9b6ebd32c908a85a583a15dd7",
+    "Lib/CM/Integrality/IntegralSections.lean": "55203639ba942ebe367a7145a167a4104251640c",
+    "Lib/CM/Integrality/IsogenyIntegrality.lean": "9b7b40016435f5dd1df643b80b64f0f274d24c58",
+    "Lib/CM/Integrality/LogTheta.lean": "45b658e09320189f3b2df1b85e1a09e3326ab005",
+    "Lib/CM/Integrality/TorsionValues.lean": "62966a05e63f9e39db890ea0a7ba0d58d6ef06de",
+    "Lib/CM/KroneckerLimit.lean": "6dd7895fe978d577e95fca1a29569306680cd1e5",
+    "Lib/CM/Sigma/Basic.lean": "1cf6849da017d0a23549af9976fb6752d4ec748b",
+    "Lib/CM/Sigma/ThetaSections.lean": "6db3bb650809b045fa12ff83527f847f238f2a4f",
+    "Lib/ClassField/Avatar/HeckeBaseChange.lean": "d660f6ff32407f4c5499586c69672f9b7646b482",
+    "Lib/ClassField/Avatar/LocalGlobalCompatibility.lean": "9117cdac850b32f1a9657ad23186e9cd52c7a3cb",
+    "Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean": "8ea69167cafb5fad0fb4c97331c9cda3d576f0d2",
+    "Lib/ClassField/GaloisCohomology/KummerCyclicClasses.lean": "debc5e9c0509699cf0bdfe1e1fd83230d197094d",
+    "Lib/ClassField/GaloisCohomology/ShapiroCorestriction.lean": "f4487e75fc237b37e45aa12e171e45bb96dc744f",
+    "Lib/ClassField/GaloisCohomology/TameSelmerCocycles.lean": "8ae40ed62856a8148d357af84f63cfbef8a7b1e8",
+    "Lib/ClassField/GaloisCohomology/TateIndexFormula.lean": "75c666dddce51a6c1d4db69923188e93a7165106",
+    "Lib/ClassField/Global/AlbertBrauerHasseNoether.lean": "da80462905b8d462afb81e5373b0858c877248b5",
+    "Lib/ClassField/Global/ArtinMap.lean": "9a906e5ee18587ceda65111bcd1f679a7f81ac8f",
+    "Lib/ClassField/Global/ArtinReciprocity.lean": "06bb50b595bbd0c9631879ed9e0553deea814755",
+    "Lib/ClassField/Global/CMSplittingCharacters.lean": "6b23194c553f648a451ccf89b7270a1926fc1280",
+    "Lib/ClassField/Global/Chebotarev.lean": "7df4b23326abd8ad149e51defa691b0039b85b62",
+    "Lib/ClassField/Global/ExistenceTheorem.lean": "53bde530efaa05f04527b5c37f5d31fc549f4ff2",
+    "Lib/ClassField/Global/NormTheorems.lean": "55ee62158376cf3c0b5dafa404dd6a9023744166",
+    "Lib/ClassField/GreenbergWiles/CocycleCounts.lean": "151216528b041cfcae1e1cabd3b84ce3b84cf95e",
+    "Lib/ClassField/GreenbergWiles/Relations.lean": "6802571834d71a9c638c8c24cd3b02fccc8c0093",
+    "Lib/ClassField/GreenbergWiles/RelationsModL.lean": "05c3755fe6c475ff6c18c6147df200d900350eb8",
+    "Lib/ClassField/GreenbergWiles/SelmerLevels.lean": "3c8cea1a341f15c9615ea37e8e2542c6cad3b13e",
+    "Lib/ClassField/GreenbergWiles/SelmerRelations.lean": "ae3397d42137a8cd7d22ab526e24014d8259d905",
+    "Lib/ClassField/GreenbergWiles/SplitPrimeReciprocity.lean": "a896dd7b39a0666946b5a74171173a6f054c8ec3",
+    "Lib/ClassField/Grunwald.lean": "82071a9add85bb899e34432b69bbcc34873cee2f",
+    "Lib/ClassField/HeckeCharacter/AlgebraicValues.lean": "6141c68e008e302d2053f94cb1ef859212d3413f",
+    "Lib/ClassField/HeckeCharacter/Basic.lean": "8ead408d8d3bb10d6033abeb4606dba65240e6fd",
+    "Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean": "b19a090d67951405d331b58cafb9d150e8db8622",
+    "Lib/ClassField/HeckeCharacter/SplittingCharacters.lean": "0a41ed7f9cee7413376c68a010239eb52cd21cd4",
+    "Lib/ClassField/HeckeCharacter/TameModulus.lean": "6d9719ee8c7a50bd580766336bfa523c214ccebb",
+    "Lib/ClassField/HeckeL/ContinuationAtOne.lean": "21cf186980f4f7dae787612e77c684cc1c38b8ca",
+    "Lib/ClassField/HeckeL/EulerProduct.lean": "47d59536a4bb2cd8f637ee6c259ed0120ad365dc",
+    "Lib/ClassField/HeckeL/IdelicThetaSum.lean": "36bd6232b369ae5b757a5d24f72ee069ec01d04d",
+    "Lib/ClassField/Local/ArtinMap.lean": "c3b7c032a151fbcb0da860ccf1bd12a72b7ecc09",
+    "Lib/ClassField/Local/InvariantMap.lean": "bfaf6d91fd4a9a2f8a7386482bf67ec51a1d25e6",
+    "Lib/ClassField/LocalDuality/CrystallineDuality.lean": "ef4116053f3f421b0bfdddec747dc840e1aa3e0e",
+    "Lib/ClassField/LocalDuality/DualityInequality.lean": "45ca4315c297c967efba8473980d634e64c135b8",
+    "Lib/ClassField/LocalDuality/KummerFiniteness.lean": "72c8c0a843edffc394de07848f9e91ebf500ba2b",
+    "Lib/ClassField/Places/DecompositionCompletion.lean": "16757d9eedfd409040570ab5f55ed0243e41de51",
+    "Lib/ClassField/Places/DecompositionCyclotomic.lean": "751d35b5dc607322c82d360c8a0243939ae1abc2",
+    "Lib/ClassField/Places/GaloisDefs.lean": "28ae62be776b2c196abba617fb73a95f1ffc4384",
+    "Lib/ClassField/Places/Ideles.lean": "71a62b4c748d536b9fd4664f841f0cfe95013b63",
+    "Lib/ClassField/Places/LocalFields.lean": "4cae17ca68eeec38497c7f28012b874dc62b0c90",
+    "Lib/ClassField/Places/ProfiniteGalois.lean": "269337d43d98b06dbeb2fd3d3908727b4bb93506",
+    "Lib/ClassField/Places/TameInertia.lean": "35810eaa1022a1cdc7b8abd6f43103d61fc5c28e",
+    "Lib/ClassField/Places/ValuationSubrings.lean": "2c8b3e1d86b6796616982e60bfccc0cb9ff4ef25",
+    "Lib/Cohomology/Etale/Basic.lean": "edfcf4b1dfa85aa940f1cb8e97ecaa967346bd41",
+    "Lib/Cohomology/Etale/BijectiveComparisons.lean": "cc4e0869126d444919e503f3266069c3d998c0e1",
+    "Lib/Cohomology/Etale/DenseSubfunctors.lean": "69aea68706dd70ccb2c9be0cf74802490b384a66",
+    "Lib/Cohomology/Etale/EllAdicCohomology.lean": "1c3c81bcaae58397fe9f1979791e70b0554dc18c",
+    "Lib/Cohomology/Etale/FilteredLimits.lean": "709e368d07802b077994605a014ba2205f0b6a9a",
+    "Lib/Cohomology/Etale/ProperFunctors.lean": "0b79209056abe019d213d719d32f3ad389ad7a7a",
+    "Lib/Cohomology/Etale/RelativeChains.lean": "b0163ed0774fdaebe481da0432477cf5053b3e1e",
+    "Lib/Cohomology/Hodge/CupProduct.lean": "bec0d99c77656cc3fd08cf836e3f7b2f253c9312",
+    "Lib/Cohomology/Hodge/DepthVanishing.lean": "7f0e99b7892946b7b6884de9e950374a00ceedca",
+    "Lib/Cohomology/Hodge/DiagonalClass.lean": "1bae8513506d40f7208fd0db7cb47975aab12bf9",
+    "Lib/Cohomology/Hodge/FixedPointFormula.lean": "a3182fc0430471f1e44cc7c7b500090f45b03155",
+    "Lib/Cohomology/Hodge/GrothendieckSymbol.lean": "0f4c75da80a89b52b6ee0f33b624e3142cf29e65",
+    "Lib/Cohomology/Hodge/Kunneth.lean": "bd664997dfe0d75f87b744afe7b6415ed50be672",
+    "Lib/Cohomology/Hodge/Site.lean": "3e0c81fb253dc6f0154657670f2a447a9d3059c0",
+    "Lib/Cohomology/LerayHirsch.lean": "d8aa3432277db5f27463d75c96832bc49033efb6",
+    "Lib/Cohomology/PointClass/LinearIndependence.lean": "1f77b08384c6343e78297d06aa897229e8e40f0c",
+    "Lib/Cohomology/PointClass/NoetherNormalization.lean": "b210072dbf67eff2f72aec88792f7b5ac0f1668c",
+    "Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean": "daf36a7c46e17e042784fc197bcbe78359230a5d",
+    "Lib/Cohomology/PointClass/ProjectiveSpace.lean": "e1363f70880d4dc8317b727b202387d526ba5803",
+    "Lib/Cohomology/ProjectiveLine/ChernClass.lean": "8b4cf7f54cb3bfe1bc203208bb4c88bb4286dcd4",
+    "Lib/Cohomology/ProjectiveLine/ConstantLineFormula.lean": "eb6449d4bb813027323b53485a61690bd8802f72",
+    "Lib/Cohomology/ProjectiveLine/PerfectLine.lean": "a3cfcdbdb6fdf992eb2b857f74c11698ae841cd3",
+    "Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean": "91d415a004fe0009a003a86a68f40c680d86c36d",
+    "Lib/Cohomology/ProperBaseChange/LineCharts.lean": "67fe01f9c1161fc4f2dc062846b09add75cac2a0",
+    "Lib/Cohomology/ProperBaseChange/PlaceSpace.lean": "1e7d612f3484be71b27e8e40e86c85ccc9ea0f25",
+    "Lib/Cohomology/ProperBaseChange/SubringSplitting.lean": "a60d70917914313ab31cfeb6e3f5924b23a5cf2a",
+    "Lib/Cohomology/ProperBaseChange/Theorem.lean": "47a2a8c068f2aa1ec26f988df5a6dee1c504d502",
+    "Lib/Cohomology/SmoothBaseChange.lean": "b3fc05f1c981f01006ebe74d3059622ae95442e4",
+    "Lib/Cohomology/TorsionTheories.lean": "f6031c12db9a91dcafbf2be763a5f363e91e8b16",
+    "Lib/Cohomology/WoodsHole.lean": "18390b199ffe4fdef3d2a9ece643f63c0cf6f82d",
+    "Lib/Cyclotomic/Kolyvagin/DerivativeCocycles.lean": "816b8a79b29676cd19a74116b486127d34de1f47",
+    "Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean": "da6b70b23861a08c7652059793b63e871d6f7f2c",
+    "Lib/Cyclotomic/OddSha.lean": "4f00115d45a76fb9f3ccb96e9e6261b946e1fa36",
+    "Lib/Cyclotomic/Stickelberger.lean": "d3773cee2d019e12441300f41ab1330c2155fdcf",
+    "Lib/Cyclotomic/Voronoi.lean": "14e47629ca83dd3f8c52eb559a7fb82424a97885",
+    "Lib/DiscreteSeries/Bessel/Basic.lean": "862e8c3dd7de9c342e3d3643494e7ad11fe3c13a",
+    "Lib/DiscreteSeries/Bessel/FrameFibre.lean": "f98563d2f957c13382c2d8a0807e91b2b9e5bb69",
+    "Lib/DiscreteSeries/Bessel/SchurBound.lean": "511b21d6fea23ff8aa664d33910c35b89fb349ae",
+    "Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean": "044e48a42c07aa760e4b9904c3d56d9277cf7e9f",
+    "Lib/DiscreteSeries/Bruhat/BigCell.lean": "ae81e119f161c74d4a8632f90f34d5c5f519ada4",
+    "Lib/DiscreteSeries/Bruhat/ComplexPlace.lean": "f12bc225d81f84222f1d4a799ea945a5ae58f8e4",
+    "Lib/DiscreteSeries/Bruhat/FloorFibre.lean": "4dca2674bdec77689b1c9256d5eaee378dff3532",
+    "Lib/DiscreteSeries/Bruhat/FloorGroups.lean": "77fca479b3d40db01536d647a5fd59de64070e19",
+    "Lib/DiscreteSeries/Bruhat/FloorMeasures.lean": "28accb76d89296d4b95ff9d9486bbadbe4292956",
+    "Lib/DiscreteSeries/Bruhat/FourierKernels.lean": "533f102edb2fec97ed314eb55a9b2bf1d109df17",
+    "Lib/DiscreteSeries/Bruhat/QuadricBlocks.lean": "5fae4751a2ba90cd87122cbf76775a9a74c0b1f7",
+    "Lib/DiscreteSeries/Bruhat/SphereFibres.lean": "b3b8ea48527625d9ef8ff1750822089e007884fe",
+    "Lib/DiscreteSeries/Character/FormalDegree.lean": "adf783a42e6c85259d7be3092459426f8e365752",
+    "Lib/DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean": "097174a3a6a8555794a9c524446b61c4cb2b1751",
+    "Lib/DiscreteSeries/Character/OpenOrbitIntegral.lean": "34ffab0b57f0ec3e09b2f4c9da45a60921695fc5",
+    "Lib/DiscreteSeries/Character/WeylCharacterFormula.lean": "47a1a7c73dd8a573d5a583673454b4f393a85136",
+    "Lib/DiscreteSeries/CuspKernel.lean": "e9a3e5e825457baa6211dbbf866ce0e8c6fda227",
+    "Lib/DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean": "a4212a5115e5740a66eac382532725d095488ff1",
+    "Lib/DiscreteSeries/FlenstedJensen/Defs.lean": "06079adda3122542487f75c50b256a3fb98b326c",
+    "Lib/DiscreteSeries/FlenstedJensen/FlagDensities.lean": "06fb36d95d836539218bb9897d0aaac5839c8437",
+    "Lib/DiscreteSeries/FlenstedJensen/PsiKTypes.lean": "b348777b15d0c81543f22fce1149ef1571521ad7",
+    "Lib/DiscreteSeries/FlenstedJensen/RightDerivatives.lean": "39a5874f326515ad9767ed95151205ff0c3803e4",
+    "Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean": "d6cc5f4a9f2831f12a22e272581732bb436688b9",
+    "Lib/DiscreteSeries/Haar/CayleyChart.lean": "647b58e76ba60979f18fb577a0b2d0cce3bdd1b3",
+    "Lib/DiscreteSeries/Haar/GramCoordinates.lean": "8e87061c7fcf67b937e765d0680cd61f1e566f50",
+    "Lib/DiscreteSeries/Haar/GramFibre.lean": "ad47f3d326f3a49c3cbdb5918a99f239a2b566f2",
+    "Lib/DiscreteSeries/Haar/GramPolar.lean": "bc00b082dac2e2ed2eadd0bc668b00380bfff209",
+    "Lib/DiscreteSeries/Haar/TotalMass.lean": "b27e9825522484e57023272b0d7542d4c4d2a638",
+    "Lib/DiscreteSeries/Holomorphic/HighestVectorExtension.lean": "a4d0dd50c2200f0513b5088c040e7fdc05bc0717",
+    "Lib/DiscreteSeries/Holomorphic/MaximalCompactMinors.lean": "cddb6cbea6a715949efc3b60a9cd956fb7f9fe68",
+    "Lib/DiscreteSeries/Holomorphic/ModelFunction.lean": "f32eda003963ce51d7219d400a1fa83fd227f9e1",
+    "Lib/DiscreteSeries/Holomorphic/PeaksAwayFromCusp.lean": "7e32f7a9cf59cb1e6d541ebb5e0f87b2310bd981",
+    "Lib/DiscreteSeries/Rigidity/HighestVectorsAndFiltration.lean": "ec10ac08f09b3c47b3a47c556cd86e7c18ee35cd",
+    "Lib/DiscreteSeries/Rigidity/KernelFixes.lean": "e12523c66f7d0e316a376f63fb8320823333dcc6",
+    "Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean": "91a3d5a15b37c23657483cdb21955a5498d8393b",
+    "Lib/DiscreteSeries/Theta/BlockRule.lean": "7d489021994f023bfb0e81e3ff19f4b42a5d37db",
+    "Lib/DiscreteSeries/Theta/CasimirComparison.lean": "0fc14857f6fc71c98197388c25aa05ce64851942",
+    "Lib/DiscreteSeries/Theta/FockDualPair.lean": "9d13e574b545a0614257057061dab455c74f5f90",
+    "Lib/DiscreteSeries/Theta/FockJointHarmonics.lean": "1283430fd3e30f64ba18c67be6c67dbda00f0fbf",
+    "Lib/DiscreteSeries/Theta/LocalCorrespondence.lean": "768df29f7cc12b6c814dacea70ca8d4afcef6d36",
+    "Lib/GLn/Branching/IntegralMap.lean": "2f6975cd8531227ad77304f51bd705a186987f22",
+    "Lib/GLn/Branching/NormBound.lean": "db28a967d6ffbf7ce82a856336ff65922409d489",
+    "Lib/GLn/Dual.lean": "5fa9e93d276e725981d9662c910d3e037e5058e3",
+    "Lib/GLn/SchurModule/Basic.lean": "e3d1f64e30083eec618362adc48ec3751fa9f489",
+    "Lib/GLn/SchurModule/GramMatrix.lean": "6d0e15488d93ce1b87d4a3dd00b0cecb4157076b",
+    "Lib/GLn/SchurModule/LeadingRows.lean": "1246a413c5db370ebd76b7b7ff73d6526663c331",
+    "Lib/GLn/SchurModule/MinorBasis.lean": "6bf152d3852dcf05c7db3361f909636c288a6029",
+    "Lib/GLn/SchurModule/Polarisation.lean": "54c3cd4e509565ba9fabcb4789156539bb356b3d",
+    "Lib/GLn/SchurModule/SchurMatrix.lean": "f9800059660dd6c529c14801d9d7e295d7838279",
+    "Lib/GLn/SchurModule/SchurNorm.lean": "0c6622827c82acd0f511f4fc80bf34f392b759b5",
+    "Lib/GLn/SchurModule/SchurOrthogonality.lean": "189d6ec0745b4a5394d7129b4443baa8b9de2676",
+    "Lib/GLn/SchurModule/TensorModel.lean": "ed52e62b39b1fd9aa471226c461d70852400dc76",
+    "Lib/GLn/SchurModule/WeylKernel.lean": "1579ad4546b714b24f8440fd9a09cdc714e137a6",
+    "Lib/GaloisRep/BaseChange/CommutingHeckeFamilies.lean": "70cc74fc37a186cd5973ab433ad9a3ac5b934a2e",
+    "Lib/GaloisRep/BaseChange/CongruenceLevelMatching.lean": "56780d7c67ccdda5b597332c10f1d858215b2b39",
+    "Lib/GaloisRep/BaseChange/Defs.lean": "80e4a1c48eed6f51a62ac1a90f4b76d66b064405",
+    "Lib/GaloisRep/BaseChange/GlobalRoot.lean": "ad7b93130c66877163a00b30c884d73c6cb0231a",
+    "Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean": "63be7acd09541c80cf00b11e6bfe33ade5dcae8d",
+    "Lib/GaloisRep/BaseChange/PrimeDegreeTransfer.lean": "43e782abeee6c799037ae8e38a01b6e5516d4e65",
+    "Lib/GaloisRep/BaseChange/ShintaniLift.lean": "59c6c07d1d1ac22d1f5e6c68ee4b901af0d9a1f5",
+    "Lib/GaloisRep/BaseChange/StepMatchingPairs.lean": "9e12118bc587500e849b7df828bdad700fde4b71",
+    "Lib/GaloisRep/BaseChange/TwistedTraceIdentity.lean": "bdbd55ac2463fb1aeb8f0675fa59218391d3ab20",
+    "Lib/GaloisRep/Hilbert90/TameActions.lean": "1c9aa0e02832dd049186e359c2a3aa2c5bc2d4dc",
+    "Lib/GaloisRep/Hilbert90/UnitaryGroups.lean": "f86e31791a1297c0637fc398906ab037c33f6864",
+    "Lib/GaloisRep/KillingPolynomials.lean": "6c7f5f0d8c49c58f956ee55adf7f627220ccfc52",
+    "Lib/GaloisRep/LocalGlobal/IwahoriCompatibility.lean": "4e8cbdfcb403d9523737e8f307c63155aef7ef1f",
+    "Lib/GaloisRep/LocalGlobal/LabelCompatibility.lean": "0e2664f9aeb702c9140632fb6b863e2438df84f3",
+    "Lib/GaloisRep/LocalGlobal/LocalFormTypes.lean": "32e6ac4ec2cbee2cd6ba848a1854e0a374d43182",
+    "Lib/GaloisRep/Main/AllRanks.lean": "54b55b4d791eb4003f2c7fcb538c8809bbbcf384",
+    "Lib/GaloisRep/Main/AttachedRepresentations.lean": "798011571b921c070a4c28aa627c14fbddcfd56c",
+    "Lib/GaloisRep/Main/CuspidalTypes.lean": "b97d36ae7890dcd214e15d024d2dc30759362d4a",
+    "Lib/GaloisRep/Main/Defs.lean": "0b9ee440c7abdc4d935bfdea373ae5ed41874abc",
+    "Lib/GaloisRep/Main/DivisibleSelmerModules.lean": "4d0860e29dd1881dec2622919cbb768d53febb33",
+    "Lib/GaloisRep/Main/LocalConditions.lean": "135c09a73b8e8f7205d3e18c129cac99b25d4d3f",
+    "Lib/GaloisRep/Main/OddRank.lean": "6fcef4762b89fe22a0743e374032d15cb1c82806",
+    "Lib/GaloisRep/Main/QuadraticStep.lean": "aaea1538caf1f432b56324b1f8a255bc7b16f1d4",
+    "Lib/GaloisRep/Main/SeedRepresentation.lean": "824e41df7464206186a4d820ea709818220cb379",
+    "Lib/GaloisRep/Main/SelmerModules.lean": "45d2b3555f2da7dea706e60885bedd9c941b7aef",
+    "Lib/GaloisRep/Main/SplitCase.lean": "869adc9676ce9858613b9bb5aa69dd8438ef2b3b",
+    "Lib/GaloisRep/Main/ThetaLift.lean": "275fc61f34709f3bf3dd7637ea3c2e3c98acfbd9",
+    "Lib/GaloisRep/Pseudocharacter/Pseudorepresentations.lean": "ce37b0c82ac34ff4b06ab725241a799de2cf3e7d",
+    "Lib/GaloisRep/Pseudocharacter/SemisimpleRepresentations.lean": "95d21b34f741899646fbd8e9629861468696be79",
+    "Lib/GaloisRep/TaylorWiles.lean": "3fe911267ca44d977a761e6305cbbd011ac5b9c0",
+    "Lib/GaloisRep/WeightCongruence.lean": "938eb6431a60e8417e873175f696a8af417d84a9",
+    "Lib/General/Algebra/AbsIntegrallyClosed.lean": "107166e3634af43e70bbae1c5ae11670254cb9be",
+    "Lib/General/Algebra/AdicCompletion.lean": "6e4f2377ceab92d13bfc829a509b3ce9c51c7459",
+    "Lib/General/Algebra/BlockFittingBound.lean": "54280b40f4445612bb16517d35d32edf74b2bfd0",
+    "Lib/General/Algebra/CartanMap.lean": "1c51beeea8ce649f8119ca50933ff9a8f411c810",
+    "Lib/General/Algebra/CohomologyBaseChange.lean": "1e790537bbf050c64f5572311bff7dd9688b6352",
+    "Lib/General/Algebra/FittingIdealsAndLengths.lean": "ba48fcca3e32d28e599b80b3ecd154c71589a634",
+    "Lib/General/Algebra/IntegralPowerSeries.lean": "31e628892b55e9326478a782e963734c92659dfc",
+    "Lib/General/Algebra/LevelModulus.lean": "6a62477b0c87a7f5ae024649ba732952d9dede0a",
+    "Lib/General/Algebra/LongExactSequences.lean": "7e9ad5a1bedc2efbeca417dc06f57829c8a13565",
+    "Lib/General/Algebra/MultivariatePolynomials.lean": "7dfc2cb1fbc0d82c3fa2aecdac655097e28fb93b",
+    "Lib/General/Algebra/PerfectAlgebras.lean": "8e22c18d0dd95a2b42d6698142fd9ee9dc8db958",
+    "Lib/General/Algebra/ResidueSums.lean": "f9659dbeb2faeedc1902b57146963931680a0f40",
+    "Lib/General/Algebra/SeriesBounds.lean": "7b4045c32e62dec9098c50e254c6d6e274e5dd3c",
+    "Lib/General/Algebra/SeriesCongruences.lean": "13bbd4a98af40ba371b4f930b6b4aae9fc3c552e",
+    "Lib/General/Algebra/SharpMinors.lean": "a811c544fa40b37f743fbb0b931626dd390b3526",
+    "Lib/General/Analysis/FiniteFourier.lean": "9eda034e2fe98d2578b832f50209aa39a2c1da9c",
+    "Lib/General/Analysis/FourierTransforms.lean": "7675590f34666dea204ae8296e4936447eb61243",
+    "Lib/General/Analysis/GaussianIntegral.lean": "b1ef68e17f165ba15ff4e752090019128a6ba441",
+    "Lib/General/Analysis/HolomorphicIntegrals.lean": "08144caead6efe103546387812433d078fdf07c7",
+    "Lib/General/Analysis/MeanValueAndTaylor.lean": "d3629191cce9949388df81112b0d49f439749a08",
+    "Lib/General/Analysis/PackingAndSobolev.lean": "e1190c8584d5ac25aa3c525b4b13dfa9a66fd82d",
+    "Lib/General/Combinatorics.lean": "9f41344ce8f0245409ae7832b47ffff4f3235d68",
+    "Lib/General/Geometry/DenseComplexPoints.lean": "d05d6f2ae1b68d28808866fffee87d9b93d98386",
+    "Lib/General/Geometry/EtaleCharts.lean": "6d75222abb25acebc33be5edd6500b06460ec25b",
+    "Lib/General/Geometry/GaloisCovers.lean": "4b2b865cd0bc1835f19a8b2694ff8b1fdf83c6ee",
+    "Lib/General/Geometry/GeometricPoints.lean": "79c1406fdb756b6cd37a4e98fc95efa14c3626a6",
+    "Lib/General/Geometry/LineBundles.lean": "762d8cb50df1c41971191bfef3ffe69a204a096a",
+    "Lib/General/Geometry/PointsOfProperSchemes.lean": "b551569a218bc787a31e5dd68cbafe34fdfe1b15",
+    "Lib/General/Geometry/ProjectiveSpace.lean": "e39baeea6fe42a579abccb28de302c61c1a0417f",
+    "Lib/General/Geometry/SerreTheorem.lean": "56884498a8f65c9405a9cbeb4bac47a34037cb39",
+    "Lib/General/Geometry/SmoothnessCriterion.lean": "fdf08fcd53c867131b82bfb437248d35b0489ea8",
+    "Lib/General/Groups/BesselGroups.lean": "8bf6d2de42334606113154387f307acabd517af9",
+    "Lib/General/Groups/CharacterTheory.lean": "80d3324db3e44312f477f8bdb404a42186aaee7c",
+    "Lib/General/Groups/CongruenceSubgroups.lean": "495137f1900bf5257bee03f941c2da7f29cf2258",
+    "Lib/General/Groups/IndexOfProduct.lean": "c189d97fef171fa35989b89278e608b5e737c633",
+    "Lib/General/Groups/ProfiniteCharacters.lean": "8af1407dfd447ff69624e6be163d1742070c959e",
+    "Lib/General/LinearAlgebra/BlockEmbeddings.lean": "6edc89746c0f489dcced492a5d6f01448e229644",
+    "Lib/General/LinearAlgebra/Eigenvalues.lean": "c027833e9e551c9b47751a6c54d997c3bebc200a",
+    "Lib/General/LinearAlgebra/GramDeterminant.lean": "8b57de84ab32b2cf09689b13a6d5e9c238edcb73",
+    "Lib/General/LinearAlgebra/HermiteForm.lean": "ba751f07255335517d7ebd8024b6a3622fcb1513",
+    "Lib/General/LinearAlgebra/HermitianMatrices.lean": "32c11861d0fddbba6ae74e2a9996f5c1868e7cff",
+    "Lib/General/LinearAlgebra/IdempotentRadical.lean": "494146c7fc66bd84c339f1bab1c5cb6990ec461b",
+    "Lib/General/LinearAlgebra/IntegralLattices.lean": "e9259c1f21c0e8ca76d2a1197f9a2e5437aa25da",
+    "Lib/General/LinearAlgebra/MatricesNearIdentity.lean": "0ea3249b1897bb71486b99c3e7de257923ec21a8",
+    "Lib/General/LinearAlgebra/MatrixNormBounds.lean": "3103a8a3965b4169dd1f304bb959d4babe00e0fb",
+    "Lib/General/LinearAlgebra/MatrixPolynomials.lean": "2f0e209c8b98c04e29747646ab690aea146d99ca",
+    "Lib/General/LinearAlgebra/MinorProducts.lean": "77c2c2d27e5e4d734b4d04e62a8cf8538b4c2ec8",
+    "Lib/General/LinearAlgebra/PartnerAlgebra.lean": "5c9b7d00f5fb85c0dd70bbc1cd5106b58c54052d",
+    "Lib/General/LinearAlgebra/PolarDecomposition.lean": "2d95a386630d067806cc092ee9b04c21640da03a",
+    "Lib/General/LinearAlgebra/TensorChains.lean": "dc25395d60ce0e359e2c393d7ebd0044dca1052d",
+    "Lib/General/Measure/FibreMeasure.lean": "6ffb713d20c65dda6a2bb00d1763337f8745aaf9",
+    "Lib/General/Measure/HaarModulus.lean": "a770ac4845961c706aa4dd5db9241d6deb6c2f96",
+    "Lib/General/Measure/HaarNormalisation.lean": "1a294da79ac1f699235a4b48757fa34cf6da3776",
+    "Lib/General/Measure/IdempotentKernel.lean": "83a88d0c7bc58c546c3c52716faa6ee357a3114e",
+    "Lib/General/Measure/IntegralOperators.lean": "c938aeca7b88d4a66987a6dff4c17ab978192daf",
+    "Lib/General/Measure/QuadricDisintegration.lean": "57180c5197c715f917ae77a16aba99c3100380c5",
+    "Lib/General/NumberTheory/CMFields.lean": "7307d2fc84ad6b75c0eb4ead871d262a40ae3591",
+    "Lib/General/NumberTheory/CoefficientInclusion.lean": "6122b0af21f3519b42547c3d1a64b5dd76d293fa",
+    "Lib/General/NumberTheory/CoefficientRings.lean": "1d4390605bbf0673d8a0e2e3223e6192770f028d",
+    "Lib/General/NumberTheory/EmbeddingsAndDifferent.lean": "1284200241f38d91ca84cee8a9d0ead5d01bab1d",
+    "Lib/General/NumberTheory/FrobeniusOrbits.lean": "9d90fe5657aa59b07ae9632911d69f5a7d6fc423",
+    "Lib/General/NumberTheory/GaussValuation.lean": "62b3664136a17414267857785b95b39a8b70d23f",
+    "Lib/General/NumberTheory/ImaginaryQuadraticField.lean": "6751eada5820ae1c50b718bc3d832ad94e65aca8",
+    "Lib/General/NumberTheory/LargeResidueField.lean": "b5ca7add4d60466d9cc9391877b7f2d33d10a1c8",
+    "Lib/General/NumberTheory/LatticeCovolumes.lean": "e89c045d30380fcd0770e0de6737d8357f95f15c",
+    "Lib/General/NumberTheory/PadicLimitsValuation.lean": "b39a58e13b9c2df80648df4b72386e25b85ec26b",
+    "Lib/General/NumberTheory/SUnitsAndClassNumber.lean": "d443a2d8a58bcc812b6c28ce99a2484ff9479138",
+    "Lib/General/Topology.lean": "a2def398631d6f376e80b68a111ceeafb02f156c",
+    "Lib/LocalGL/Green/CuspidalFunctions.lean": "c7f8aebc47f49399aad7bcaf0f2d6f7f2acb1f50",
+    "Lib/LocalGL/Green/HallAlgebra.lean": "2dc7ef511692b0144e6b2e0da0bab888ec492397",
+    "Lib/LocalGL/Green/LabelCharacters.lean": "17ed279dc4112ab3bebfe93bb575e7af7d9af565",
+    "Lib/LocalGL/Green/TauFunctions.lean": "bbe7d5f4c0408bf4d4f570f92d28d80d02b3ea51",
+    "Lib/LocalGL/Iwahori/HeckeDegrees.lean": "4bfc4da3628c746b24e28d1f452358305cb303ad",
+    "Lib/LocalGL/Iwahori/ParahoricStructure.lean": "c7a777f5e24116fa4b0584a1e091ff29a6eadf9b",
+    "Lib/LocalGL/Iwahori/QuadraticRelation.lean": "94c9f4858e41a113e9eb566b367631dac1f6364d",
+    "Lib/LocalGL/Iwahori/SortedExponents.lean": "767136922606100f350a3d8d85e6cb48917c0e5d",
+    "Lib/LocalGL/Iwahori/SphericalExponents.lean": "248fbe20a85c2191e350d11cba01a8b85b105646",
+    "Lib/LocalGL/Shintani/CosetDescent.lean": "af8bb57548d31582ddb98bf7b77a287454ff5964",
+    "Lib/LocalGL/Shintani/CosetRootChoice.lean": "fae8e643457c3414e99ad365b1227add12d5ffaf",
+    "Lib/LocalGL/Shintani/LiftingGreenCharacters.lean": "0f11f6eb8131dc081a3342c658d670df4cdf28d6",
+    "Lib/LocalGL/SphericalChainLemma.lean": "ea062181a1b38d05e0d4824dab7918908a26b74b",
+    "Lib/PadicComparison/Completion.lean": "39d3bed9bb65b2ee6ca08a9338991e7e9a774af8",
+    "Lib/PadicComparison/Crystalline/ComparisonMap.lean": "db56d1e9a0d4808a8ff478af48ca931159b81749",
+    "Lib/PadicComparison/Crystalline/DividedPowerEnvelope.lean": "b13d44b931e44d7d4194a5452b2c5fdfeee3e19f",
+    "Lib/PadicComparison/CrystallineFrobenius.lean": "518aef235d520f62c101ed6e14560a496aaf5a96",
+    "Lib/PadicComparison/Descent/AlmostDescent.lean": "2a6b197c8d043ee3b4e0ea46078918ccdc6fa2c3",
+    "Lib/PadicComparison/Descent/TestCategory.lean": "dc7579514b393a492316ae5bfdc00d679a70dded",
+    "Lib/PadicComparison/Descent/TestCovers.lean": "56b51f07f47a141a7b3deda7c1643618021f7fda",
+    "Lib/PadicComparison/Duality/GoodPairs.lean": "03adb1fac78a64f73d4debef8496a931dcdce0be",
+    "Lib/PadicComparison/Duality/LineIntegration.lean": "57e919d19434a8e47b4c143fcbb345ecbba57d75",
+    "Lib/PadicComparison/HodgeTate/ExtCocycles.lean": "69f40b613669328cb757e1c883db0658e32330b2",
+    "Lib/PadicComparison/HodgeTate/GaloisWeight.lean": "f9db326b60e3192529c87693c88ffec38df7307b",
+    "Lib/PadicComparison/HodgeTate/GenericFibre.lean": "92bda81162169eda88d488a389836a730a905956",
+    "Lib/PadicComparison/HodgeTate/Map.lean": "91afaf9c25a351d4e02cb04918eec9270e26ca42",
+    "Lib/PadicComparison/HodgeTate/PeriodMap.lean": "b41984d024c1a0d37ed344c48f00a6b6a1f40dce",
+    "Lib/PadicComparison/Primitive/ComparisonTheorem.lean": "66645dccd6d7b8968ce7f5b5a5e56f78bffa7d6e",
+    "Lib/PadicComparison/Primitive/PeriodCoefficients.lean": "c86fd1f7739789fc57a54ab89a1794f1920829f0",
+    "Lib/PadicComparison/Primitive/Periods.lean": "95598115d6813477053b17373d1d4e30a5733b11",
+    "Lib/PadicComparison/ToricTower.lean": "e25dbc915a82604250dc0433de31a54e563d8c0f",
+    "Lib/PadicHodge/ArtinSchreierSequence.lean": "c3c0789f40f18bb08f7464fc70757180a9197f5d",
+    "Lib/PadicHodge/BlochKato.lean": "eb1273af819c22f0e3673aca0eb0c02ad849e6f5",
+    "Lib/PadicHodge/Characters.lean": "0d4cdd68558a2c249538afc97af87947ebf700fa",
+    "Lib/PadicHodge/Crystalline/Basic.lean": "6cfb275fa2f6a73ec50b79f28a6319ea0b5082c9",
+    "Lib/PadicHodge/Crystalline/FixedRatios.lean": "cb955b591c2c7de4b85120f0ebe3e4267277f464",
+    "Lib/PadicHodge/Crystalline/HodgeTateForms.lean": "cf4e85d2e0619442c6fd2442270823c1d79430b5",
+    "Lib/PadicHodge/Crystalline/HodgeTateJumps.lean": "bbc52446f2e0d95feee9dfd340fd24c2c4ffb8c6",
+    "Lib/PadicHodge/Crystalline/Regularity.lean": "b9b1fd23d3b1f91fef0623005c0667a2a588e560",
+    "Lib/PadicHodge/Kisin/Bicommutant.lean": "a1935050d4c10b2f1e9340cecda5fc89f04fb28f",
+    "Lib/PadicHodge/Kisin/Charts.lean": "21031a6ab2ebd8b7c0e7a11b41de0ba1a7adb240",
+    "Lib/PadicHodge/Kisin/FrameTheorem.lean": "0234882f29e222323d6a9b360b9012a88297eb3c",
+    "Lib/PadicHodge/Kisin/KummerChartDeRham.lean": "fd09efa9e5b2e00bb312856f25fee5b32a9cd008",
+    "Lib/PadicHodge/Kisin/KummerChartExistence.lean": "a4f31b13d8b7fa0ee3e957a5c0e7894f26d70a86",
+    "Lib/PadicHodge/Kisin/Modules.lean": "f59793395f0f8f2f2bcaf222aaeb434745703f4c",
+    "Lib/PadicHodge/Kisin/PeriodMatrixBasis.lean": "8eef53f937994711def892c7546ef9b3b033cea3",
+    "Lib/PadicHodge/Kisin/PeriodMatrixFrame.lean": "c59e1de944b3fd0ef4aa6db5068078b9b988017c",
+    "Lib/PadicHodge/Limit/CrystallineLimit.lean": "e532597b44bbd205fcf981880bc3406c1ff02f59",
+    "Lib/PadicHodge/Limit/TraceLimit.lean": "379cd7fa739cca2196e94565dd44bbb08c3c1b00",
+    "Lib/PadicHodge/PeriodRings/Ainf.lean": "3ca567327dca8b41488dc6f392a3934fb775e93c",
+    "Lib/PadicHodge/PeriodRings/AxTheorem.lean": "ed9e928b225a0eeed02b336c938cbb39f2e87114",
+    "Lib/PadicHodge/PeriodRings/CrystallineRings.lean": "f7ebe26b63d15c0ab597428c75373ac99a20cb02",
+    "Lib/PadicHodge/PeriodRings/DeRhamPeriods.lean": "a6fa30bc1d72ee3bf502eddb38ba4ae6556680ea",
+    "Lib/PadicHodge/RadiusLemma.lean": "650ed58c236023f975bf844a01ed7642c40a2300",
+    "Lib/PadicHodge/TateSen.lean": "5dffefac09f99b2c2a366f27aa16e9e26fe4ace0",
+    "Lib/Shimura/AbelianScheme/Basic.lean": "27f0ad060b27426a9a711d46283fe2d43bb8f42f",
+    "Lib/Shimura/AbelianScheme/IsogenyFlatness.lean": "966f370eccd396f02a85013cef41f698a308ab3f",
+    "Lib/Shimura/AbelianScheme/Pairings.lean": "f7b2a2390753ab322ff863093beb6d39ff368cad",
+    "Lib/Shimura/AbelianScheme/TangentCoordinates.lean": "2ec8057981203b735ae058af46c2d980b9c239b0",
+    "Lib/Shimura/ArcExtension.lean": "c807e2e9c7ad8592ba1039ca6526d7ddccb81cc0",
+    "Lib/Shimura/ComplexTheta/AppellHumbertData.lean": "1325f8454412763872c5b3c525c5cdc38f9dc9bc",
+    "Lib/Shimura/ComplexTheta/DimensionFormula.lean": "94eb8e243e6adc9c676b370050358d5e051e10fd",
+    "Lib/Shimura/CongruenceRelation/EichlerShimura.lean": "8e2da3afba4223ecab967f6b493132ffd3993015",
+    "Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean": "a1bb5a3feae4974805c7c757f6e174f97a498b7b",
+    "Lib/Shimura/CongruenceRelation/KernelReduction.lean": "55e106c969158b3ea7f6378073e092ed47779274",
+    "Lib/Shimura/Deformation/TangentBound.lean": "ba3478fd7544ee38f1520def2f423262bfaf9f88",
+    "Lib/Shimura/Deformation/TangentCount.lean": "991a6ce90ce632b9651f72a514a272ed8fe2b442",
+    "Lib/Shimura/Eigenspace.lean": "c9d84f8b44836b12786f4d4de9ddf22fe2a31ab5",
+    "Lib/Shimura/GoodReduction/GaussSums.lean": "d2201506a9d253aac04106c778595dddb8eaca41",
+    "Lib/Shimura/GoodReduction/MultiplicativeNorm.lean": "30c6674e1126f5a184df2c15feef1338980bbc54",
+    "Lib/Shimura/GoodReduction/TorsionSizes.lean": "eb73739d773a198ca89d3322483d596011a5fe87",
+    "Lib/Shimura/HeckeTower/HeckeData.lean": "27db02942d41bc84ec0bceccf635a4e1434397de",
+    "Lib/Shimura/HeckeTower/Model.lean": "025db37c3c9f84083050a7fd3dce4b513bc83965",
+    "Lib/Shimura/IntegralModel/BallImmersion.lean": "744d9b74314eef84d2c311d70b37d6e9c05f5d32",
+    "Lib/Shimura/IntegralModel/PELDataExistence.lean": "a99178bd9e2187d22aec7f679067b4073542dee6",
+    "Lib/Shimura/IntegralModel/TowerExistence.lean": "f378846c366a60e6200495d9fc28e23501ed5a3f",
+    "Lib/Shimura/IntegralModel/UniversalFamily.lean": "5bc8fb438aaba4251747576afa35b5b4b9f1d86d",
+    "Lib/Shimura/ThetaGroup.lean": "3e90e8bf89d5a0b2985d74e2b902031c486f9ff3",
+    "Lib/Shimura/ThetaModuli/FamilyFromPoints.lean": "eef569b43c62d5b1e70e0610196044b9438a5ee8",
+    "Lib/Shimura/ThetaModuli/FlatClosure.lean": "2845f4a1165504272882aa91a644a5522da22c15",
+    "Lib/Shimura/ThetaModuli/PELThetaTori.lean": "20165317ac25c8b7d4d92dee5dca0f6e8f4541c9",
+    "Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean": "3f12c6abec2b1981ba32a353fdc27a4a2314a5c0",
+    "Lib/Shimura/ThetaModuli/UniversalFamily.lean": "d0b65dd404c3bc4594ce052c7abc36bb3b2ab1b2",
+    "Lib/Shimura/ThetaNormality/NormalGeneration.lean": "d5a4b66ff0a13cab1186c16e066e3535d90058e7",
+    "Lib/Shimura/ThetaNormality/RiemannRelation.lean": "15db797d7b6c5a503f9bffbad431eb6c3a9b17d7",
+    "Lib/Shimura/TraceFormula/DefiniteTrace.lean": "9f6bc27f429eb9707e29e804ef2f1be2b902b123",
+    "Lib/Shimura/TraceFormula/MarkedDefiniteSums.lean": "b84878841f267d512a4675980ab591eb16a209b6",
+    "Lib/Shimura/TraceFormula/TestFunction.lean": "aebeb0e57ac831c665de15860d84bf50fe9a6dbb",
+    "Lib/Shimura/Transfer/Lefschetz.lean": "5fbb9997a7c07e7462260fb64b08a1c3739a4049",
+    "Lib/Shimura/Transfer/MarkedPairs.lean": "c6b7180fcd39476f69468283048b0b9e6be6628a",
+    "Lib/Shimura/Transfer/WeightOccurs.lean": "6860e9e5aaf989274dc8209d2dd0a40cf54ffe86",
+    "Lib/Shimura/Uniformisation/AdelicFrames.lean": "1981b1c6150f2fe60e8c900b3c2f06de15d8b78d",
+    "Lib/Shimura/Uniformisation/AppellHumbert.lean": "c10fafc2ed4f9a99876c18912d9ad631b593f46e",
+    "Lib/Shimura/Uniformisation/BallModel.lean": "e2bf12f3ad61e14d7422580b6d0b3ea6725fb267",
+    "Lib/Shimura/Uniformisation/HolomorphicFamilies.lean": "39c7bf55e64a9642585ea76ee4f1c52601835673",
+    "Lib/Shimura/Uniformisation/LieExponential.lean": "71123b58ffcebfbaa57afc4530a196d950d434c0",
+    "Lib/Shimura/Uniformisation/ModelExists.lean": "ee86c6c7dd2f13454820f4db664450ad052bd16c",
+    "Lib/Shimura/Uniformisation/TorusModel.lean": "8547b57840a8503f5fd7fd2a528fa7fb5994a97c",
+    "Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean": "5524b3727d8c00636615893147a5201e86aec02e",
+    "Lib/SiegelWeil/Formula/StrongApproximation.lean": "82b78e62a0d27b1042df023cb784e421ede72cf8",
+    "Lib/SiegelWeil/Formula/WeilRange.lean": "6fdb58c8aff32f5fc65eff4b7ed60908da67d902",
+    "Lib/SiegelWeil/Mass.lean": "8c382cb144a95ac9589edf4b54f3ed5cc50d9e17",
+    "Lib/SiegelWeil/NeighbourLattices.lean": "003e7e30b878a8b82e9c80e2c2c298e857799598",
+    "Lib/SiegelWeil/OneVector/ClassGaussSums.lean": "d277b838c42aee0a879c8107fafb715427c36c84",
+    "Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean": "f3d1734da0f081d360a01731c206ecb950de30be",
+    "Lib/SiegelWeil/OneVector/ResidueClasses.lean": "7a72cd7414bf36a278bf1651bd64352544249a99",
+    "Lib/SiegelWeil/OneVector/SemilocalDensityBounds.lean": "9eca96ffa2b67f3a5c7434546b9dca8fd4952b59",
+    "Lib/SiegelWeil/OneVector/SiegelClassSum.lean": "12f058548f15e92513f42d1cd6a18d8d21281e22",
+    "Lib/SiegelWeil/OneVector/StandardQuadrics.lean": "82e1dae921b0d510e598140bddc97f2e27a86bae",
+    "Lib/SiegelWeil/RallisInner/Doubling.lean": "7653a087b992ec230c46b780bc1e08cb49222e1e",
+    "Lib/SiegelWeil/RallisInner/SharpData.lean": "c62ac2ef1120218e0f135dd5eda1d8e5ee8460b1",
+    "Lib/SiegelWeil/Reproduction.lean": "8d9372ea4256c0c40ba0bad885eeb5cd79acee1a",
+    "Lib/SiegelWeil/SingularForms/CentreCoefficients.lean": "fc84a9f7a26109c9d1a36169b026e62bad5db02c",
+    "Lib/SiegelWeil/SingularForms/UnimodularCoefficients.lean": "584ddd7bb9d717d73d2cf8b15194bd42c8b80e6e",
+    "Lib/SiegelWeil/Tower/ConstantTerm.lean": "e81e0c5d5a7ced273f18ea0ca697434ffab062be",
+    "Lib/SiegelWeil/Tower/FiniteTateIntegral.lean": "ca3239803336d75d3a686734df8a6fe12528ed5f",
+    "Lib/SiegelWeil/Tower/FunctionalEquation.lean": "60382061fd97d024997d9ea6905e1ca89243ee8c",
+    "Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean": "4bf0f8e9fc4763dd3fe98b5da43c0ea288bbe3ad",
+    "Lib/SiegelWeil/Tower/LineGaussSums.lean": "a33653425c190baaaf6d39db9dcbd6aae6d703f6",
+    "Lib/SiegelWeil/Tower/LineTerms.lean": "01a30f5a452499bc6a9becb9b86fd2ddce9fc53a",
+    "Lib/SiegelWeil/Tower/PrincipalIdeles.lean": "be074474f3d34aee1b02ffc32ca4824470c978d0",
+    "Lib/SiegelWeil/Tower/RealConeIntegral.lean": "34f494ad2860f1bff73a418f6c1fbb194fa8bf87",
+    "Lib/SiegelWeil/Tower/TestVector.lean": "179cbf632efb40afc9d0a27c16a23dde1bc3575b",
+    "Lib/SiegelWeil/UnramifiedSeries/RallisSeries.lean": "8fda980952476a15f58c3c1242b3eac8c21751e3",
+    "Lib/SiegelWeil/UnramifiedSeries/VacuumCoefficients.lean": "0812b48613a6075c78ec4d79ccfaf0f2f99faf1b",
+    "Lib/Speed.lean": "22033419eeaae6ba487717a1f7a1f7f4699482c4",
+    "Lib/Weil/CompactLift/DefiniteThetaLift.lean": "eabdc4c6d18d14612177ca3fe11e9b27d84bc649",
+    "Lib/Weil/CompactLift/ThetaKernelDefs.lean": "bf7e1b2dc6514198a1a22500fab967f39b1d0566",
+    "Lib/Weil/Construction/AdelicRepresentation.lean": "5b6a2897be93a262dc1987879f7faef0ec3eddcd",
+    "Lib/Weil/Construction/CanonicalTheta.lean": "64564b2cdcb6b58974d848d12f4edaabd32ce0f6",
+    "Lib/Weil/Construction/FiniteCocycle.lean": "31011c3aa9244b3eb01447ff243082cc39e04462",
+    "Lib/Weil/Construction/FiniteMultiplier.lean": "be310c131ec94bbd575b09d709de2c2c05e33c9f",
+    "Lib/Weil/Construction/FourierInversion.lean": "8b12f6ceabdc1d45c7d6490a8cbb8c9c0aa1ac04",
+    "Lib/Weil/Construction/HeisenbergModel.lean": "fa66cf13a2150780b56f1514746bcee4d00d10c3",
+    "Lib/Weil/Construction/ProductsAndTransport.lean": "eb9f5b164522b837a71909b898927177f4e6cb43",
+    "Lib/Weil/Construction/ThetaDictionary.lean": "f8265fc2c06dfe2a734c5762e5c9cb0303c42fff",
+    "Lib/Weil/Construction/ThetaJets.lean": "c7ed17aac42969997072b1b5dd121f062f991547",
+    "Lib/Weil/Construction/VacuumProjections.lean": "29c72a9e52abc8634208d0dde774cc697c513569",
+    "Lib/Weil/Construction/WeilData.lean": "ceb2c06f66e704f84e22611c364b67d9a0db6aa7",
+    "Lib/Weil/Construction/WeilOperators.lean": "88835dd0837843104a543b618174e66841a5c34c",
+    "Lib/Weil/DualPair/Defs.lean": "e6aecb8c8719ec3e2a1cffd586a0b2d79b185110",
+    "Lib/Weil/DualPair/FiniteAction.lean": "f85b70dace5a6bb2a5123aed4acfe92f16bc98c1",
+    "Lib/Weil/DualPair/Flip.lean": "65fd2f5b31f30e581f2b59dc14b038b025c8fb23",
+    "Lib/Weil/DualPair/GaloisLaw.lean": "699b96aabaf3b7c688545f6a6a636e132dd0220b",
+    "Lib/Weil/DualPair/HolomorphicData.lean": "bd4bef5f126b3583ae3e71af827ee624e2f8f63c",
+    "Lib/Weil/DualPair/KernelDecay.lean": "547ef0d0ad5fd55ecd31ccb9f09dd2ecacd9b60f",
+    "Lib/Weil/DualPair/KernelLaws.lean": "e46398141cff9e229e8e9c9af2e2ad63171dcfd2",
+    "Lib/Weil/DualPair/Kronecker.lean": "62b2f1633dcd56d9c0e32f3f792bfff1578670b0",
+    "Lib/Weil/DualPair/MixedModel.lean": "0c67ee04dfefa693171c0d8ddfd7ddfabf967248",
+    "Lib/Weil/DualPair/ShortIsotropicVectors.lean": "d9f8dd7001d379f59cd9ba2f1eaf4e5ef6e31d1b",
+    "Lib/Weil/DualPair/ThetaIntegrals.lean": "b8a961e38323743d3d64ecfbfdf52a0659d1f218",
+    "Lib/Weil/DualPair/ThetaLiftConvergence.lean": "edcaf7b942e7eabcdd8102cb781dbdfa6f3bf02e",
+    "Lib/Weil/DualPair/TwoEdges.lean": "903184a8cb8efb77238f0c852a11623fd0c55991",
+    "Lib/Weil/DualPair/WeilAction.lean": "ddab7f96484ba488ba9b84b48841fc7fa33eecdd",
+    "Lib/Weil/Fock/Basic.lean": "fd45706b5c54f907f5e4f51db98d3924d54dca92",
+    "Lib/Weil/Fock/OscillatorPair.lean": "6c3af86e7587db780163d429b4f218685c8412df",
+    "Lib/Weil/Fock/PolynomialVectors.lean": "b9a6fdfa4145871c5eb4a740d6ee89da7d226472",
+    "Lib/Weil/Fock/WeightedNorms.lean": "3766eb47061deb2b025975b22502d6e6f582c2b8",
+    "Lib/Weil/Lift.lean": "5c0eb339f14cf938627cad331de96501a6e296ab",
+    "Lib/Weil/MixedModel/AdaptedSplitting.lean": "0a196d61aefa144b45b1cf543fcbd259ba5e3246",
+    "Lib/Weil/MixedModel/FockSections.lean": "1d97be88d27dc74c57618c4b53546cd3a5986244",
+    "Lib/Weil/MixedModel/IsotropicSplitting.lean": "d26d0f121c9be8b280e82b2c740fc30426c3f072",
+    "Lib/Weil/MixedModel/NamedData.lean": "4dff0a9986cfeb2762e1758c63d05686e8b835f9",
+    "Lib/Weil/MixedModel/RealTheta.lean": "b2e57121260dff691c9d3c7c71ccd05abe37e85c",
+    "Lib/Weil/MixedModel/SchwartzBruhat.lean": "e84a87021d4a42c516e6ae732f92b1ab246d536c",
+    "Lib/Weil/MixedModel/Slices.lean": "23984b00aef597168ed3acdcc22df10097056af9",
+    "Lib/Weil/MixedModel/TargetZeroTerm.lean": "e60ba808120a91aef95b6e423450b489c888e64c",
+    "Lib/Weil/MixedModel/ThetaInvariance.lean": "9833a44aba1233e591939a242fdd23d2829aa1d9",
+    "Lib/Weil/MixedModel/ZeroTerm.lean": "63afa805867935f3590dfe89cf460ba8ba645b77",
+    "Lib/Weil/Periods/BesselIntegral.lean": "85935f3b2683da300fcb3eac0b22b5fd1ac67543",
+    "Lib/Weil/Periods/ConstantTerm.lean": "298f3c204b84243bae4eeb4022bcee7259ecdcd0",
+    "Lib/Weil/Periods/DescentVanishing.lean": "37972ab294e6d8902d3f07496152c0b5b38bbcb0",
+    "Lib/Weil/Periods/Equivariant.lean": "ee1aa677a53edd8a91a6ead4f62d7662bead5713",
+    "Lib/Weil/Periods/GradedLattice.lean": "f40fc028f5b60c5d47d870c3606d96d22455e7d5",
+    "Lib/Weil/Periods/Grading.lean": "625a2a2f230341ca5b443e459d5fc5d39daa70ac",
+    "Lib/Weil/Periods/LatticeBounds.lean": "2aba901d4063275c5424aac863257793f486f587",
+    "Lib/Weil/Periods/PointLattice.lean": "3901706bc7847312ce36e1b31989b5054904c076",
+    "Lib/Weil/Periods/RealAndFinitePoints.lean": "43de386feded4d699328163b5d052374b9542b7f",
+    "Lib/Weil/Periods/StringPowers.lean": "c5a3c285ff1f31f055a6a8b21d8b208ad705fead",
+    "Lib/Weil/Periods/Unfolding.lean": "0d97c14cd78f81c226c3ba2aee539d76616781bc",
+    "Lib/Weil/Seesaw.lean": "0d000bcb34b64b0463cd78cc76191b43a991190f",
+    "Lib/Weil/TameGaussSum.lean": "10c5b30a88813a25228ceb805c7314d9b35ad3f2",
+    "Lib/Weil/Unramified/HeckeGL.lean": "1121836f350737fb48904bb9f8c16047fa164839",
+    "Lib/Weil/Unramified/HeckeTransfer.lean": "af074e89f6773d19903c24aedaf01c5ff8f6023a",
+    "Lib/Weil/Unramified/SplitHecke.lean": "5aca00c986e0474cd0b8334ea3160af50b76cc7d",
+    "Main.lean": "1adf4187a938510363cdb0dde0a6d628ff39c600",
+    "New/Appendix/DiscreteSeries/GaussianShape.lean": "23ccd20d4a305fd108353f0107b1478c47a856b3",
+    "New/Appendix/DiscreteSeries/Localization.lean": "935e21a8f668797bed7b12bedb4f6c41687b2f33",
+    "New/Appendix/DiscreteSeries/MinorSecondOrder.lean": "4bc76df33c8563a15be045dd5e74feb149f7e2fd",
+    "New/Appendix/DiscreteSeries/OneMinor.lean": "c239b127af8f6eb229de150a4b26999ee8862020",
+    "New/Appendix/DiscreteSeries/Periods.lean": "1742b69c0e5eea8aba5755111fbeeef01b84f8c8",
+    "New/Appendix/DiscreteSeries/PositionGroup.lean": "93df9359a42cfba3397878b8af6c68287b491a16",
+    "New/Appendix/DiscreteSeries/Positions.lean": "86049663bdfd956b2475d84e9aa49289ccb047a7",
+    "New/Appendix/DiscreteSeries/StationaryPosition.lean": "4cc906822b5f2a90d8df14e9c4dbe9e3552f7a28",
+    "New/Appendix/DiscreteSeries/SteepParameters.lean": "82a93816a133342769d49157ba89822f6a602cb9",
+    "New/Congruences/FirstOrder/AuxiliaryPrimeTie.lean": "f93465aa6fd708e65c655f7e8549c8c50c66bb02",
+    "New/Congruences/FirstOrder/DenominatorBound.lean": "a7fc4e096bf7ec1998565fd51bd333971a9c6356",
+    "New/Congruences/FirstOrder/EvenClasses.lean": "1e524de7c2a5c016d014cc441441b6eb25ac6f2d",
+    "New/Congruences/FirstOrder/FittingBlock.lean": "b4fc79b146c702955cd05259e810442b676bbda4",
+    "New/Congruences/FirstOrder/HeckeStrings.lean": "0cf3729363d1cc246b02ec4e8a397f5a61feaf93",
+    "New/Congruences/FirstOrder/KummerMaps.lean": "f2c2023d4b2ac50d4b68cbcdceba32408fbe4373",
+    "New/Congruences/FirstOrder/OnePrime.lean": "41be2cfa50713e4a61a3533576a926f704fd2fad",
+    "New/Congruences/FirstOrder/RibetElement.lean": "7d1087d880d58b22825fddb422ab5a097a1d7734",
+    "New/Congruences/FirstOrder/RibetLemma.lean": "7e5b9aaf1495f8e8793942a98d392a2e95ff5e03",
+    "New/Congruences/FirstOrder/RibetMatrices.lean": "c12198eddb333db31d3d3faa93630feabf05eb69",
+    "New/Congruences/FirstOrder/RibetMethod.lean": "4d2c24c686ff2b09881033ba211fb498ec023931",
+    "New/Congruences/FirstOrder/TateTwistCocycles.lean": "806957ddacdfa840333b3c74a8412b4175b6630d",
+    "New/Congruences/FirstOrder/TiedTraces.lean": "e32ea30da2620ccc1c164008adfd13392de1bb20",
+    "New/Congruences/FirstOrder/TraceRelations.lean": "3f62fc7fb7c8167f99229291565a2d3e655d2dce",
+    "New/Congruences/FirstOrder/TrianglePrimes.lean": "4098e83ecc5e87d829c8a622aeb4aae32492479b",
+    "New/Congruences/FitTwistsExist.lean": "84a942f9e72a7f5909868d10fa267503da91ea72",
+    "New/Congruences/GaloisRepresentations/AttachedRepresentations.lean": "ed41379fb011780d4326557db5c183b7e1eab710",
+    "New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean": "8e4c23cdee40a2ccbc90e8761e57ea939d4dfcdf",
+    "New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean": "2bac5e6a29aadc68fdcda8190ef469c91ec0e258",
+    "New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean": "b7633e679dc2da4a04b597cb09b6f8059e2ebbd8",
+    "New/Congruences/GaloisRepresentations/SelmerHypotheses.lean": "0552f353203d8b05a843f083130adb8a7fcd1c2a",
+    "New/Congruences/Lifting/CupOrthogonalityBounds.lean": "997b9f712533e13bf469a8c8bd8f27e6b05e17aa",
+    "New/Congruences/Lifting/CupProductBound.lean": "814549e31290c972495d734b3fc08266c6de2a5e",
+    "New/Congruences/Lifting/CutExponentBounds.lean": "e81b826cae86ed5aff6d93989c384a69a49695de",
+    "New/Congruences/Lifting/DeepPoints.lean": "3cdcb418de4d1de507b1ad157748946b343bcb9e",
+    "New/Congruences/Lifting/ExponentLattices.lean": "0682df48bc8738f3e6cded5d391939c9940b8b94",
+    "New/Congruences/Lifting/FewLowJumps.lean": "c84fb7e21352115392cba5fb4f5105c5f775b7d1",
+    "New/Congruences/Lifting/HodgeExpansion.lean": "a0a0d9dde3552e5e9b8c042b6bfaef8bf25a643d",
+    "New/Congruences/Lifting/LongGap.lean": "041d6bd49b270167da40a38cf2a757d05355a826",
+    "New/Congruences/Lifting/SafeMoves.lean": "0c2e29f6585fbdde02e104abce788240b6904d2d",
+    "New/Congruences/Lifting/SidePoints.lean": "5c638bd7f28d55fe54b0d4c1b0146d4b687938d0",
+    "New/Congruences/Lifting/TameCharts.lean": "0e16f8de4cf14969215433fcc4d7297953e97ef8",
+    "New/Congruences/LocalLoss/Basic.lean": "af913f5abf3b1a5ededcd506b3edc0514c6ea295",
+    "New/Congruences/LocalLoss/CrystallineCocycles.lean": "8ffd67a7e4a8963d73107e6296c77d3de6c74f2c",
+    "New/Congruences/LocalLoss/CrystallineDefect.lean": "d6b00b372d71a17ffc67725affb0958c5b53c213",
+    "New/Congruences/LocalLoss/LocalLattices.lean": "75c43ad35764e5e61d3f631c2c53912c92d45007",
+    "New/Congruences/LocalLoss/TateDualBound.lean": "cb90aa47d9a5d9a40ce17270ee47ca2772bc8134",
+    "New/Congruences/Selmer/AuxiliaryPrimes.lean": "93f286e7f627ec10c5b76842fd3877bad1f65847",
+    "New/Congruences/Selmer/ClassSums.lean": "37f5bd4a2e03e61abfce421118309d7ca2e3e1cd",
+    "New/Congruences/Selmer/Count.lean": "ab3b08614cf6b862a890acdd8f61648a9c8a9582",
+    "New/Congruences/Selmer/Descent.lean": "cb93dd46f57eb5cb6afff23a826c4065fa41b93f",
+    "New/Congruences/Selmer/GeneralTheorem.lean": "954169c8fbc974a8e56b1b5c467afc944e3b8751",
+    "New/Congruences/Selmer/LValueSystems.lean": "20514d27d180622d60dbd9849f8619f1e5158bfd",
+    "New/Congruences/Selmer/Line.lean": "1a20c53ed57880547c4770003a3cbc9e089cc07e",
+    "New/Congruences/Selmer/MainSummands.lean": "d4e32c4b852af75bad43d2e3350b81ee4b876fa4",
+    "New/Congruences/Selmer/Mirror.lean": "7e65a00fd5c45794dd69db380a1f9163c1d28150",
+    "New/Congruences/Selmer/OneSystem.lean": "6d59ab19880b8493ffd42ec9c8002a8aec7d1559",
+    "New/Congruences/Selmer/RootsOfUnity.lean": "b5ad128a2c44538e8783050a371e1e44af0c32d1",
+    "New/Congruences/Selmer/SelmerData.lean": "e15104286272e05b8334e9e4ceccb6a092a20b7e",
+    "New/Congruences/Selmer/StickelbergerLine.lean": "09293809c9435862cbda995fb8bad380bfece115",
+    "New/Congruences/Selmer/StickelbergerSystems.lean": "b9dfdf5be0fd7ad198d153f9501f3067ad363969",
+    "New/Congruences/Selmer/TwistingTheorem.lean": "3f5a5fc163a22758b93731ac87cc333e2f981b70",
+    "New/Congruences/Selmer/Untied.lean": "6142c17f6ae548bddab3df798113b72ed4e6100a",
+    "New/Derivatives/Divisibility/Count.lean": "9ce229fa6943cb5dc200f6e7bb6a56826bea972d",
+    "New/Derivatives/Divisibility/NormalForm.lean": "7fc19106ec95b54d6c0dfc331ee9a209ae7335d9",
+    "New/Derivatives/Divisibility/NullFrames.lean": "717dae5ab12a097d4f045f7f8ec7b3f768174b2f",
+    "New/Derivatives/Field/ChosenPlaces.lean": "fbea0f5517eeb931fb275287b37230085b69d30a",
+    "New/Derivatives/Field/PrimeDecomposition.lean": "eed95980471416055ceefdb7a5b75b3f188471a9",
+    "New/Derivatives/Field/WeilData.lean": "6dd464a3c96dbadabcaa73a0e7d920fb904dc6ec",
+    "New/Derivatives/FormalGroup/Exponent.lean": "1cb701d55bee29b29ae786151d7760723a186f8e",
+    "New/Derivatives/FormalGroup/FrobeniusCongruence.lean": "50d35aefb306e2b1b89fd49d339b854259d18129",
+    "New/Derivatives/FormalGroup/Resolution.lean": "e190d9d094a626b11863bb5449f5f0934589ea8d",
+    "New/Derivatives/FormalGroup/ThetaProducts.lean": "24800840a5773dcc2b264b681e22b813bb630b93",
+    "New/Derivatives/Sharpness/BoundAttained.lean": "95fc1fb8b13805ce9c96a3fe84f8c103d6d8f2f4",
+    "New/Derivatives/Sharpness/Cases.lean": "4de2655700125e0312574300e0a37e6c88c0e172",
+    "New/Derivatives/Sharpness/Couplings.lean": "de96c06ef8d3c8188cf780b6387ef34e18d71d38",
+    "New/Derivatives/Sharpness/LeastValuation.lean": "57023e123c8d731e02af8ce58748a8648b0c5c4e",
+    "New/Derivatives/Sharpness/NearPairs.lean": "c216adea4eff90172849a5b1d27d3541fe8e9d37",
+    "New/Derivatives/Sharpness/OneCurve.lean": "e9fde82256661a9349d8fbf6373f6b6963fd2e9f",
+    "New/Derivatives/Vacuum/Divisibility.lean": "06f6b6658ee1b356c0a6554c424cccd3f61cfeb7",
+    "New/Derivatives/Vacuum/IntegralVacuum.lean": "f735c9a79aafe8d2e5b135e2dfebfaa7871dff5c",
+    "New/Derivatives/Vacuum/JetIntegrality.lean": "14b025c82b24cea06fb949f39066303bd9703450",
+    "New/Derivatives/Vacuum/Scale.lean": "92da49bb43f63177994efa75c45be0d4b6ba62f3",
+    "New/Derivatives/Vacuum/ShortVectors.lean": "2c1500c15569621e6e7ab3624a65cb0a106d3160",
+    "New/Derivatives/Vacuum/StandardDataProducts.lean": "2713be8891cd6990e02a97217889fa10bdf3390c",
+    "New/Derivatives/Vacuum/TightFrames.lean": "44c55b5863496a8dc27bf54eaaa34292fef9da20",
+    "New/Determinant/AuxiliaryForms/DeepLevelPoincarePeriod.lean": "2c077dedea410264a24e8c918c0b8546ae28be43",
+    "New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean": "b838c7d88afbbb2ba16dd7059ba52da37d820a93",
+    "New/Determinant/AuxiliaryForms/DiagonalTurns.lean": "5ffe0cd29dff439f20c8996320c8e1ecdf5b8c92",
+    "New/Determinant/AuxiliaryForms/FirstPath.lean": "fc55d6c08d44e72b859014dc45f29ec0d0f7a1d7",
+    "New/Determinant/AuxiliaryForms/GridFirstColumns.lean": "815b2122169848571d1a640abb15fd426218780a",
+    "New/Determinant/AuxiliaryForms/GridPaths.lean": "fc45b488982f0021470fc2c177878b83a148b311",
+    "New/Determinant/AuxiliaryForms/LastPath.lean": "0b6bb9a5ca18305ad7297308411d2bccb5e3ebed",
+    "New/Determinant/AuxiliaryForms/PathData.lean": "c33bf98e9b4c257bdcad41c7511ddc4309e57c7c",
+    "New/Determinant/AuxiliaryForms/RegularParameters.lean": "ecaa425425d297409cd02c1e8a5fbed012b38bcb",
+    "New/Determinant/AuxiliaryForms/SpanningForms.lean": "347d4cd6c4f1d34f5081bd2f05fd78b42db2c6a9",
+    "New/Determinant/AuxiliaryForms/Turns.lean": "816cfa1ae67e66453f6d6af76417f6f3d3e56d5a",
+    "New/Determinant/Chain/ChainNorms.lean": "cde5e5e0d4a40be13b00dc022838191d2780c060",
+    "New/Determinant/Chain/Moduli.lean": "e3cd0e8c5105feb776a39e48e5468e79c0170e21",
+    "New/Determinant/Chain/NormOfChain.lean": "02e0f4522b73496a748419506dec76c6e415f112",
+    "New/Determinant/Chain/SquareLaw.lean": "2cc6166470f656127207e6f56f8f46d1cb1fb0d4",
+    "New/Determinant/Chain/TriangleLifts.lean": "12b017ba42a3524037119eca53c4a3cf3e7fdb54",
+    "New/Determinant/Chain/TriangleNorms.lean": "c3e4e706aa9ef7d8ad5d94ddef8465eaad7926a9",
+    "New/Determinant/Exchange/ConeImage.lean": "2bc0b37a897fa206c8732fa33451930d137496d6",
+    "New/Determinant/Exchange/EquivariantDifference.lean": "69a1efd4311aec8b263c206c88a8087abbd88cc3",
+    "New/Determinant/Exchange/ExplicitMatching.lean": "bebfb074a5e9613da4cdea17db2215c961f7fc51",
+    "New/Determinant/Exchange/LargeTriple.lean": "7f68573eed0b59e2b6d98325935e6567038b4741",
+    "New/Determinant/Exchange/MatchingPartners.lean": "6cb9939fb8e23441bce869d3c3292e48170d1dbb",
+    "New/Determinant/Exchange/NegativeIndices.lean": "6ca92758a2b89d555866b66bd436e75fd9c7bf25",
+    "New/Determinant/Exchange/OneSquare.lean": "4d5b2a346f83d9db13a693fdec719f86cc14b76b",
+    "New/Determinant/Exchange/RealVectors.lean": "45b9f20a4a4b07fa4eb353dfb7dc05d22b8e9bf0",
+    "New/Determinant/Exchange/RemovingPlanes.lean": "eaef3880a4726adac936fc735bd2d7398b871427",
+    "New/Determinant/Exchange/StableSpacesStandardData.lean": "c8fa9b13d3c6ad3262fd85fff1e17d698847a885",
+    "New/Determinant/Exchange/TheoremForPartners.lean": "cefd5a3a7293d3d303c2460786dfceb5089a650a",
+    "New/Determinant/Exchange/VanishingDescends.lean": "2df8605289673d41a987ef240c6e3d9dbd76d7b1",
+    "New/Determinant/Norms/AdjointThetaLift.lean": "e36fde5e4dead4c5b1ad9f1d84586cdf2c429a3e",
+    "New/Determinant/Norms/VectorKernel.lean": "0531a2670210c8f409c3e91061252da3672ace52",
+    "New/Determinant/Twist/FitTwists.lean": "27897e237e68320c4fb473e8ef98bde5c08f9265",
+    "New/Determinant/Twist/LongForms.lean": "bc473640e088d1977bf33b0aa377d60540f4e66c",
+    "New/Main.lean": "fc0ae69627d2e66c3d1d57815d42f0aac5823432",
+    "New/OneLift/ComparisonOperator/DeterminantProducts.lean": "030346cc8ede124cfeb649c2d676fa162639c71d",
+    "New/OneLift/ComparisonOperator/ExchangeData.lean": "7b0ee0953eeda998c465864203b3cdb001f79b46",
+    "New/OneLift/ComparisonOperator/FirstFactors.lean": "34facd58e957acac094e5f633480391606e5a7cf",
+    "New/OneLift/ComparisonOperator/GluedForms.lean": "77ce71b1aff8c95b977f283fd09d91d56c86541a",
+    "New/OneLift/ComparisonOperator/GluedLattices.lean": "83f1076d92197cf1870424dff659522ff411fdd4",
+    "New/OneLift/ComparisonOperator/GluingMaps.lean": "e162c6d6d22870776e550830ae808f0f04abdc4c",
+    "New/OneLift/ComparisonOperator/LineCoordinates.lean": "afc7194db5d2b1e88b67d504370aee3fac043432",
+    "New/OneLift/ComparisonOperator/OneExchange.lean": "54f727786977e9b7140f80c2a27f479035006dae",
+    "New/OneLift/ComparisonOperator/ProductsSpan.lean": "00cfb79a60e7e941c6686736b8e7e0faa988cf91",
+    "New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean": "8fdb85c83fd54d0f2ee2d0834d6b83e6662e368d",
+    "New/OneLift/ComparisonOperator/ThreeExchanges.lean": "0a17364df7400aaac53a6117440e2b3f2e8b3010",
+    "New/OneLift/FalseLifts/BottomOfTower.lean": "57a016862830b2b8f6bb6143eca61cd571d32699",
+    "New/OneLift/FalseLifts/HyperbolicPlaneStep.lean": "1ad3c8beea374c17f476a71310903e6dba0d50c4",
+    "New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean": "f2e7b6c79f36c23d53b60a6983983ada30559950",
+    "New/OneLift/HeckeValues/AlgebraicPartIntegrality.lean": "dd5a60fe20d181d6c04d714a497cf394b2d42c5b",
+    "New/OneLift/HeckeValues/AlgebraicPartSize.lean": "98233b6e18e7fbddbaae5fa6eee6cceaab74115c",
+    "New/OneLift/HeckeValues/CentralAction.lean": "ae89371477d6416d4dc049c3524350cc1fe22902",
+    "New/OneLift/HeckeValues/CharacterLift.lean": "dd52573e37d58cc03d714d83fb39b599124c2c1b",
+    "New/OneLift/HeckeValues/CharacterLiftNorm.lean": "dbab7c14ad18366594fbc9a9e0ea8576874ab213",
+    "New/OneLift/HeckeValues/PeriodAtOne.lean": "5412d62685a52bc6f8ed7ad1050d171188690ebe",
+    "New/OneLift/HeckeValues/TwistedRatio.lean": "fa642f4c337c42a4ae10d679b1ca3b352cb4fa5e",
+    "New/OneLift/HeckeValues/TwistedValueHeights.lean": "ddfc466fb70a096b21707df61c6a0af498151f6c",
+    "New/OneLift/LiftVolumeHeight.lean": "7773d1334443460b5c920472da37b9e4b77ddb99",
+    "New/OneLift/TestedForms.lean": "fd293523f52fdef03cf3f7353aaf941ccecff174",
+    "New/Reduction/Data/AdmissibleData.lean": "48f73664d37f8b5036fcff2bf642d7be5e259907",
+    "New/Reduction/Data/Existence.lean": "e2df35dbe0cd1e512a23724ffd974e42d94ef568",
+    "New/Reduction/Data/FieldsAndPlaces.lean": "8733169a23b1a0e4809eee3fb5e75416d5be66a0",
+    "New/Reduction/Data/LevelAndTwists.lean": "156a515389f13104ba9da19d8ce013f0b25c0d94",
+    "New/Reduction/Data/Magnitudes.lean": "937539ff2a4dd03acb9cc7f105f7bbe4bf314c18",
+    "New/Reduction/Data/Sizes.lean": "6007f8713e359ad70d320b6e7ce134cad278e424",
+    "New/Reduction/IntegralTargetForms.lean": "c39121100e39940b6d17a1502622298e512aa4c6",
+    "New/Reduction/Lattices/Colength.lean": "1fe6cf61d854f9034031f344af4971a7b1a1d78e",
+    "New/Reduction/Lattices/Heights.lean": "56e42b608193d6fb6a60b3a1c8c3809d1cbd0299",
+    "New/Reduction/Lattices/TwistedLattice.lean": "37ddbc9f9517d07781743bfbbf3cfbc060ec0530",
+    "New/Reduction/MainInequality.lean": "97f83ab52b2feb420e952a2722b4cef454b9e579",
+    "New/Reduction/OneSidedBound.lean": "99e5240de112527b739068b692e5007720d310c1",
+    "New/Reduction/PrimeSums.lean": "7f46e9f35bfc1c47ef62d8753757ec8735cec9f5",
+    "New/Reduction/ShortAndEnough.lean": "5cdf6a9a61c20ad5f69e7bd8109d307027833383",
+    "New/Reduction/Zeros/Criterion.lean": "5c06362a50e044d491423fb3d830bae6a50c0075",
+    "New/Reduction/Zeros/PrimeError.lean": "e37208a4e0d8567d47b9c4e38439790ebc3b979c",
+    "New/Reduction/Zeros/PrimeNumberTheorem.lean": "6618aced1c8dea8422627ee688fc323a005ba96c",
+    "New/Spanning/Bessel/Average.lean": "ed45d35e77efeec2ddbc6ed2b68f0f2cf0980815",
+    "New/Spanning/Bessel/Basic.lean": "3b274fec2892644e0d7d0fd6280323a5d9d26a2e",
+    "New/Spanning/Bessel/CutTailBound.lean": "a06560c397138b3a42de7cc3186bd8f39029f770",
+    "New/Spanning/Bessel/FillingData.lean": "a1a6140aaac1ff6564cfddc3c3c15926c3a772c5",
+    "New/Spanning/Bessel/GramSection.lean": "9f39826fcd9818ff1332535f7f343d92b17b36a0",
+    "New/Spanning/Bessel/LargeFunction.lean": "21dda1cefc1c8055ac184d2870a28c0de36f2a3c",
+    "New/Spanning/Bessel/MeanValue.lean": "09ae01e92808f2cb8dfe7791562225fb93ed46ff",
+    "New/Spanning/Bessel/OpenCellBound.lean": "bdb8d7c4b46b137a5b6652314ded69bf20edec30",
+    "New/Spanning/Bessel/OpenCellPairing.lean": "dc51bef6b2ac75c7cd17c3d67c1d3f54d2b6cc32",
+    "New/Spanning/Bessel/Orthonormality.lean": "de72c0f3a24b523b10df89a92381b5a7eec5c64d",
+    "New/Spanning/Bessel/SchurBound.lean": "8a82cd08e213dd8f2b223a783540f244a643207b",
+    "New/Spanning/Bessel/SobolevBound.lean": "b5651112faefa578a84f861600dbb65e80d39208",
+    "New/Spanning/Frames/BesselVector.lean": "3255b7f9e4aaa388398924fa8fb9ede0b67bba50",
+    "New/Spanning/Frames/Correlations.lean": "2feed7b76d19c9f2f19a7195a8bf636b5debd0bf",
+    "New/Spanning/Frames/Densities.lean": "11f91ef7bfb6202abfe2d490390794cc42ff5a9e",
+    "New/Spanning/Frames/Depth.lean": "391fe40e4b6452881bdab87138980ea9ad4b2c23",
+    "New/Spanning/Frames/FiberMeasures.lean": "8be88d3a98dc10db8f3b023a4378f461e47a6bf6",
+    "New/Spanning/Frames/FiniteDepth.lean": "5eed336a0bf5568d55a58f23d8a1622fcf306321",
+    "New/Spanning/Frames/FiniteShells.lean": "e2c9a3d392ade71c21efd4bf57c83cc3b535c0b0",
+    "New/Spanning/Frames/FixedLines.lean": "b834debeea29698adc9881b38f986d46dcbc554c",
+    "New/Spanning/Frames/Gains.lean": "7a3dd4b06976ea3899451ff97a650f9b924d31eb",
+    "New/Spanning/Frames/Lengths.lean": "7b09129c3663e06e7eee952920b9558d143f596d",
+    "New/Spanning/Frames/Levels.lean": "0fd34c3a562cad3dc5600d1a997980d0e68c5409",
+    "New/Spanning/Frames/OneFrame.lean": "d9f284ee18726c165f77a940bd84c828d89e9389",
+    "New/Spanning/Frames/QuadricPlancherel.lean": "a4f98eaa0c8e94f72d16f2b872cbb6f81f4551f6",
+    "New/Spanning/Frames/QuadricVolumes.lean": "1294c898d6bded95e946c35cfbee604f79f1d6dc",
+    "New/Spanning/Frames/RealBandLimits.lean": "6ff6b88cc1d3c0a83f3cad1ab4d978637df96f72",
+    "New/Spanning/Frames/RealPlaceGauge.lean": "4088fbc97c5eb6c07849c87384520cc79eae950e",
+    "New/Spanning/Frames/RealShells.lean": "b79cb50490be681d7ce9f6345b006ddd974b6f6d",
+    "New/Spanning/Frames/Shells.lean": "ca370d401b1962acf862358520e57dfa0d8587e8",
+    "New/Spanning/Frames/StandardLevel.lean": "440d699b5935a76de9e9a67a1a4eea4b95b917ed",
+    "New/Spanning/Frames/TopCorrelation.lean": "583862cfe2580f77dd052a35b0bab48144b7e790",
+    "New/Spanning/Frames/TopFloor.lean": "2989669d7908a5372414fd373dee4ad7014bb18e",
+    "New/Spanning/Frames/TwoGauges.lean": "f7c06e503ead311e8d1090f3b9d538b27a588e99",
+    "New/Spanning/MainTerm/BadTypes.lean": "2633c843367facd8e261933a53662e757a8c8195",
+    "New/Spanning/MainTerm/EnergyEstimate.lean": "60b017916ef217a4f8556240301d92bd1fa77c47",
+    "New/Spanning/MainTerm/FillingLevel.lean": "d97ff0fd16351d10247e149861b68906d2c660ec",
+    "New/Spanning/MainTerm/FiniteSieveSystem.lean": "33e5618eebdb57676deed5dbad0f4eaf5d2389a2",
+    "New/Spanning/MainTerm/Frequencies.lean": "f4a6fd74993585e96e70297a1ff7912d393cc23e",
+    "New/Spanning/MainTerm/GlobalSieve.lean": "68b227ea1310e160de910c346c3e503619007063",
+    "New/Spanning/MainTerm/GlobalToLocal.lean": "3e39a0cf3dc619437ecf3fb4b7cf67e440137a42",
+    "New/Spanning/MainTerm/KloostermanSum.lean": "589000b6ad49e6f5575c8d534926860b4a1681dd",
+    "New/Spanning/MainTerm/SiegelTopBound.lean": "90828943c16f504b44d0e0951f0b97c4e0fe94f9",
+    "New/Spanning/MainTerm/SieveSystem.lean": "408b4cfb6c5f3fa69245ddb4a135608ce92b8fdd",
+    "New/Spanning/Multiplicities/EqualMultiplicities.lean": "2a7e15a4c3f59f71ed7cb1f8e7c08302c18736b5",
+    "New/Spanning/Multiplicities/HeckeEigensystems.lean": "ed260f946bdfb66fbe3d821e507022e0d5b7919c",
+    "New/Spanning/RemainingTerms/BorderedDeterminant.lean": "2cb4d26594f3d961e2cda225516a9fe5329a2671",
+    "New/Spanning/RemainingTerms/Box.lean": "362e286b884334382298114c182a8046cb72bafe",
+    "New/Spanning/RemainingTerms/ColumnLattice.lean": "7ef9df07a63a514c6989b9ff25754f7811d9a3e9",
+    "New/Spanning/RemainingTerms/Count.lean": "1978ffd7969b8df8a3aa9a6aca15a31e69b776a4",
+    "New/Spanning/RemainingTerms/Cut.lean": "9474f7fe333c3fd78b2e9e11cdd6072a0e5635c0",
+    "New/Spanning/RemainingTerms/Data.lean": "df72908b356a809a92d6aa16246964e7dfd8562d",
+    "New/Spanning/RemainingTerms/Denominators.lean": "42ea9fbefed5a6596487a87ecd227a959eac433a",
+    "New/Spanning/RemainingTerms/Discriminants.lean": "1a9a5b38e384c6053bda4d155ffe78b77a85ab4f",
+    "New/Spanning/RemainingTerms/FrameCount.lean": "83cc942920af3fdc6469cb5d528a3b9d93ef13ff",
+    "New/Spanning/RemainingTerms/FrameParts.lean": "b8ca258d58c04402ad29583bd6aa8c63f5b90c41",
+    "New/Spanning/RemainingTerms/FramesOverLattice.lean": "328b09a78bd6993b323be23a73d79d4f44d8987b",
+    "New/Spanning/RemainingTerms/Gain.lean": "b2da3119db94c009a72161b0e27531830a2ff468",
+    "New/Spanning/RemainingTerms/LatticesOfCorank.lean": "ccd6650e56236c42184589419c343aa1bfb63f10",
+    "New/Spanning/RemainingTerms/LinkLattice.lean": "1c850a3676544e6963442bb2a8a4926fa2aa1407",
+    "New/Spanning/RemainingTerms/LinkVectors.lean": "d35fe05509d04fda831af1f82dd954ef6e3c84da",
+    "New/Spanning/RemainingTerms/OneRealPlace.lean": "b76bbbaf0a028e16a25549f97df2677cafd2b415",
+    "New/Spanning/RemainingTerms/OrbitSize.lean": "aedb6b147b8e9e522c91a113eac58b31701360d2",
+    "New/Spanning/RemainingTerms/OrthogonalLifts.lean": "d491e72f602b9b74a480866c4fc0ab09cba91de4",
+    "New/Spanning/RemainingTerms/SchurOrbit.lean": "21bc23d1c604928d56788e414738968e077c0ebd",
+    "New/Spanning/RemainingTerms/SchurTest.lean": "db75fa603da05633f315d87b2f5bdb8c4a82a090",
+    "New/Spanning/RemainingTerms/SiegelLemma.lean": "acb3db9a97f147e0b20ea5b4088f891ed01b1e6a",
+    "New/Spanning/RemainingTerms/Size.lean": "490c9ec4c99db5993d5e93ba8fc9d36505357769",
+    "New/Spanning/RemainingTerms/Sum.lean": "bc9eac92ecb398238d7fd81a1a38a0bb63c7f01e",
+    "New/Spanning/SecondMoment/FewTranslates.lean": "82f674740e21326fb1e22c6600035ce0addb9d62",
+    "New/Spanning/SecondMoment/PositiveType.lean": "2832d7465ef520ca8c216616ff2ca4e25c746e1c",
+    "New/Spanning/SecondMoment/SpanningTheorem.lean": "4b47ff63873e2e0b0a349be79900a1e47e5b1933",
+    "New/Spanning/Unfolding/AmplitudeSums.lean": "2d5516a3d27d3e238b1e241babbb43885ede5dac",
+    "New/Spanning/Unfolding/BesselFormula.lean": "ab5041d2e084b7ffd64d5d7af9e529c6ba99e3ac",
+    "New/Spanning/Unfolding/BesselLevelStructure.lean": "cac4c12a2e182db90d2a20791cffc8d59f186ca8",
+    "New/Spanning/Unfolding/Climbing.lean": "097ee6d75e4ba93f9f6da8419f6fd9696355c8ab",
+    "New/Spanning/Unfolding/CutoffIntegral.lean": "be263cc54be9c081292f1ce068884b5d9b503ed6",
+    "New/Spanning/Unfolding/FillingAdmissible.lean": "ab290c97b8a4731459743f3bde8af505054f8f91",
+    "New/Spanning/Unfolding/FrameMass.lean": "b09897e560bef46116511c2835474e54f24c8423",
+    "New/Spanning/Unfolding/Link.lean": "d0c749c1cea92c805a3cea6419d5a276bee324da",
+    "New/Spanning/Unfolding/MomentBounds.lean": "1ba2d84ad45d2d71d4cac68f2e9403b738e65c56",
+    "New/Spanning/Unfolding/Moments.lean": "7e8d06e869ff15cbae567cf88cffcf326a30a768",
+    "New/Spanning/Unfolding/Packing.lean": "edbcbfbe33913d4bbe1ebb8f85c2479907155821",
+    "New/Spanning/Unfolding/PoincareSeries.lean": "af45a5fca878ddf6f3ab4b93e158a4422e924c64",
+    "New/Spanning/Unfolding/ReducedGroups.lean": "7e2d16feb72170380d303746a3cf12ac0dcf021f",
+    "New/Spanning/Unfolding/ReducedPoints.lean": "2a65414f1b78cac07c1b1de41abf0c722445270f",
+    "New/Spanning/Unfolding/SeriesPeriod.lean": "64b3e95087bfef873240cc647d6c95e640b9f224",
+    "New/Spanning/Unfolding/Setup.lean": "a25146dcc5b2e7336854a6a90a41eb63db4ef865",
+    "New/Spanning/Unfolding/SquareExpansion.lean": "38629bcd65b24ada94f1e3522f1e6c0d5f07a9e7",
+    "New/Spanning/Unfolding/TermStructure.lean": "c951b3d4b82bbc9bc31b2836ca5fea8020e13673",
+    "New/Spanning/Unfolding/Terms.lean": "3c2f9e6160374d59011c5c3b4fa97dc108fc8a2c",
+    "New/UpperBound/Divisibility/ChainDatumExpansion.lean": "a0f9a505de5e9b6afde9194192d220063f8ab35a",
+    "New/UpperBound/Divisibility/ChainValuation.lean": "614d7735375d020e2519b70939860b6ae4b71e00",
+    "New/UpperBound/Divisibility/ColengthAtLevel.lean": "06e4c7595f746ea4f9fb2ee0465267d406415a34",
+    "New/UpperBound/Divisibility/HeckeEdges.lean": "71c637690829542325b1c92c5d8d18329113ec99",
+    "New/UpperBound/Divisibility/JetExponent.lean": "345a1e802d4b7df6d20f47417416d3b5c3b02571",
+    "New/UpperBound/Divisibility/LocalDivisibility.lean": "2ddec2f5f339980aba9a47a2349b4b5c2eb9baeb",
+    "New/UpperBound/Divisibility/MarkOperator.lean": "2ce23e2f887f665d8d056d850d12f6a78adddb8f",
+    "New/UpperBound/Divisibility/MarkedPrimes.lean": "5d773083cdf834b8269b3cd280c81b467c6c2029",
+    "New/UpperBound/Divisibility/SetupAtLevel.lean": "7515f36c5a0805d7871bc8f8bbe7cc0ec37976fc",
+    "New/UpperBound/Divisibility/ValuationAtLevel.lean": "3b58838c599acaf0a001e5a71400427b8be4bed1",
+    "New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean": "69811a37ca40f8ab9c55358f7f1f96df5518c11c",
+    "New/UpperBound/ElementaryDivisors/AveragingMap.lean": "8e0545ef884a077841a6252a345c1fae7db8147f",
+    "New/UpperBound/ElementaryDivisors/DefectCount.lean": "9296d384ee2da6136ed38c0a2dd2c84577692307",
+    "New/UpperBound/ElementaryDivisors/Depth.lean": "ab176c41789ed7b29c3b83bd781dc59d10c487a3",
+    "New/UpperBound/ElementaryDivisors/Edges.lean": "9312f41cc5f3809cdc0099bde007451bc1c51aff",
+    "New/UpperBound/ElementaryDivisors/ElementaryDivisorTheorem.lean": "29916f7c5d3b07f7e9aab9e92588cb0ec667588e",
+    "New/UpperBound/ElementaryDivisors/FrobeniusFactors.lean": "e4b36f795941028d8613cd10fca572454bca8593",
+    "New/UpperBound/ElementaryDivisors/InvariantAverage.lean": "85eb3f83e57363c0ca60a8f486a97457c29e4c58",
+    "New/UpperBound/ElementaryDivisors/PieriCone.lean": "a99213d04029a3703d68d7e9d8f311fc1513b8de",
+    "New/UpperBound/ElementaryDivisors/RootLemma.lean": "f161e03aac4527a0603ae48374bb79a46e153685",
+    "New/UpperBound/ElementaryDivisors/TwistingData.lean": "80ff78509ca767ce62225b81c6fc85207c429b43",
+    "New/UpperBound/Kernels/DefiniteKernelSize.lean": "a29634ca9217c9fd76daf3567adcb64b95f3fc54",
+    "New/UpperBound/Kernels/JetConjugatesAndBounds.lean": "561bb8cd39f7f1d3e1016ad7ee04b85160e3c50e",
+    "New/UpperBound/Kernels/ThetaLiftGauge.lean": "6fc9dd6d39e2343f786431a65a3967be69c9a66c",
+    "New/UpperBound/Objects/AuxiliaryPair.lean": "d7143c15f5a2502ee0c995217edd39b6262bbd6a",
+    "New/UpperBound/Objects/CharactersAtLevel.lean": "5144e9aa881b8ae9996e288da85a55598f767040",
+    "New/UpperBound/Objects/Columns.lean": "afcff440aad4768ae39a61a11e77934402aa2c72",
+    "New/UpperBound/Objects/InsertBlock.lean": "44d4f2046023bcd142a55d8cea032ef6f1bb64bf",
+    "New/UpperBound/Objects/LabelsAndIndexTypes.lean": "b8ce601bffcfb0c5b523cc3b6acb4db758bc67f1",
+    "New/UpperBound/Objects/LiftChains.lean": "6bfa25155a8f4aa7e3029bc02784391ab3518b43",
+    "New/UpperBound/Objects/LiftLawsModuloN.lean": "062be927e3f110d80999060498f822d0d4d4dfd8",
+    "New/UpperBound/Objects/Parameters.lean": "8bbe10571c05f82ff01a39bf18a6b71640039122",
+    "New/UpperBound/Objects/PoincareMap.lean": "be562ed23f780e9fd4669b5a25b52f7ad4a1e4a6",
+    "New/UpperBound/Objects/RowChain.lean": "3ce2e0b9c4016841e16270d4f4ebdc81d69d8922",
+    "New/UpperBound/Objects/Rows.lean": "59094eb232b118666fcec5ae0dc3894de6b99f0a",
+    "New/UpperBound/Objects/Weights.lean": "5a74d8efeb948e6dd55a81abb07706532d4f86e3",
+    "New/UpperBound/Seesaw/AdmissibleCombinations.lean": "9c90c090f850f89952e3cde196bd18d72ca8e7ec",
+    "New/UpperBound/Seesaw/AdmissibleEvaluation.lean": "c01e0a62f2c937b08120cd5ea5438f7e76ca0bf5",
+    "New/UpperBound/Seesaw/Cut.lean": "d7888f42af75612613729f5a4aa2022c321aeebd",
+    "New/UpperBound/Seesaw/EdgePairEvaluation.lean": "fade1bf126d4e50c2e802f9d02427d1fdbb2d459",
+    "New/UpperBound/Seesaw/Frequency.lean": "94c800643df8c97b12e495f4b51e68bd75453b0f",
+    "New/UpperBound/Seesaw/GluedLevel.lean": "e6e8bf552f916b01a66e297ce40aaaa3cd425ae7",
+    "New/UpperBound/Seesaw/GoodDatum.lean": "872c165dc29a781435b6e066f8cab5166d221c84",
+    "New/UpperBound/Seesaw/IntegralAsCosetSum.lean": "214a02db365bf89ceec38c5433ae7ccd7a5d514b",
+    "New/UpperBound/Seesaw/LevelIdeles.lean": "a03ea3b0a51c48035953b1d82b158420901f5c5a",
+    "New/UpperBound/Seesaw/NeighbourLattice.lean": "c2a1464e5ea01efd1ce8297cdbf5ed11b0d82ad9",
+    "New/UpperBound/Seesaw/NeighbourVacuum.lean": "f27c43afaafa4ba10391566559acc180ceba7ab0",
+    "New/UpperBound/Seesaw/Sandwich.lean": "53d852a4273b08df885a07e6f9a2a34c4d5542fc",
+    "New/UpperBound/Seesaw/SeesawIdentity.lean": "2934a43e3c6e6072f4834db873a6ec167680b6e6",
+    "New/UpperBound/Seesaw/StandardLines.lean": "c74e8795b7f5311052eacdc8bdf97eb73219b097",
+    "New/UpperBound/Seesaw/UnfoldingStages.lean": "ca9eae23d80a0dc582113498975731964f88a4e6",
+    "New/UpperBound/Size/ArchimedeanSize.lean": "bb5235b8a5113fe4eb85c4e7bc958c307672ac67",
+    "New/UpperBound/Size/ClassCount.lean": "9a9876a4572e92d1918fb4e1d4e01b30e4705fd8",
+    "New/UpperBound/Size/Estimates.lean": "052527dd16db4a6df14344ebb0df08adcb0b22c3",
+    "New/UpperBound/Size/ShortColumns.lean": "7a7c33e221738b46b13e8207e57d442f3950c7b5",
+    "Statements.lean": "1cd1bce93344065936b2b392b23306254e0785ef"
+  },
+  "compiled_source_files": {
+    "lean/Conjectures/Goldbach/LinnikThreeUnconditional.lean": "19fa52cedfa5d4cab3a024ecd059db36e900a13f740ffca50d38c933f9370ddc",
+    "lean/Conjectures/Goldbach/LinnikThreeUnconditional/Arcs01.lean": "11ec3683188675fc3010e2f122b9f95d6474841e59719d81b1c0588a0e95a9d4",
+    "lean/Conjectures/Goldbach/LinnikThreeUnconditional/Arcs02.lean": "59edb7d137bbcf2fa3a4667f0c28d8104e941babda1dd1253f0c3dbbd35450b8",
+    "lean/Conjectures/Goldbach/LinnikThreeUnconditional/Basic01.lean": "f637d287f468f7ae6c97e5f1b7649e96ca0354e967a9a15f0474d0ec95e9ed28",
+    "lean/Conjectures/Goldbach/LinnikThreeUnconditional/Basic02.lean": "b22173f8171df8226936d4d68f05bb4bb0b08fccf2ce7e91ca540ae3c3a621ef",
+    "lean/Conjectures/Goldbach/LinnikThreeUnconditional/Basic03.lean": "aaf98a84f007a603ebab8f35aa340faf54ed11d9f072eda2bc344d0551d7f8ab",
+    "lean/Conjectures/Goldbach/LinnikThreeUnconditional/Basic04.lean": "676b7718f86bfa6ec5c35d4a5c70eb2520edabf5ac62884d86e2e8ea466abe42",
+    "lean/Conjectures/Goldbach/LinnikThreeUnconditional/Basis.lean": "d814c98b5998499032dc4e427601dfd1a6a96bda13525baa2175d98815a9636f",
+    "lean/Conjectures/Goldbach/LinnikThreeUnconditional/Conclusion01.lean": "7909ded3e5913425d69a4b8f9b4deb8028004082ac992605801344b5331d3373",
+    "lean/Conjectures/Goldbach/LinnikThreeUnconditional/Costs01.lean": "24e12e3eff1c90fdc6e33699fc5ae9c53e1a5c4464323d8373be01c262a08449",
+    "lean/Conjectures/Goldbach/LinnikThreeUnconditional/Costs02.lean": "6285a7b709bed195a0b2b74ca8829e795a9d120d615493b563873214607f083a",
+    "lean/Conjectures/Goldbach/LinnikThreeUnconditional/Costs03.lean": "a4a832833dd2d11ebb43dbee0ce2142694c12ad773aa39bc114a320c83ae61f9",
+    "lean/Conjectures/Goldbach/LinnikThreeUnconditional/Costs04.lean": "d8af56e71a502964a0b3e57cf2e61fd7d34d74a0a6ae8ee35463e13f130b794f",
+    "lean/Conjectures/Goldbach/LinnikThreeUnconditional/Costs05.lean": "7b0fa8e8bdc1acdfff9d2609a9a68ffc7c6f32f3c68fe1289d40830fe53fe7e4",
+    "lean/Conjectures/Goldbach/LinnikThreeUnconditional/Costs06.lean": "73eb76be16b8e9625624a7a930c9f8e8a9034c332460e9b6fcc9849fd3fd6a8d",
+    "lean/Conjectures/Goldbach/LinnikThreeUnconditional/Costs07.lean": "b3ad07e9ceeb0c33843e559440f29d6a73b5efda382d9d5ed0350e4c406facb5",
+    "lean/Conjectures/Goldbach/LinnikThreeUnconditional/Costs08.lean": "ad66fe29a2ce11bad796c02036e7daa5eb8bd35bb6859857f170be267f0902ba",
+    "lean/Conjectures/Goldbach/LinnikThreeUnconditional/Costs09.lean": "d417d26166523505117a81a1d2cbfb3aa2b245787e01189f3f411c27dcdd1fc6",
+    "lean/Conjectures/Goldbach/LinnikThreeUnconditional/Costs10.lean": "0745d569c4d5822e051a25262e2a792c5850a0d791c2148096717454b2b0a261",
+    "lean/Conjectures/Goldbach/LinnikThreeUnconditional/Costs11.lean": "4f38dee3574977d1877b30ab2e9c560c4926f5a6d8a9cd80a9a69ab745c0446a",
+    "lean/Conjectures/Goldbach/LinnikThreeUnconditional/Costs12.lean": "b7dac5c9d39571dc583464678d36b5bd37a4657e29c5df3a5c666f0da904901e",
+    "lean/Conjectures/Goldbach/LinnikThreeUnconditional/Costs13.lean": "c1ca76e6a2b82eaab88356ea6eb3fc524c8285100f4e1a7fdb8f50f1fc3d7e4e",
+    "lean/Conjectures/Goldbach/LinnikThreeUnconditional/Costs14.lean": "3b5f081b9ae92a326b9136da083f7af3883868cd055e6b2e999f03ae9c00ce78",
+    "lean/Conjectures/Goldbach/LinnikThreeUnconditional/Costs15.lean": "38aaf392c5a76c8b30f3fde3142ca49d1423e9d59410a7143c914068667f49fa",
+    "lean/Conjectures/Goldbach/LinnikThreeUnconditional/Costs16.lean": "3598aa9f110c5be843c92bf7e9c8926aea5856be52afe822242a0d16e1ee0449",
+    "lean/Conjectures/Goldbach/LinnikThreeUnconditional/Costs17.lean": "e042b2d7d51ad5a3964744f43345451ea66bcccc4262562e34e2180a3c4f0634",
+    "lean/Conjectures/Goldbach/LinnikThreeUnconditional/Costs18.lean": "8af289f47cbb413d5e630675584bac1e7d4185275486a7151e157be6883e7901",
+    "lean/Conjectures/Goldbach/LinnikThreeUnconditional/Costs19.lean": "40de88c6a1f892800568ebed153ffaf421d8b61fe881e39c8b93fe9dd638c25f",
+    "lean/Conjectures/Goldbach/LinnikThreeUnconditional/Costs20.lean": "c1bb71f2e119af7e84523826505f4e5067de4ec819d0f8379fab7e31d68a5b95",
+    "lean/Conjectures/Goldbach/LinnikThreeUnconditional/Costs21.lean": "53f7b89f96940f2051bcbee3953c69946f3971d81dad9ee92c5984a8fdc6030f",
+    "lean/Conjectures/Goldbach/LinnikThreeUnconditional/Costs22.lean": "31f7b136bc294773e7119dbe5af9f076fbec1f95eb66d99cb153f1810cef7bce",
+    "lean/Conjectures/Goldbach/LinnikThreeUnconditional/Costs23.lean": "aaf3348d607b314295d1cab50554aae4c33a0886041bcc9a78b304f2e5505a46",
+    "lean/Conjectures/Goldbach/LinnikThreeUnconditional/Costs24.lean": "7cceb17f7fc181c8cb3840213753f0dd91cf3100bd460b9de49f276a7361ce2f",
+    "lean/Conjectures/Goldbach/LinnikThreeUnconditional/Costs25.lean": "1c56efbd5d3b79714058841c0d79e6c3701b772c8e0dd51da594301a87488bd6",
+    "lean/Conjectures/Goldbach/LinnikThreeUnconditional/CubeEngine.lean": "0fbc709fe3aeb221ffac7785015a2858475a359ad2b1fde299d8edd0723deec0",
+    "lean/Conjectures/Goldbach/LinnikThreeUnconditional/Cut01.lean": "b19d36939b9596c7122a70478709a2242cff67ddb0c610c1aec9e00e8963e7ef",
+    "lean/Conjectures/Goldbach/LinnikThreeUnconditional/Density01.lean": "08b062924db56963a5284d19973ac5071df477e2db17d508263419216af40496",
+    "lean/Conjectures/Goldbach/LinnikThreeUnconditional/Distribution01.lean": "368fae719ed7a2e046bc9b617b01b0e6d0687ed3697a060fc101966360a4b6e6",
+    "lean/Conjectures/Goldbach/LinnikThreeUnconditional/Distribution02.lean": "748cb11bb934dca2ba823f3ff13ec8c433180d58da9928b2c24c8c4b7447d44a",
+    "lean/Conjectures/Goldbach/LinnikThreeUnconditional/Distribution03.lean": "828a954f7e4bc7fe0eeee53d16c85d98817b9325924258040c11c3fa7cddfbc4",
+    "lean/Conjectures/Goldbach/LinnikThreeUnconditional/Distribution04.lean": "a10a13c6f1f77b1996e677fa6c289c9a65d3cf230e963ff02bf50e86f2e4f2e3",
+    "lean/Conjectures/Goldbach/LinnikThreeUnconditional/Divisor01.lean": "e4f4bf2eab942aae106ac9ae75b2b6eed4520a31f442261a9b8d4b4172a19e62",
+    "lean/Conjectures/Goldbach/LinnikThreeUnconditional/Divisor02.lean": "4507c3c6a0b47bddd90be7e26077fb3bc062b943b16d8a83522d80d60c903d4e",
+    "lean/Conjectures/Goldbach/LinnikThreeUnconditional/Divisor03.lean": "b989982e075815460560a16a14d7c156ea2184714e189dca966e7df3c120ef76",
+    "lean/Conjectures/Goldbach/LinnikThreeUnconditional/Divisor04.lean": "aaffe3b2c5f663892b928883adfc95ef1244061ea0059b13f9dc30efbc7a6994",
+    "lean/Conjectures/Goldbach/LinnikThreeUnconditional/Divisor05.lean": "34272a7fe686c486b06349e8d52f99f4426961d28e27ee85a048ae8f2b8b0110",
+    "lean/Conjectures/Goldbach/LinnikThreeUnconditional/Divisor06.lean": "cd64e32927ba0173ca82f2e946e01b88119fe05d95a0ddb268f73e646156405e",
+    "lean/Conjectures/Goldbach/LinnikThreeUnconditional/Identity.lean": "77190c6771dc046470d02cc2f2a09152579aa4770f88d71e2554ac41c27c8305",
+    "lean/Conjectures/Goldbach/LinnikThreeUnconditional/Integration01.lean": "246bae34a965d0a70f22ef4fb2b53505658d3ba025921512ebd219820af3be18",
+    "lean/Conjectures/Goldbach/LinnikThreeUnconditional/Integration02.lean": "61d2660874a21ebf49e37e06b10802b3c2fd1288973fa5435aff58e28a69c974",
+    "lean/Conjectures/Goldbach/LinnikThreeUnconditional/Knot01.lean": "e01f73c6b0b18ed1e42aeb5b51c93a873aebfa736a0c88ee6d85c0df511388fb",
+    "lean/Conjectures/Goldbach/LinnikThreeUnconditional/Knot02.lean": "3192800c9cf7b32b5fb8024e2a12f98653d023c5a1d5f5b571e25e654a8d3076",
+    "lean/Conjectures/Goldbach/LinnikThreeUnconditional/Knot03.lean": "e40f735b82aa6b01f9910c53414da938d31a57131d791cdf6cebe94cf7840066",
+    "lean/Conjectures/Goldbach/LinnikThreeUnconditional/Lane01.lean": "c6beebd56bef79c358dc893084f5cb74aa485693797a570bcb66867fa9e687bd",
+    "lean/Conjectures/Goldbach/LinnikThreeUnconditional/Lane02.lean": "c1b1a9199cdb904bbab8982287557b58e1de3aad0d4273a2d03a43fb9740b992",
+    "lean/Conjectures/Goldbach/LinnikThreeUnconditional/Lane03.lean": "a29f22087133ca0c6d5cfe35aab408a3048024d5dfcc298a1edc3483c73ef562",
+    "lean/Conjectures/Goldbach/LinnikThreeUnconditional/Lane04.lean": "5f7cdb495cba4cc7e8dfa29aa13100cedd25f867aeea3bfd80542ece4d1415c5",
+    "lean/Conjectures/Goldbach/LinnikThreeUnconditional/Lane05.lean": "f94a55c70c16819d6b1f0c1ba69d662f96e065bea2542c110c5caeab238b8dde",
+    "lean/Conjectures/Goldbach/LinnikThreeUnconditional/Lane06.lean": "edcd89a8907effb9708db1e11501ce7dd5cf5a1702eeef5c16bb00f095141339",
+    "lean/Conjectures/Goldbach/LinnikThreeUnconditional/Lane07.lean": "2037bd95e1db82c8fe68847812ca94bd45e26fcfd80aca3394e21dd0a28b31b9",
+    "lean/Conjectures/Goldbach/LinnikThreeUnconditional/Lane08.lean": "437217aeeced56c7a4c04b880299dade257228f1f298de177641b29f382808de",
+    "lean/Conjectures/Goldbach/LinnikThreeUnconditional/Mellin.lean": "41bcc42e1ef3bfd4f8f7cd8607fd5ece5293540336eeae4da0860dbc8529d02c",
+    "lean/Conjectures/Goldbach/LinnikThreeUnconditional/Mertens.lean": "95d74106da5ebb04831372e54f2818dc6c53dfba8962a781d2cf5ad638b8eae7",
+    "lean/Conjectures/Goldbach/LinnikThreeUnconditional/Models.lean": "9aeb057401e706a8472251b314e78161d0173e6082470c59cdea0b72623f040b",
+    "lean/Conjectures/Goldbach/LinnikThreeUnconditional/Moments01.lean": "5170aa41cd639d71ee3b1c2630276e05fe59f8483b2733919f679cd82232d7de",
+    "lean/Conjectures/Goldbach/LinnikThreeUnconditional/RadialTable.lean": "9d5ebd39d20d44397a2085aa12fa9958a5cd8d29fd3f72f879e69a406685b8a9",
+    "lean/Conjectures/Goldbach/LinnikThreeUnconditional/Residue01.lean": "a23e65bae2c59abc74dccb1fd021c63fa8db445d5c6dbff15e7ef700d7b7bb09",
+    "lean/Conjectures/Goldbach/LinnikThreeUnconditional/Residue02.lean": "01e2efddc201a7ebaf60eea5f240a5ba8ad5b596bfe7caff4741d5a056448f1a",
+    "lean/Conjectures/Goldbach/LinnikThreeUnconditional/Residue03.lean": "e3d2006e81af6ad4b8c9e96472b1b2215c3dd1adcceddf54fd63aa676fe7faf2",
+    "lean/Conjectures/Goldbach/LinnikThreeUnconditional/Square01.lean": "3e3efd26227db647411f5e085ea07c0580f6f5b500a462e7dcf0bfc43211841e",
+    "lean/Conjectures/Goldbach/LinnikThreeUnconditional/Square02.lean": "4194e7f2cdda61d39110d85fe93db3f1b8ebbb03efb4547385256415c59fecc5",
+    "lean/Conjectures/Goldbach/LinnikThreeUnconditional/Sum01.lean": "8226441ee6cef52b737bef1760d3cd66c33edc5aaccd5a56e3a98ac8b5941174",
+    "lean/Conjectures/Goldbach/LinnikThreeUnconditional/Ticket01.lean": "89b75b6d2ccfd81ea35fc6de1ecced8c16892c41f0edaddde968ce1ac603b907",
+    "lean/Conjectures/Goldbach/LinnikThreeUnconditional/Ticket02.lean": "570611b6f4de4752f189abc611d987a483e7c7d7c64b559849cfdb396e5125f7",
+    "lean/Conjectures/Goldbach/LinnikThreeUnconditional/Ticket03.lean": "a56e2b69aefdda301ec023d230c726310bdfdae28eb116250ef8214a3ab4bc8d",
+    "lean/Conjectures/Goldbach/LinnikThreeUnconditional/Ticket04.lean": "9d9d10aa2ed8e4b9bc0413005e9e4b1f8c8224912497b2dfa070f6c0cd7ac0b4",
+    "lean/Conjectures/Goldbach/LinnikThreeUnconditional/Ticket05.lean": "4ee50eabaf619b5a86ece809157c35a0dc5a7c70bf8cb074a9e87b2b8822f57a",
+    "lean/Conjectures/Goldbach/LinnikThreeUnconditional/Ticket06.lean": "1aaf72ef28594ff31da9e66da639b8fd19a276be8f77de81bd3363b407213be7",
+    "lean/Conjectures/Goldbach/LinnikThreeUnconditional/Ticket07.lean": "d06d1c28e9f12e8c444df6f8992b35cf1590d1fb941045b78dcff88ffa2d74b0",
+    "lean/Conjectures/Goldbach/LinnikThreeUnconditional/Ticket08.lean": "35a6b271b24ba6de8a973eeafd0c8693422dfa99658d38afdde8efc545a3ccf0",
+    "lean/Conjectures/Goldbach/LinnikThreeUnconditional/Ticket09.lean": "e3623ca089f21f70ecc1f83cb159aa64e39bb93c685cc56b05bf8ee492cb066b",
+    "lean/Conjectures/Goldbach/LinnikThreeUnconditional/Ticket10.lean": "c389d73d8b26adb7e3ec850edcb1233bc004dc09916180c9313247b2d71c1add",
+    "lean/Conjectures/Goldbach/LinnikThreeUnconditional/Ticket11.lean": "3e75f52a37922506fb1be414e114144ef29390d4db50fafd2b7e703bcfbb3732",
+    "lean/Conjectures/Goldbach/LinnikThreeUnconditional/Ticket12.lean": "7cfd1fe05618a831da5237e56e60252bc3afea4084f7f483de70c62e0983b06b",
+    "lean/Conjectures/Goldbach/LinnikThreeUnconditional/Value0101.lean": "3298d774963efe222b56fe6f62bfa33c2ea4d1bf442f95bcdd723d5d5f0d56e5",
+    "lean/Conjectures/Goldbach/LinnikThreeUnconditional/Value0201.lean": "d1d722d08405d68b256fdb86835d0b8fd313c00b3652e0660a132c4684eb98ff",
+    "lean/Conjectures/Goldbach/LinnikThreeUnconditional/Value0301.lean": "e75656723f670e9843d137b7730a94a5697cabf4b9f7b3e3101974ac007abc0d",
+    "lean/Conjectures/Goldbach/LinnikThreeUnconditional/Value0401.lean": "a86a384fb478ceddbf3291ecf65764f39abdf344a1f32a768a31e64c3769613f",
+    "lean/Conjectures/Goldbach/LinnikThreeUnconditional/Value0501.lean": "55777ba0244598c2f64dde2990c8a2b9e4f841125aca38ab0aaec93f76e4fb2b",
+    "lean/Conjectures/Goldbach/LinnikThreeUnconditional/Value0601.lean": "a3973d330b99d077a3950e998a2429713da77cfb121e573b91fa873f6ecf9dce",
+    "lean/Conjectures/Goldbach/LinnikThreeUnconditional/Value0701.lean": "fd55220eb06193a445217ff3b5985a26f7e15d33128f08789fcb1cce17d8b768",
+    "lean/Conjectures/Goldbach/LinnikThreeUnconditional/Value0801.lean": "652b1ea0d84f9538324eeda59a6435bbeda6609a24994652e9a667c04944c844",
+    "lean/Conjectures/Goldbach/LinnikThreeUnconditional/Value0901.lean": "26ddd060b6e677f357ab257ec57961959c01a226cbf60d26c9f5ac29fb659b5a",
+    "lean/Conjectures/Goldbach/LinnikThreeUnconditional/Value1001.lean": "30de229e0c70560a4021496ee959ac1cf7743276967ff984817575582c9670ec",
+    "lean/Conjectures/Goldbach/LinnikThreeUnconditional/Value1101.lean": "06f05b547ca43d9669259534fa3597e2436565daae7f79314a8a146519defaa1",
+    "lean/Conjectures/Goldbach/LinnikThreeUnconditional/Value1201.lean": "c5f9730c4afe4fe639a0c95580d9b07161e06e10a8ac40a42e809528414d2f87",
+    "lean/Conjectures/Goldbach/LinnikThreeUnconditional/Value1301.lean": "d0c02b746563625d560465512549baac54e062a852d6e60a199fd6a17f64a6ba",
+    "lean/Conjectures/Goldbach/LinnikThreeUnconditional/Value1401.lean": "0b9e51e72dab7cc8e330779db18b7ebe801b0c15b4496e39f9ed070d70ad1c75",
+    "lean/Conjectures/Goldbach/LinnikThreeUnconditional/Value1501.lean": "6d9e6261237199a642c7139178130b3989117d713a200bca2267287444bae5ce",
+    "lean/Conjectures/Goldbach/LinnikThreeUnconditional/Value1601.lean": "baba50803d365d233b955f890e4caa54748859adb6614fc108aacc5696b4faf9",
+    "lean/Conjectures/Goldbach/LinnikThreeUnconditional/Value1701.lean": "1b4068df1675b78e4308f75798ab14df228712bfa9f6431de1c576e616cfeda6",
+    "lean/Conjectures/Goldbach/LinnikThreeUnconditional/Value1801.lean": "ad9da0ae8a71655391d4361fc91e5d87b53cdbe28dcf74e45ea22057503cf170",
+    "lean/Conjectures/Goldbach/LinnikThreeUnconditional/Value1901.lean": "81ceef3eb3fb776f4ffc65ae43088e323cde87c49ccc09567d78650a4b26bd4e",
+    "lean/Conjectures/Goldbach/LinnikThreeUnconditional/Value2001.lean": "6bae334de5c8742c6ebbf43c2cf445163213aff273d38977b74f1457d6285631",
+    "lean/Conjectures/Goldbach/LinnikThreeUnconditional/Value2101.lean": "279638d32109cb943c8c03a245109226c43b561c30782de79ed52a782def43d4",
+    "lean/Conjectures/Goldbach/LinnikThreeUnconditional/Value2201.lean": "603e65b3ea5fb8906b015fdba2ccfdfd036c2039b10eb21491fe99ae3b88c40c",
+    "lean/Conjectures/Goldbach/LinnikThreeUnconditional/Value2301.lean": "62c7c948a538c441b94f8c25584f45d2c5402bc6d74a087558df66849031d093",
+    "lean/Conjectures/Goldbach/LinnikThreeUnconditional/Value2401.lean": "67ebcbbe825f69930e4a1bdc70934ed985df0b70374843c58abe63405506a88d",
+    "lean/Conjectures/Goldbach/LinnikThreeUnconditional/Waves01.lean": "858bf2e295578119b1eb35f36013ddb2b0921f37ecfd975dbc98d764854e4308",
+    "lean/Conjectures/Goldbach/LinnikThreeUnconditional/Waves02.lean": "2b32bab77438e66c0a389bf77cfd9ef43137d3a207639ebb8c5ea4672632eea8",
+    "lean/Conjectures/Goldbach/LinnikThreeUnconditional/Waves03.lean": "e9f3d066731f5a55722e10f5babffcba7505753d96b56c8c6079e3baa088decf",
+    "lean/Conjectures/Goldbach/LinnikThreeUnconditional/Waves04.lean": "fea1b22ba0356e8f5a798b61c70d32f9443ad1f19900f8b6f301ccd0031a1545",
+    "lean/Conjectures/Goldbach/LinnikThreeUnconditional/Waves05.lean": "4cd819118a203ae027c27cced8c5e9b4dc68e1cfcfa040d121e9b66e9ed55dc4",
+    "lean/Conjectures/Goldbach/LinnikThreeUnconditional/Waves06.lean": "1297c6945809486175ef449768a2e3d4673c6c5b1bd6562d8788b9a20581a882",
+    "lean/Conjectures/Goldbach/LinnikThreeUnconditional/Waves07.lean": "845dddd7e24b6e162973ec3e2c7cc112f033c624304de3562b7bca89d4281525",
+    "lean/Conjectures/Goldbach/LinnikThreeUnconditional/Waves08.lean": "1ef7d812bf51d239d682c5c26636c9fae9145e9e920fc2a57a7ddd68d240f681",
+    "lean/Conjectures/Goldbach/LinnikThreeUnconditional/Waves09.lean": "663f08b2467ed3f294ecae85938f5b656996b96f21c0f37580b8e6cda7e562a7",
+    "lean/Conjectures/Goldbach/LinnikThreeUnconditional/Waves10.lean": "e0363acfdea4d0383c42bc8f7e1550829c6e038418059376f083361738520d38",
+    "lean/Conjectures/Goldbach/LinnikThreeUnconditional/Waves11.lean": "a2084940036301421cc7d9dc165777b054dc339e001281ebe38b61420b44170c",
+    "lean/Conjectures/Goldbach/LinnikThreeUnconditional/Wheel01.lean": "fbd27cf8ac99686d1bff329c9ae3a8f3335b6f62dc99a6f381e6cd2306a132f3",
+    "lean/Conjectures/Goldbach/LinnikThreeUnconditional/Wheel02.lean": "5603dc4e0d168df4d26993e4f072911dca9f0a73be5857e7d1149cd615f8f568",
+    "lean/Conjectures/Goldbach/LinnikThreeUnconditional/Wheel03.lean": "be78710e07f2a873e1336bb06c51b19094d4107c47b51cd10ef67d3a2d334bd6",
+    "lean/Conjectures/Goldbach/LinnikThreeUnconditional/Wheel04.lean": "ddd76418ddd58ecc72f3a31c44a066aba596ee3a72b27a1adc1705a64a2d05c8",
+    "lean/Conjectures/Goldbach/LinnikThreeUnconditional/Wheel05.lean": "7c6784e6b3aa01799902539994ac318f23c09d92f325db406f80b5e0c7683b02",
+    "lean/Conjectures/Goldbach/LinnikThreeUnconditional/Wheel06.lean": "ccc88c7038dfb5bd1f3ff1af101906a42c1054f74961d3f7fc7a8e52b1f30553",
+    "lean/Conjectures/Goldbach/LinnikThreeUnconditional/Wheel07.lean": "43defac50d5ed419ee31d2692585ee407104be269ce89beb0bea678115eeed86",
+    "lean/Conjectures/Goldbach/LinnikThreeUnconditional/WheelLogic.lean": "439b022db67088d4a8caa21e03274171e97388349e2e368c7743200f500f1f77"
+  },
+  "parts": {
+    "CubeEngine": {
+      "deps": [],
+      "sources": [
+        "R124Port.CubeCore",
+        "R124Port.CubeColumns",
+        "R124Port.CubeEncode",
+        "R124Port.CubeFast",
+        "R124Port.CubeTicket"
+      ],
+      "size": 12988
+    },
+    "Ticket01": {
+      "deps": [
+        "CubeEngine"
+      ],
+      "sources": [
+        "R124Port.CubeTest1x0",
+        "R124Port.CubeTest5x0",
+        "R124Port.CubeTest9x0",
+        "R124Port.CubeTest13x0",
+        "R124Port.CubeTest17x1",
+        "R124Port.CubeTest21x3",
+        "R124Port.CubeTest29x0",
+        "R124Port.CubeTest35x2",
+        "R124Port.CubeTest47x1",
+        "R124Port.CubeTest79x0",
+        "R124Port.CubeTest120x0"
+      ],
+      "size": 36135
+    },
+    "Ticket02": {
+      "deps": [
+        "CubeEngine"
+      ],
+      "sources": [
+        "R124Port.CubeTest1x1",
+        "R124Port.CubeTest5x1",
+        "R124Port.CubeTest9x1",
+        "R124Port.CubeTest13x1",
+        "R124Port.CubeTest17x2",
+        "R124Port.CubeTest21x4",
+        "R124Port.CubeTest29x1",
+        "R124Port.CubeTest35x3",
+        "R124Port.CubeTest50x0",
+        "R124Port.CubeTest82x0",
+        "R124Port.CubeTest125x0"
+      ],
+      "size": 35859
+    },
+    "Ticket03": {
+      "deps": [
+        "CubeEngine"
+      ],
+      "sources": [
+        "R124Port.CubeTest1x2",
+        "R124Port.CubeTest5x2",
+        "R124Port.CubeTest9x2",
+        "R124Port.CubeTest13x2",
+        "R124Port.CubeTest17x3",
+        "R124Port.CubeTest23x0",
+        "R124Port.CubeTest29x2",
+        "R124Port.CubeTest38x0",
+        "R124Port.CubeTest50x1",
+        "R124Port.CubeTest85x0",
+        "R124Port.CubeTest130x0"
+      ],
+      "size": 35135
+    },
+    "Ticket04": {
+      "deps": [
+        "CubeEngine"
+      ],
+      "sources": [
+        "R124Port.CubeTest1x3",
+        "R124Port.CubeTest5x3",
+        "R124Port.CubeTest9x3",
+        "R124Port.CubeTest13x3",
+        "R124Port.CubeTest17x4",
+        "R124Port.CubeTest23x1",
+        "R124Port.CubeTest29x3",
+        "R124Port.CubeTest38x1",
+        "R124Port.CubeTest53x0",
+        "R124Port.CubeTest88x0",
+        "R124Port.CubeTest135x0"
+      ],
+      "size": 35698
+    },
+    "Ticket05": {
+      "deps": [
+        "CubeEngine"
+      ],
+      "sources": [
+        "R124Port.CubeTest1x4",
+        "R124Port.CubeTest5x4",
+        "R124Port.CubeTest9x4",
+        "R124Port.CubeTest13x4",
+        "R124Port.CubeTest19x0",
+        "R124Port.CubeTest23x2",
+        "R124Port.CubeTest29x4",
+        "R124Port.CubeTest38x2",
+        "R124Port.CubeTest53x1",
+        "R124Port.CubeTest91x0",
+        "R124Port.CubeTest141x0"
+      ],
+      "size": 35418
+    },
+    "Ticket06": {
+      "deps": [
+        "CubeEngine"
+      ],
+      "sources": [
+        "R124Port.CubeTest1x5",
+        "R124Port.CubeTest5x5",
+        "R124Port.CubeTest9x5",
+        "R124Port.CubeTest13x5",
+        "R124Port.CubeTest19x1",
+        "R124Port.CubeTest23x3",
+        "R124Port.CubeTest32x0",
+        "R124Port.CubeTest41x0",
+        "R124Port.CubeTest56x0",
+        "R124Port.CubeTest94x0",
+        "R124Port.CubeTest148x0"
+      ],
+      "size": 36278
+    },
+    "Ticket07": {
+      "deps": [
+        "CubeEngine"
+      ],
+      "sources": [
+        "R124Port.CubeTest3x0",
+        "R124Port.CubeTest7x0",
+        "R124Port.CubeTest11x0",
+        "R124Port.CubeTest15x0",
+        "R124Port.CubeTest19x2",
+        "R124Port.CubeTest23x4",
+        "R124Port.CubeTest32x1",
+        "R124Port.CubeTest41x1",
+        "R124Port.CubeTest59x0",
+        "R124Port.CubeTest97x0"
+      ],
+      "size": 32939
+    },
+    "Ticket08": {
+      "deps": [
+        "CubeEngine"
+      ],
+      "sources": [
+        "R124Port.CubeTest3x1",
+        "R124Port.CubeTest7x1",
+        "R124Port.CubeTest11x1",
+        "R124Port.CubeTest15x1",
+        "R124Port.CubeTest19x3",
+        "R124Port.CubeTest26x0",
+        "R124Port.CubeTest32x2",
+        "R124Port.CubeTest41x2",
+        "R124Port.CubeTest62x0",
+        "R124Port.CubeTest100x0"
+      ],
+      "size": 32812
+    },
+    "Ticket09": {
+      "deps": [
+        "CubeEngine"
+      ],
+      "sources": [
+        "R124Port.CubeTest3x2",
+        "R124Port.CubeTest7x2",
+        "R124Port.CubeTest11x2",
+        "R124Port.CubeTest15x2",
+        "R124Port.CubeTest19x4",
+        "R124Port.CubeTest26x1",
+        "R124Port.CubeTest32x3",
+        "R124Port.CubeTest44x0",
+        "R124Port.CubeTest66x0",
+        "R124Port.CubeTest103x0"
+      ],
+      "size": 32353
+    },
+    "Ticket10": {
+      "deps": [
+        "CubeEngine"
+      ],
+      "sources": [
+        "R124Port.CubeTest3x3",
+        "R124Port.CubeTest7x3",
+        "R124Port.CubeTest11x3",
+        "R124Port.CubeTest15x3",
+        "R124Port.CubeTest21x0",
+        "R124Port.CubeTest26x2",
+        "R124Port.CubeTest32x4",
+        "R124Port.CubeTest44x1",
+        "R124Port.CubeTest70x0",
+        "R124Port.CubeTest107x0"
+      ],
+      "size": 32670
+    },
+    "Ticket11": {
+      "deps": [
+        "CubeEngine"
+      ],
+      "sources": [
+        "R124Port.CubeTest3x4",
+        "R124Port.CubeTest7x4",
+        "R124Port.CubeTest11x4",
+        "R124Port.CubeTest15x4",
+        "R124Port.CubeTest21x1",
+        "R124Port.CubeTest26x3",
+        "R124Port.CubeTest35x0",
+        "R124Port.CubeTest44x2",
+        "R124Port.CubeTest73x0",
+        "R124Port.CubeTest111x0"
+      ],
+      "size": 31860
+    },
+    "Ticket12": {
+      "deps": [
+        "CubeEngine"
+      ],
+      "sources": [
+        "R124Port.CubeTest3x5",
+        "R124Port.CubeTest7x5",
+        "R124Port.CubeTest11x5",
+        "R124Port.CubeTest17x0",
+        "R124Port.CubeTest21x2",
+        "R124Port.CubeTest26x4",
+        "R124Port.CubeTest35x1",
+        "R124Port.CubeTest47x0",
+        "R124Port.CubeTest76x0",
+        "R124Port.CubeTest115x0"
+      ],
+      "size": 32877
+    },
+    "Lane01": {
+      "deps": [],
+      "sources": [
+        "R124Port.WheelNumbers"
+      ],
+      "size": 127227
+    },
+    "Lane02": {
+      "deps": [
+        "Lane01"
+      ],
+      "sources": [
+        "R124Port.WheelNumbers"
+      ],
+      "size": 127321
+    },
+    "Lane03": {
+      "deps": [
+        "Lane02"
+      ],
+      "sources": [
+        "R124Port.WheelNumbers"
+      ],
+      "size": 126805
+    },
+    "Lane04": {
+      "deps": [
+        "Lane03"
+      ],
+      "sources": [
+        "R124Port.WheelNumbers"
+      ],
+      "size": 126073
+    },
+    "Lane05": {
+      "deps": [
+        "Lane04"
+      ],
+      "sources": [
+        "R124Port.WheelNumbers"
+      ],
+      "size": 127359
+    },
+    "Lane06": {
+      "deps": [
+        "Lane05"
+      ],
+      "sources": [
+        "R124Port.WheelNumbers"
+      ],
+      "size": 127315
+    },
+    "Lane07": {
+      "deps": [
+        "Lane06"
+      ],
+      "sources": [
+        "R124Port.WheelNumbers"
+      ],
+      "size": 126578
+    },
+    "Lane08": {
+      "deps": [
+        "Lane07"
+      ],
+      "sources": [
+        "R124Port.WheelNumbers"
+      ],
+      "size": 41551
+    },
+    "Wheel01": {
+      "deps": [],
+      "sources": [
+        "R124Port.WheelData"
+      ],
+      "size": 125340
+    },
+    "Wheel02": {
+      "deps": [
+        "Wheel01"
+      ],
+      "sources": [
+        "R124Port.WheelData"
+      ],
+      "size": 124832
+    },
+    "Wheel03": {
+      "deps": [
+        "Wheel02"
+      ],
+      "sources": [
+        "R124Port.WheelData"
+      ],
+      "size": 125028
+    },
+    "Wheel04": {
+      "deps": [
+        "Wheel03"
+      ],
+      "sources": [
+        "R124Port.WheelData"
+      ],
+      "size": 125157
+    },
+    "Wheel05": {
+      "deps": [
+        "Wheel04"
+      ],
+      "sources": [
+        "R124Port.WheelData"
+      ],
+      "size": 125072
+    },
+    "Wheel06": {
+      "deps": [
+        "Wheel05"
+      ],
+      "sources": [
+        "R124Port.WheelData"
+      ],
+      "size": 125184
+    },
+    "Wheel07": {
+      "deps": [
+        "Wheel06"
+      ],
+      "sources": [
+        "R124Port.WheelData"
+      ],
+      "size": 32858
+    },
+    "WheelLogic": {
+      "deps": [
+        "Wheel07"
+      ],
+      "sources": [
+        "R124Port.WheelOps",
+        "R124Port.WheelTest"
+      ],
+      "size": 12953
+    },
+    "Costs01": {
+      "deps": [
+        "Lane08",
+        "WheelLogic"
+      ],
+      "sources": [
+        "R124Port.WheelCert24"
+      ],
+      "size": 125621
+    },
+    "Costs02": {
+      "deps": [
+        "Lane08",
+        "WheelLogic"
+      ],
+      "sources": [
+        "R124Port.WheelCert24",
+        "R124Port.WheelCert23"
+      ],
+      "size": 126731
+    },
+    "Costs03": {
+      "deps": [
+        "Lane08",
+        "WheelLogic"
+      ],
+      "sources": [
+        "R124Port.WheelCert24",
+        "R124Port.WheelCert16"
+      ],
+      "size": 126627
+    },
+    "Costs04": {
+      "deps": [
+        "Lane08",
+        "WheelLogic"
+      ],
+      "sources": [
+        "R124Port.WheelCert12"
+      ],
+      "size": 123539
+    },
+    "Costs05": {
+      "deps": [
+        "Lane08",
+        "WheelLogic"
+      ],
+      "sources": [
+        "R124Port.WheelCert12",
+        "R124Port.WheelCert24",
+        "R124Port.WheelCert10"
+      ],
+      "size": 126688
+    },
+    "Costs06": {
+      "deps": [
+        "Lane08",
+        "WheelLogic"
+      ],
+      "sources": [
+        "R124Port.WheelCert24",
+        "R124Port.WheelCert12",
+        "R124Port.WheelCert16"
+      ],
+      "size": 126714
+    },
+    "Costs07": {
+      "deps": [
+        "Lane08",
+        "WheelLogic"
+      ],
+      "sources": [
+        "R124Port.WheelCert12",
+        "R124Port.WheelCert8",
+        "R124Port.WheelCert16",
+        "R124Port.WheelCert9"
+      ],
+      "size": 126051
+    },
+    "Costs08": {
+      "deps": [
+        "Lane08",
+        "WheelLogic"
+      ],
+      "sources": [
+        "R124Port.WheelCert16",
+        "R124Port.WheelCert8"
+      ],
+      "size": 126664
+    },
+    "Costs09": {
+      "deps": [
+        "Lane08",
+        "WheelLogic"
+      ],
+      "sources": [
+        "R124Port.WheelCert16",
+        "R124Port.WheelCert8",
+        "R124Port.WheelCert6",
+        "R124Port.WheelCert18",
+        "R124Port.WheelCert11"
+      ],
+      "size": 126506
+    },
+    "Costs10": {
+      "deps": [
+        "Lane08",
+        "WheelLogic"
+      ],
+      "sources": [
+        "R124Port.WheelCert6",
+        "R124Port.WheelCert18",
+        "R124Port.WheelCert22"
+      ],
+      "size": 126701
+    },
+    "Costs11": {
+      "deps": [
+        "Lane08",
+        "WheelLogic"
+      ],
+      "sources": [
+        "R124Port.WheelCert6",
+        "R124Port.WheelCert8",
+        "R124Port.WheelCert18",
+        "R124Port.WheelCert3"
+      ],
+      "size": 125759
+    },
+    "Costs12": {
+      "deps": [
+        "Lane08",
+        "WheelLogic"
+      ],
+      "sources": [
+        "R124Port.WheelCert6",
+        "R124Port.WheelCert18",
+        "R124Port.WheelCert8",
+        "R124Port.WheelCert20",
+        "R124Port.WheelCert4"
+      ],
+      "size": 126638
+    },
+    "Costs13": {
+      "deps": [
+        "Lane08",
+        "WheelLogic"
+      ],
+      "sources": [
+        "R124Port.WheelCert20",
+        "R124Port.WheelCert4",
+        "R124Port.WheelCert14"
+      ],
+      "size": 126519
+    },
+    "Costs14": {
+      "deps": [
+        "Lane08",
+        "WheelLogic"
+      ],
+      "sources": [
+        "R124Port.WheelCert4",
+        "R124Port.WheelCert16",
+        "R124Port.WheelCert20",
+        "R124Port.WheelCert8",
+        "R124Port.WheelCert6",
+        "R124Port.WheelCert18"
+      ],
+      "size": 126603
+    },
+    "Costs15": {
+      "deps": [
+        "Lane08",
+        "WheelLogic"
+      ],
+      "sources": [
+        "R124Port.WheelCert4",
+        "R124Port.WheelCert15",
+        "R124Port.WheelCert3",
+        "R124Port.WheelCert21",
+        "R124Port.WheelCert9",
+        "R124Port.WheelCert10"
+      ],
+      "size": 126718
+    },
+    "Costs16": {
+      "deps": [
+        "Lane08",
+        "WheelLogic"
+      ],
+      "sources": [
+        "R124Port.WheelCert9",
+        "R124Port.WheelCert15",
+        "R124Port.WheelCert21",
+        "R124Port.WheelCert3",
+        "R124Port.WheelCert4"
+      ],
+      "size": 124964
+    },
+    "Costs17": {
+      "deps": [
+        "Lane08",
+        "WheelLogic"
+      ],
+      "sources": [
+        "R124Port.WheelCert3",
+        "R124Port.WheelCert20",
+        "R124Port.WheelCert9",
+        "R124Port.WheelCert21",
+        "R124Port.WheelCert15",
+        "R124Port.WheelCert10"
+      ],
+      "size": 126118
+    },
+    "Costs18": {
+      "deps": [
+        "Lane08",
+        "WheelLogic"
+      ],
+      "sources": [
+        "R124Port.WheelCert15",
+        "R124Port.WheelCert9",
+        "R124Port.WheelCert21",
+        "R124Port.WheelCert22",
+        "R124Port.WheelCert10",
+        "R124Port.WheelCert14"
+      ],
+      "size": 126703
+    },
+    "Costs19": {
+      "deps": [
+        "Lane08",
+        "WheelLogic"
+      ],
+      "sources": [
+        "R124Port.WheelCert10",
+        "R124Port.WheelCert22",
+        "R124Port.WheelCert2",
+        "R124Port.WheelCert14"
+      ],
+      "size": 126556
+    },
+    "Costs20": {
+      "deps": [
+        "Lane08",
+        "WheelLogic"
+      ],
+      "sources": [
+        "R124Port.WheelCert2",
+        "R124Port.WheelCert3",
+        "R124Port.WheelCert15",
+        "R124Port.WheelCert22",
+        "R124Port.WheelCert10",
+        "R124Port.WheelCert21",
+        "R124Port.WheelCert9",
+        "R124Port.WheelCert14",
+        "R124Port.WheelCert23",
+        "R124Port.WheelCert11"
+      ],
+      "size": 115580
+    },
+    "Costs21": {
+      "deps": [
+        "Lane08",
+        "WheelLogic"
+      ],
+      "sources": [
+        "R124Port.WheelCert17",
+        "R124Port.WheelCert23",
+        "R124Port.WheelCert5",
+        "R124Port.WheelCert11",
+        "R124Port.WheelCert1",
+        "R124Port.WheelCert7"
+      ],
+      "size": 89782
+    },
+    "Costs22": {
+      "deps": [
+        "Lane08",
+        "WheelLogic"
+      ],
+      "sources": [
+        "R124Port.WheelCert19",
+        "R124Port.WheelCert5",
+        "R124Port.WheelCert23",
+        "R124Port.WheelCert1",
+        "R124Port.WheelCert17",
+        "R124Port.WheelCert13"
+      ],
+      "size": 87238
+    },
+    "Costs23": {
+      "deps": [
+        "Lane08",
+        "WheelLogic"
+      ],
+      "sources": [
+        "R124Port.WheelCert13",
+        "R124Port.WheelCert1",
+        "R124Port.WheelCert7",
+        "R124Port.WheelCert19",
+        "R124Port.WheelCert5",
+        "R124Port.WheelCert23"
+      ],
+      "size": 85260
+    },
+    "Costs24": {
+      "deps": [
+        "Lane08",
+        "WheelLogic"
+      ],
+      "sources": [
+        "R124Port.WheelCert13",
+        "R124Port.WheelCert17",
+        "R124Port.WheelCert5",
+        "R124Port.WheelCert1",
+        "R124Port.WheelCert7",
+        "R124Port.WheelCert11",
+        "R124Port.WheelCert19",
+        "R124Port.WheelCert23"
+      ],
+      "size": 79663
+    },
+    "Costs25": {
+      "deps": [
+        "Lane08",
+        "WheelLogic"
+      ],
+      "sources": [
+        "R124Port.WheelCert13",
+        "R124Port.WheelCert5",
+        "R124Port.WheelCert1",
+        "R124Port.WheelCert19"
+      ],
+      "size": 14104
+    },
+    "Mertens": {
+      "deps": [],
+      "sources": [
+        "R124PNT.EulerMaclaurin",
+        "R124PNT.Mertens"
+      ],
+      "size": 95234
+    },
+    "Mellin": {
+      "deps": [],
+      "sources": [
+        "R124Port.MellinEnergy"
+      ],
+      "size": 6320
+    },
+    "Basis": {
+      "deps": [],
+      "sources": [
+        "R124.Bands",
+        "R124.Distinct",
+        "R124.Rates",
+        "R124Analysis.WeightChecks",
+        "R124Analysis.WeightData"
+      ],
+      "size": 110168
+    },
+    "Models": {
+      "deps": [
+        "Basis"
+      ],
+      "sources": [
+        "R124Analysis.ModelChecks"
+      ],
+      "size": 1989
+    },
+    "Knot01": {
+      "deps": [
+        "Models"
+      ],
+      "sources": [
+        "R124Analysis.ModelData"
+      ],
+      "size": 124031
+    },
+    "Knot02": {
+      "deps": [
+        "Knot01"
+      ],
+      "sources": [
+        "R124Analysis.ModelData"
+      ],
+      "size": 123742
+    },
+    "Knot03": {
+      "deps": [
+        "Knot02"
+      ],
+      "sources": [
+        "R124Analysis.ModelData"
+      ],
+      "size": 57962
+    },
+    "Identity": {
+      "deps": [],
+      "sources": [
+        "Conjectures.Goldbach.HeathBrown1982GeneralizedVaughanIdentity"
+      ],
+      "size": 10162
+    },
+    "Basic01": {
+      "deps": [
+        "Basis"
+      ],
+      "sources": [
+        "R124.Finite",
+        "R124.Moments",
+        "R124.Extraction",
+        "R124.Bridge",
+        "R124Analysis.Triples",
+        "R124Analysis.Scores",
+        "R124Analysis.Deletion",
+        "R124Analysis.Extraction",
+        "R124Analysis.Layers",
+        "R124Analysis.Fourier",
+        "R124Analysis.Signed",
+        "R124Analysis.Assembly",
+        "R124Analysis.Endpoint",
+        "R124Analysis.Folding",
+        "R124Analysis.Existence",
+        "R124Analysis.Weights",
+        "R124Port.Axes",
+        "R124Port.Supports",
+        "R124Analysis.Masks",
+        "R124Port.CoreMove",
+        "R124Analysis.Reflection",
+        "R124Analysis.Density",
+        "R124Analysis.Projection",
+        "R124Analysis.Scaling",
+        "R124Analysis.ActualWeight",
+        "R124Analysis.Periodic"
+      ],
+      "size": 114000
+    },
+    "Basic02": {
+      "deps": [
+        "Basic01",
+        "Models",
+        "Knot03"
+      ],
+      "sources": [
+        "R124Port.Doubling",
+        "R124Port.Independent",
+        "R124Port.Progressions",
+        "R124Port.Classes",
+        "R124Port.Affine",
+        "R124Analysis.DoublingMoment",
+        "R124Analysis.PrimeVariance",
+        "R124Analysis.Parseval",
+        "R124Analysis.PrimeApprox",
+        "R124Analysis.Energy",
+        "R124Analysis.Quadratic",
+        "R124Analysis.Replacement",
+        "R124Analysis.Model",
+        "R124Analysis.LastBand",
+        "R124Analysis.Result",
+        "R124Analysis.Subtable",
+        "R124Analysis.Selection",
+        "R124Analysis.Arcs",
+        "R124Analysis.Exceptional",
+        "R124Analysis.Minor",
+        "R124Analysis.Totient",
+        "R124Analysis.Progression",
+        "R124Analysis.Ramanujan",
+        "R124Analysis.Residues",
+        "R124Analysis.Dirichlet"
+      ],
+      "size": 112731
+    },
+    "Basic03": {
+      "deps": [
+        "Basic02"
+      ],
+      "sources": [
+        "R124Port.Divisors",
+        "R124Port.Means",
+        "R124Port.Saving",
+        "R124Port.Paired",
+        "R124Port.Intervals",
+        "R124Port.Weighted",
+        "R124Port.Lines",
+        "R124Analysis.Interfaces",
+        "R124Port.Averages",
+        "R124Port.Diagonal",
+        "R124Port.Zero",
+        "R124Port.Inversion",
+        "R124Port.Gram",
+        "R124Port.Reproduce",
+        "R124Port.Project",
+        "R124Port.Distribution",
+        "R124Port.WeightedGram",
+        "R124Port.Radical",
+        "R124Port.TopInterval",
+        "R124Port.Second",
+        "R124Port.Collapse",
+        "R124Port.MeterHits",
+        "R124Port.MeterAxis",
+        "R124Port.MeterFold",
+        "R124Port.MeterCheck",
+        "R124Port.MeterFast",
+        "R124Port.LaneDefinitions",
+        "R124Port.LaneBill"
+      ],
+      "size": 107821
+    },
+    "Basic04": {
+      "deps": [
+        "Basic03"
+      ],
+      "sources": [
+        "R124Port.LanePacked"
+      ],
+      "size": 7631
+    },
+    "Moments01": {
+      "deps": [
+        "Basic03"
+      ],
+      "sources": [
+        "R124Port.MeterRows"
+      ],
+      "size": 107970
+    },
+    "Sum01": {
+      "deps": [
+        "Basic03",
+        "Moments01"
+      ],
+      "sources": [
+        "R124Port.MeterGroups",
+        "R124Port.MeterTally",
+        "R124Port.MeterValid",
+        "R124Port.MeterTogether"
+      ],
+      "size": 36695
+    },
+    "Value0101": {
+      "deps": [
+        "Basic03",
+        "Moments01",
+        "Basic04",
+        "Lane08"
+      ],
+      "sources": [
+        "R124Port.LaneScores1",
+        "R124Port.LanePay1"
+      ],
+      "size": 79991
+    },
+    "Value0201": {
+      "deps": [
+        "Basic03",
+        "Moments01",
+        "Basic04",
+        "Lane08"
+      ],
+      "sources": [
+        "R124Port.LaneScores2",
+        "R124Port.LanePay2"
+      ],
+      "size": 80348
+    },
+    "Value0301": {
+      "deps": [
+        "Basic03",
+        "Moments01",
+        "Basic04",
+        "Lane08"
+      ],
+      "sources": [
+        "R124Port.LaneScores3",
+        "R124Port.LanePay3"
+      ],
+      "size": 80232
+    },
+    "Value0401": {
+      "deps": [
+        "Basic03",
+        "Moments01",
+        "Basic04",
+        "Lane08"
+      ],
+      "sources": [
+        "R124Port.LaneScores4",
+        "R124Port.LanePay4"
+      ],
+      "size": 80801
+    },
+    "Value0501": {
+      "deps": [
+        "Basic03",
+        "Moments01",
+        "Basic04",
+        "Lane08"
+      ],
+      "sources": [
+        "R124Port.LaneScores5",
+        "R124Port.LanePay5"
+      ],
+      "size": 79996
+    },
+    "Value0601": {
+      "deps": [
+        "Basic03",
+        "Moments01",
+        "Basic04",
+        "Lane08"
+      ],
+      "sources": [
+        "R124Port.LaneScores6",
+        "R124Port.LanePay6"
+      ],
+      "size": 80758
+    },
+    "Value0701": {
+      "deps": [
+        "Basic03",
+        "Moments01",
+        "Basic04",
+        "Lane08"
+      ],
+      "sources": [
+        "R124Port.LaneScores7",
+        "R124Port.LanePay7"
+      ],
+      "size": 79995
+    },
+    "Value0801": {
+      "deps": [
+        "Basic03",
+        "Moments01",
+        "Basic04",
+        "Lane08"
+      ],
+      "sources": [
+        "R124Port.LaneScores8",
+        "R124Port.LanePay8"
+      ],
+      "size": 80903
+    },
+    "Value0901": {
+      "deps": [
+        "Basic03",
+        "Moments01",
+        "Basic04",
+        "Lane08"
+      ],
+      "sources": [
+        "R124Port.LaneScores9",
+        "R124Port.LanePay9"
+      ],
+      "size": 80233
+    },
+    "Value1001": {
+      "deps": [
+        "Basic03",
+        "Moments01",
+        "Basic04",
+        "Lane08"
+      ],
+      "sources": [
+        "R124Port.LaneScores10",
+        "R124Port.LanePay10"
+      ],
+      "size": 80488
+    },
+    "Value1101": {
+      "deps": [
+        "Basic03",
+        "Moments01",
+        "Basic04",
+        "Lane08"
+      ],
+      "sources": [
+        "R124Port.LaneScores11",
+        "R124Port.LanePay11"
+      ],
+      "size": 80137
+    },
+    "Value1201": {
+      "deps": [
+        "Basic03",
+        "Moments01",
+        "Basic04",
+        "Lane08"
+      ],
+      "sources": [
+        "R124Port.LaneScores12",
+        "R124Port.LanePay12"
+      ],
+      "size": 81545
+    },
+    "Value1301": {
+      "deps": [
+        "Basic03",
+        "Moments01",
+        "Basic04",
+        "Lane08"
+      ],
+      "sources": [
+        "R124Port.LaneScores13",
+        "R124Port.LanePay13"
+      ],
+      "size": 80130
+    },
+    "Value1401": {
+      "deps": [
+        "Basic03",
+        "Moments01",
+        "Basic04",
+        "Lane08"
+      ],
+      "sources": [
+        "R124Port.LaneScores14",
+        "R124Port.LanePay14"
+      ],
+      "size": 80487
+    },
+    "Value1501": {
+      "deps": [
+        "Basic03",
+        "Moments01",
+        "Basic04",
+        "Lane08"
+      ],
+      "sources": [
+        "R124Port.LaneScores15",
+        "R124Port.LanePay15"
+      ],
+      "size": 80370
+    },
+    "Value1601": {
+      "deps": [
+        "Basic03",
+        "Moments01",
+        "Basic04",
+        "Lane08"
+      ],
+      "sources": [
+        "R124Port.LaneScores16",
+        "R124Port.LanePay16"
+      ],
+      "size": 81030
+    },
+    "Value1701": {
+      "deps": [
+        "Basic03",
+        "Moments01",
+        "Basic04",
+        "Lane08"
+      ],
+      "sources": [
+        "R124Port.LaneScores17",
+        "R124Port.LanePay17"
+      ],
+      "size": 80118
+    },
+    "Value1801": {
+      "deps": [
+        "Basic03",
+        "Moments01",
+        "Basic04",
+        "Lane08"
+      ],
+      "sources": [
+        "R124Port.LaneScores18",
+        "R124Port.LanePay18"
+      ],
+      "size": 80881
+    },
+    "Value1901": {
+      "deps": [
+        "Basic03",
+        "Moments01",
+        "Basic04",
+        "Lane08"
+      ],
+      "sources": [
+        "R124Port.LaneScores19",
+        "R124Port.LanePay19"
+      ],
+      "size": 80119
+    },
+    "Value2001": {
+      "deps": [
+        "Basic03",
+        "Moments01",
+        "Basic04",
+        "Lane08"
+      ],
+      "sources": [
+        "R124Port.LaneScores20",
+        "R124Port.LanePay20"
+      ],
+      "size": 80926
+    },
+    "Value2101": {
+      "deps": [
+        "Basic03",
+        "Moments01",
+        "Basic04",
+        "Lane08"
+      ],
+      "sources": [
+        "R124Port.LaneScores21",
+        "R124Port.LanePay21"
+      ],
+      "size": 80360
+    },
+    "Value2201": {
+      "deps": [
+        "Basic03",
+        "Moments01",
+        "Basic04",
+        "Lane08"
+      ],
+      "sources": [
+        "R124Port.LaneScores22",
+        "R124Port.LanePay22"
+      ],
+      "size": 80476
+    },
+    "Value2301": {
+      "deps": [
+        "Basic03",
+        "Moments01",
+        "Basic04",
+        "Lane08"
+      ],
+      "sources": [
+        "R124Port.LaneScores23",
+        "R124Port.LanePay23"
+      ],
+      "size": 80119
+    },
+    "Value2401": {
+      "deps": [
+        "Basic03",
+        "Moments01",
+        "Basic04",
+        "Lane08"
+      ],
+      "sources": [
+        "R124Port.LaneScores24",
+        "R124Port.LanePay24"
+      ],
+      "size": 81755
+    },
+    "Residue01": {
+      "deps": [],
+      "sources": [
+        "Conjectures.Goldbach.Lichtman2023MovingResidueTwf153over256.MrSpecDefs",
+        "Conjectures.Goldbach.Lichtman2023MovingResidueTwf153over256.MrCellDefs",
+        "Conjectures.Goldbach.Lichtman2023MovingResidueTwf153over256.MrPartDefs",
+        "Conjectures.Goldbach.Lichtman2023MovingResidueTwf153over256.MrBadFiber",
+        "Conjectures.Goldbach.Lichtman2023MovingResidueTwf153over256.MrBad",
+        "Conjectures.Goldbach.Lichtman2023MovingResidueTwf153over256.MrCenterOne",
+        "Conjectures.Goldbach.Lichtman2023MovingResidueTwf153over256.MrCenter",
+        "Conjectures.Goldbach.Lichtman2023MovingResidueTwf153over256.MrWindowDefs",
+        "Conjectures.Goldbach.Lichtman2023MovingResidueTwf153over256.MrEntryPairs",
+        "Conjectures.Goldbach.Lichtman2023MovingResidueTwf153over256.MrPriceDefs",
+        "Conjectures.Goldbach.Lichtman2023MovingResidueTwf153over256.MrFullMomentDefs",
+        "Conjectures.Goldbach.Lichtman2023MovingResidueTwf153over256.MrPulseDefs",
+        "Conjectures.Goldbach.Lichtman2023MovingResidueTwf153over256.MrEntry",
+        "Conjectures.Goldbach.Lichtman2023MovingResidueTwf153over256.MrProfilePair",
+        "Conjectures.Goldbach.Lichtman2023MovingResidueTwf153over256.MrSecondBind",
+        "Conjectures.Goldbach.Lichtman2023MovingResidueTwf153over256.MrFirstFull",
+        "Conjectures.Goldbach.Lichtman2023MovingResidueTwf153over256.MrFullMoment",
+        "Conjectures.Goldbach.Lichtman2023MovingResidueTwf153over256.MrMZero",
+        "Conjectures.Goldbach.Lichtman2023MovingResidueTwf153over256.MrMixBox"
+      ],
+      "size": 114099
+    },
+    "Residue02": {
+      "deps": [
+        "Residue01"
+      ],
+      "sources": [
+        "Conjectures.Goldbach.Lichtman2023MovingResidueTwf153over256.MrMixBound",
+        "Conjectures.Goldbach.Lichtman2023MovingResidueTwf153over256.MrMixed",
+        "Conjectures.Goldbach.Lichtman2023MovingResidueTwf153over256.MrMixedTiny",
+        "Conjectures.Goldbach.Lichtman2023MovingResidueTwf153over256.MrMixedFinal",
+        "Conjectures.Goldbach.Lichtman2023MovingResidueTwf153over256.MrOuter",
+        "Conjectures.Goldbach.Lichtman2023MovingResidueTwf153over256.MrPricePay",
+        "Conjectures.Goldbach.Lichtman2023MovingResidueTwf153over256.MrPrice",
+        "Conjectures.Goldbach.Lichtman2023MovingResidueTwf153over256.MrSplitDefs",
+        "Conjectures.Goldbach.Lichtman2023MovingResidueTwf153over256.MrSeparate",
+        "Conjectures.Goldbach.Lichtman2023MovingResidueTwf153over256.MrPulse",
+        "Conjectures.Goldbach.Lichtman2023MovingResidueTwf153over256.MrSplitPhase",
+        "Conjectures.Goldbach.Lichtman2023MovingResidueTwf153over256.MrPulseEnergy",
+        "Conjectures.Goldbach.Lichtman2023MovingResidueTwf153over256.MrRowsBase",
+        "Conjectures.Goldbach.Lichtman2023MovingResidueTwf153over256.MrRows",
+        "Conjectures.Goldbach.Lichtman2023MovingResidueTwf153over256.MrSpecScale",
+        "Conjectures.Goldbach.Lichtman2023MovingResidueTwf153over256.MrSpecPrice"
+      ],
+      "size": 112340
+    },
+    "Residue03": {
+      "deps": [
+        "Residue02",
+        "Residue01"
+      ],
+      "sources": [
+        "Conjectures.Goldbach.Lichtman2023MovingResidueTwf153over256.MrSpecPair",
+        "Conjectures.Goldbach.Lichtman2023MovingResidueTwf153over256.MrSpecFinal",
+        "Conjectures.Goldbach.Lichtman2023MovingResidueTwf153over256.MrSplit",
+        "Conjectures.Goldbach.Lichtman2023MovingResidueTwf153over256.MrStripScale",
+        "Conjectures.Goldbach.Lichtman2023MovingResidueTwf153over256.MrStripZero",
+        "Conjectures.Goldbach.Lichtman2023MovingResidueTwf153over256.MrStrip",
+        "Conjectures.Goldbach.Lichtman2023MovingResidueTwf153over256.MrWindows"
+      ],
+      "size": 41725
+    },
+    "Density01": {
+      "deps": [
+        "Mellin"
+      ],
+      "sources": [
+        "R124Port.MellinOsc",
+        "R124Port.MellinWindow",
+        "R124Port.MellinBand",
+        "R124Port.MellinTail",
+        "R124Port.MellinEstimate",
+        "R124Port.MellinMain",
+        "R124Port.MellinRamp"
+      ],
+      "size": 32504
+    },
+    "Arcs01": {
+      "deps": [
+        "Basic02",
+        "Basic01",
+        "Density01"
+      ],
+      "sources": [
+        "R124Port.Conductor",
+        "R124Port.ShiftSeries",
+        "R124Port.ShiftZeros",
+        "R124Port.ShiftContour",
+        "R124Port.TwistedPNT",
+        "R124Port.PrimeTwist",
+        "R124Port.TwistedPrimes",
+        "R124Port.MajorAtom",
+        "R124Port.MajorIntegral",
+        "R124Port.ResidueVariance",
+        "R124Port.Fractions",
+        "R124Port.FiniteTransform",
+        "R124Port.ProjectionBound",
+        "R124Port.SieveNorm",
+        "R124Port.PartialSums",
+        "R124Port.ModulusSum",
+        "R124Port.WeightedVariance",
+        "R124Port.VarianceSaving",
+        "R124Port.PrimeClass",
+        "R124Port.PrimeSaving",
+        "R124Port.MajorSize",
+        "R124Port.MajorBlock"
+      ],
+      "size": 113011
+    },
+    "Arcs02": {
+      "deps": [
+        "Arcs01",
+        "Basic03",
+        "Basis",
+        "Basic02"
+      ],
+      "sources": [
+        "R124Port.MajorEnergy",
+        "R124Port.MajorCharacter",
+        "R124Port.MajorParseval",
+        "R124Port.MajorRam",
+        "R124Port.MajorRows",
+        "R124Port.MajorCompare",
+        "R124Port.MajorProgression",
+        "R124Port.MajorGroup",
+        "R124Port.MajorOff",
+        "R124Port.MajorOn",
+        "R124Port.MajorTruncation",
+        "R124Port.MajorResidual",
+        "R124Port.CircleMargins",
+        "R124Port.CircleLink",
+        "R124Port.MajorCover",
+        "R124Port.MajorTubes",
+        "R124Port.MajorScale",
+        "R124Port.MajorBound",
+        "R124Port.MajorWeight",
+        "R124Port.MajorArcs",
+        "R124Port.FejerSums",
+        "R124Port.FejerPositive",
+        "R124Port.FejerGram",
+        "R124Port.FejerAmplify",
+        "R124Port.FejerModes",
+        "R124Port.FejerBilinear"
+      ],
+      "size": 93053
+    },
+    "Square01": {
+      "deps": [
+        "Basic01",
+        "Arcs02"
+      ],
+      "sources": [
+        "R124Port.DetLine",
+        "R124Port.DetWeight",
+        "R124Port.DetCollision",
+        "R124Port.DetMultiplicity",
+        "R124Port.DetSaving",
+        "R124Port.DetSmooth",
+        "R124Port.SpectralKernel",
+        "R124Port.SpectralCells",
+        "R124Port.SpectralForm",
+        "R124Port.SpectralInput",
+        "R124Port.SpectralScale",
+        "R124Port.SpectralOff",
+        "R124Port.SpectralBlock",
+        "R124Port.SpectralEnergy",
+        "R124Port.SpectralMotion",
+        "R124Port.SpectralModulation",
+        "R124Port.SpectralReciprocity",
+        "R124Port.SpectralRows",
+        "R124Port.SpectralCount",
+        "R124Port.SpectralCauchy",
+        "R124Port.SpectralWaves",
+        "R124Port.SpectralSave",
+        "R124Port.SpectralBlend",
+        "R124Port.SpectralFinite",
+        "R124Port.SpectralCut",
+        "R124Port.SpectralCRT",
+        "R124Port.SpectralPair",
+        "R124Port.SpectralGather"
+      ],
+      "size": 115266
+    },
+    "Square02": {
+      "deps": [
+        "Square01"
+      ],
+      "sources": [
+        "R124Port.SpectralGroup",
+        "R124Port.SpectralPosition",
+        "R124Port.SpectralChoice",
+        "R124Port.SpectralResult",
+        "R124Port.BadData"
+      ],
+      "size": 21524
+    },
+    "Cut01": {
+      "deps": [
+        "Basic03",
+        "Square01",
+        "Basic02",
+        "Arcs01"
+      ],
+      "sources": [
+        "R124Port.EulerCRT",
+        "R124Port.EulerShift",
+        "R124Port.EulerBlock",
+        "R124Port.EulerFactors",
+        "R124Port.EulerSubset",
+        "R124Port.EulerIndex",
+        "R124Port.EulerLocal",
+        "R124Port.EulerMain",
+        "R124Port.EulerMass",
+        "R124Port.EulerTail",
+        "R124Port.EulerProduct",
+        "R124Port.SieveGeometry",
+        "R124Port.MarkedSieve",
+        "R124Port.DiagonalLimit",
+        "R124Port.Reduction",
+        "R124Port.PrimeTransfer",
+        "R124Port.SieveTransfer",
+        "R124Port.OrientedSieve",
+        "R124Port.EulerGap",
+        "R124Port.Tight",
+        "R124Port.KnownZeros"
+      ],
+      "size": 94120
+    },
+    "Waves01": {
+      "deps": [
+        "Arcs02",
+        "Square01",
+        "Density01",
+        "Basic03"
+      ],
+      "sources": [
+        "R124Port.FejerMass",
+        "R124Port.FejerRows",
+        "R124Port.FejerWindow",
+        "R124Port.FejerTheorem",
+        "R124Port.FejerPower",
+        "R124Port.FejerConditions",
+        "R124Port.FejerUniform",
+        "R124Port.MellinWeighted",
+        "R124Port.MellinShell",
+        "R124Port.MellinPrincipal",
+        "R124Port.MinorTwists",
+        "R124Port.MinorBlocks",
+        "R124Port.MinorWaves",
+        "R124Port.MinorUnits",
+        "R124Port.MinorPrincipal",
+        "R124Port.MinorTotal",
+        "R124Port.MinorCover",
+        "R124Port.MinorEnvelope",
+        "R124Port.MinorWindows",
+        "R124Port.MinorFejer",
+        "R124Port.WedgeGrid",
+        "R124Port.WedgeApprox",
+        "R124Port.WedgeHarmonic",
+        "R124Port.WedgeLog",
+        "R124Port.WedgePhase",
+        "R124Port.WedgeCapsule"
+      ],
+      "size": 113052
+    },
+    "Waves02": {
+      "deps": [
+        "Waves01"
+      ],
+      "sources": [
+        "R124Port.WedgeBound",
+        "R124Port.WedgeConv",
+        "R124Port.WedgeSection",
+        "R124Port.WedgeRegular",
+        "R124Port.WedgeAbel",
+        "R124Port.WedgePrime",
+        "R124Port.WedgeLinear",
+        "R124Port.WedgeSmooth",
+        "R124Port.WedgeWheel",
+        "R124Port.WedgeDeriv",
+        "R124Port.WedgeFiltered",
+        "R124Port.WedgeActual",
+        "R124Port.StopDirichlet",
+        "R124Port.StopPair",
+        "R124Port.StopCut",
+        "R124Port.StopCompare",
+        "R124Port.StopConvert",
+        "R124Port.StopDyad",
+        "R124Port.StopExpand",
+        "R124Port.StopReady",
+        "R124Port.StopLow",
+        "R124Port.StopTest",
+        "R124Port.StopMass",
+        "R124Port.StopTranslate"
+      ],
+      "size": 111840
+    },
+    "Waves03": {
+      "deps": [
+        "Waves02",
+        "Cut01",
+        "Arcs02",
+        "Mertens"
+      ],
+      "sources": [
+        "R124Port.StopArc",
+        "R124Port.EulerSieve",
+        "R124Port.Dec20Reduction",
+        "R124Port.SiftRows",
+        "R124Port.SiftEstimate",
+        "R124Port.SiftLow",
+        "R124Port.SiftCube",
+        "R124Port.SiftOrtho",
+        "R124Port.SiftExpand",
+        "R124Port.SiftTail",
+        "R124Port.SiftTaper",
+        "R124Port.SiftSandwich",
+        "R124Port.SiftFunctional",
+        "R124Port.SiftLemma",
+        "R124Port.SiftBudget",
+        "R124Port.SiftSmallPrimes",
+        "R124Port.SiftSample",
+        "R124Port.SiftFundamental",
+        "R124Port.SiftAggregate",
+        "R124Port.SiftWheel",
+        "R124Port.SiftTailProduct",
+        "R124Port.SiftMertens",
+        "R124Port.SiftInterval",
+        "R124Port.SiftBase",
+        "R124Port.SiftDensity",
+        "R124Port.SiftMarked",
+        "R124Port.SiftUniform",
+        "R124Port.MarkBand",
+        "R124Port.MarkCost",
+        "R124Port.MarkUniform",
+        "R124Port.MarkAffine",
+        "R124Port.MarkQuadrature",
+        "R124Port.MarkContinuous"
+      ],
+      "size": 112641
+    },
+    "Waves04": {
+      "deps": [
+        "Waves03"
+      ],
+      "sources": [
+        "R124Port.GainCoordinates",
+        "R124Port.GainLog",
+        "R124Port.GainLayer",
+        "R124Port.GainBars",
+        "R124Port.GainColumns",
+        "R124Port.GainColumnInt",
+        "R124Port.GainIntegral",
+        "R124Port.GainGrid",
+        "R124Port.GainInteger",
+        "R124Port.GainScale",
+        "R124Port.GainSeries",
+        "R124Port.GainLogBound",
+        "R124Port.GainCell",
+        "R124Port.GainKernel",
+        "R124Port.GainCertified",
+        "R124Port.GainSupport",
+        "R124Port.MarkIntegral",
+        "R124Port.MarkSwap",
+        "R124Port.MarkLimit",
+        "R124Port.MarkTriple",
+        "R124Port.CurveDef",
+        "R124Port.CurveGap",
+        "R124Port.CurveMono",
+        "R124Port.CurveExplicit",
+        "R124Port.CurveEuler",
+        "R124Port.CurveSlope",
+        "R124Port.CurveMidpoint"
+      ],
+      "size": 83141
+    },
+    "Waves05": {
+      "deps": [
+        "Waves04"
+      ],
+      "sources": [
+        "R124Port.CurveData",
+        "R124Port.CurveKernel",
+        "R124Port.CurveUnits",
+        "R124Port.CurveCells",
+        "R124Port.CurveValid",
+        "R124Port.CurveChord",
+        "R124Port.CurveKnots",
+        "R124Port.CurveStop",
+        "R124Port.CurvePrimitive",
+        "R124Port.MarkCut",
+        "R124Port.MarkLaw",
+        "R124Port.TreeLevel",
+        "R124Port.TreeMesh",
+        "R124Port.TreeSample",
+        "R124Port.TreeCharge",
+        "R124Port.TreeDebt",
+        "R124Port.TreeLow",
+        "R124Port.TreeActual",
+        "R124Port.TreeWidth",
+        "R124Port.TreeRoot"
+      ],
+      "size": 113600
+    },
+    "Waves06": {
+      "deps": [
+        "Waves05",
+        "Waves03"
+      ],
+      "sources": [
+        "R124Port.TreeCross",
+        "R124Port.HighRate",
+        "R124Port.HighShift",
+        "R124Port.HighPool",
+        "R124Port.HighReward",
+        "R124Port.HighTriple",
+        "R124Port.HighAssemble",
+        "R124Port.HighCount",
+        "R124Port.DensityTrace",
+        "R124Port.DensityTilt",
+        "R124Port.DensityTerms",
+        "R124Port.DensityCharge",
+        "R124Port.DensityResult",
+        "R124Port.StopResult",
+        "R124Port.OrbitPoly",
+        "R124Port.OrbitExp",
+        "R124Port.OrbitResidual",
+        "R124Port.OrbitDirection",
+        "R124Port.OrbitEndpoint",
+        "R124Port.OrbitLog",
+        "R124Port.OrbitChord",
+        "R124Port.OrbitStep",
+        "R124Port.OrbitPower",
+        "R124Port.OrbitCycle"
+      ],
+      "size": 87026
+    },
+    "Waves07": {
+      "deps": [
+        "Waves06"
+      ],
+      "sources": [
+        "R124Port.OrbitPressureTable",
+        "R124Port.OrbitMoment",
+        "R124Port.OrbitEnvelope",
+        "R124Port.OrbitRadial"
+      ],
+      "size": 72281
+    },
+    "RadialTable": {
+      "deps": [
+        "Waves07"
+      ],
+      "sources": [
+        "R124Port.OrbitStock"
+      ],
+      "size": 62805
+    },
+    "Waves08": {
+      "deps": [
+        "Waves07",
+        "RadialTable"
+      ],
+      "sources": [
+        "R124Port.OrbitLine",
+        "R124Port.OrbitProduct",
+        "R124Port.OrbitSpans",
+        "R124Port.OrbitCost",
+        "R124Port.OrbitMask",
+        "R124Port.OrbitLink",
+        "R124Port.OrbitScale",
+        "R124Port.OrbitResult",
+        "R124Port.CompanionBranch",
+        "R124Port.CompanionKnot",
+        "R124Port.CompanionTest",
+        "R124Port.CompanionCharge"
+      ],
+      "size": 50815
+    },
+    "Waves09": {
+      "deps": [
+        "Waves08"
+      ],
+      "sources": [
+        "R124Port.CompanionRows",
+        "R124Port.CompanionSlice",
+        "R124Port.CompanionMean",
+        "R124Port.CompanionScale",
+        "R124Port.CompanionMix",
+        "R124Port.CompanionSide",
+        "R124Port.CompanionUnits",
+        "R124Port.CompanionOff",
+        "R124Port.CompanionDiag",
+        "R124Port.CompanionResult",
+        "R124Port.RootConv",
+        "R124Port.RootLinear",
+        "R124Port.RootSparse",
+        "R124Port.RootCompare",
+        "R124Port.RootLift",
+        "R124Port.RootPair",
+        "R124Port.RootGate",
+        "R124Port.RootWall",
+        "R124Port.RootAction",
+        "R124Port.RootScore",
+        "R124Port.RootQuadratic",
+        "R124Port.RootResult",
+        "R124Port.RootAP",
+        "R124Port.RootClass",
+        "R124Port.RootSmallLevel",
+        "R124Port.CompanionGcd",
+        "R124Port.CompanionDeviation",
+        "R124Port.CompanionBudget",
+        "R124Port.CompanionLow",
+        "R124Port.CompanionTrim"
+      ],
+      "size": 114414
+    },
+    "Waves10": {
+      "deps": [
+        "Waves09"
+      ],
+      "sources": [
+        "R124Port.CompanionMass",
+        "R124Port.CompanionStability",
+        "R124Port.CompanionHigh",
+        "R124Port.HighWindow",
+        "R124Port.HighChains",
+        "R124Port.HighCenter",
+        "R124Port.HighCorrection",
+        "R124Port.HighActual",
+        "R124Port.HighResult",
+        "R124Port.RoughBase",
+        "R124Port.RoughConv",
+        "R124Port.RoughPnt",
+        "R124Port.RoughMark",
+        "R124Port.RoughSweep",
+        "R124Port.RoughAbel",
+        "R124Port.RoughRates",
+        "R124Port.RoughDelay",
+        "R124Port.RoughRenew",
+        "R124Port.RoughDensity",
+        "R124Port.RoughWindow",
+        "R124Port.RoughQuad",
+        "R124Port.RoughUniform",
+        "R124Port.RoughPort",
+        "R124Port.RoughStrip",
+        "R124Port.RoughLast",
+        "R124Port.RoughD"
+      ],
+      "size": 112662
+    },
+    "Waves11": {
+      "deps": [
+        "Waves10"
+      ],
+      "sources": [
+        "R124Port.RoughCap",
+        "R124Port.RoughC",
+        "R124Port.RoughPairs",
+        "R124Port.RoughBoxes",
+        "R124Port.RoughUnits",
+        "R124Port.RoughFold",
+        "R124Port.RoughSparse",
+        "R124Port.RoughResult",
+        "R124Port.RoughJump",
+        "R124Port.RoughPrimes",
+        "R124Port.RoughModel",
+        "R124Port.RoughCertificate"
+      ],
+      "size": 46454
+    },
+    "Integration01": {
+      "deps": [
+        "CubeEngine",
+        "Waves11"
+      ],
+      "sources": [
+        "R124Port.CubeScale",
+        "R124Port.CubeJet",
+        "R124Port.CubeTruth",
+        "R124Port.CubeGenerate",
+        "R124Port.CubeSpeed",
+        "R124Port.CubeInk",
+        "R124Port.CubeEngine",
+        "R124Port.CubeDigit",
+        "R124Port.CubeSeries",
+        "R124Port.CubeBand",
+        "R124Port.CubeBox",
+        "R124Port.CubeUnit",
+        "R124Port.CubeSlices",
+        "R124Port.CubeGate",
+        "R124Port.CubeQuad",
+        "R124Port.CubeRegions",
+        "R124Port.CubeFoil",
+        "R124Port.CubeSurface",
+        "R124Port.CubeSites",
+        "R124Port.CubeMask",
+        "R124Port.CubePair",
+        "R124Port.CubeSweep",
+        "R124Port.CubeTriangle",
+        "R124Port.CubeThrees"
+      ],
+      "size": 115032
+    },
+    "Integration02": {
+      "deps": [
+        "Integration01",
+        "Ticket01",
+        "Ticket02",
+        "Ticket03",
+        "Ticket04",
+        "Ticket05",
+        "Ticket06",
+        "Ticket07",
+        "Ticket08",
+        "Ticket09",
+        "Ticket10",
+        "Ticket11",
+        "Ticket12"
+      ],
+      "sources": [
+        "R124Port.CubePane",
+        "R124Port.CubeFours",
+        "R124Port.CubeConvert",
+        "R124Port.CubeReturn",
+        "R124Port.CubePlace",
+        "R124Port.CubeNetwork",
+        "R124Port.CubeMap",
+        "R124Port.CubeWrap",
+        "R124Port.CubeSpectrum",
+        "R124Port.CubeSeal",
+        "R124Port.CubeBlend",
+        "R124Port.CubeChoice",
+        "R124Port.CubePage0",
+        "R124Port.CubePage1",
+        "R124Port.CubePage2",
+        "R124Port.CubePage3",
+        "R124Port.CubeFinal"
+      ],
+      "size": 66259
+    },
+    "Divisor01": {
+      "deps": [
+        "Cut01",
+        "Waves03",
+        "Waves05",
+        "Waves06"
+      ],
+      "sources": [
+        "R124Port.AdjustedLevel",
+        "R124Port.AdjustedMark",
+        "R124Port.AdjustedMarkAffine",
+        "R124Port.AdjustedMarkQuadrature",
+        "R124Port.AdjustedMarkContinuous",
+        "R124Port.AdjustedGainCoordinates",
+        "R124Port.AdjustedGainLog",
+        "R124Port.AdjustedGainLayer",
+        "R124Port.AdjustedGainBars",
+        "R124Port.AdjustedGainColumns",
+        "R124Port.AdjustedGainColumnInt",
+        "R124Port.AdjustedGainIntegral",
+        "R124Port.AdjustedGainGrid",
+        "R124Port.AdjustedGainInteger",
+        "R124Port.AdjustedGainScale",
+        "R124Port.AdjustedGainSeries",
+        "R124Port.AdjustedGainLogBound",
+        "R124Port.AdjustedGainCell",
+        "R124Port.AdjustedGainKernel",
+        "R124Port.AdjustedGainCertified",
+        "R124Port.AdjustedGainSupport",
+        "R124Port.AdjustedMarkIntegral",
+        "R124Port.AdjustedMarkSwap",
+        "R124Port.AdjustedMarkLimit",
+        "R124Port.AdjustedMarkTriple",
+        "R124Port.AdjustedMarkCut",
+        "R124Port.AdjustedMarkLaw",
+        "R124Port.AdjustedTreeLevel",
+        "R124Port.AdjustedTreeMesh",
+        "R124Port.AdjustedTreeSample",
+        "R124Port.AdjustedTreeCharge",
+        "R124Port.AdjustedTreeDebt",
+        "R124Port.AdjustedTreeLow",
+        "R124Port.AdjustedTreeActual",
+        "R124Port.AdjustedTreeWidth",
+        "R124Port.AdjustedTreeRoot",
+        "R124Port.AdjustedCost"
+      ],
+      "size": 112814
+    },
+    "Divisor02": {
+      "deps": [
+        "Divisor01",
+        "Waves08",
+        "Waves10",
+        "Square02"
+      ],
+      "sources": [
+        "R124Port.AdjustedHighRate",
+        "R124Port.AdjustedHighShift",
+        "R124Port.AdjustedHighPool",
+        "R124Port.AdjustedHighReward",
+        "R124Port.AdjustedHighTriple",
+        "R124Port.AdjustedHighAssemble",
+        "R124Port.AdjustedHighCount",
+        "R124Port.AdjustedDensityTrace",
+        "R124Port.AdjustedDensityTilt",
+        "R124Port.AdjustedDensityTerms",
+        "R124Port.AdjustedDensityCharge",
+        "R124Port.AdjustedDensityResult",
+        "R124Port.AdjustedCompanionBranch",
+        "R124Port.AdjustedCompanionKnot",
+        "R124Port.AdjustedCompanionTest",
+        "R124Port.AdjustedCompanionCharge",
+        "R124Port.AdjustedCompanionRows",
+        "R124Port.AdjustedCompanionLow",
+        "R124Port.AdjustedCompanionTrim",
+        "R124Port.AdjustedCompanionMass",
+        "R124Port.AdjustedCompanionStability",
+        "R124Port.AdjustedCompanionHigh",
+        "R124Port.AdjustedHighWindow",
+        "R124Port.AdjustedHighChains",
+        "R124Port.Placing",
+        "R124Port.PlacingRoots",
+        "R124Port.PlacingPaths",
+        "R124Port.BadMoment",
+        "R124Port.BadSpacing",
+        "R124Port.BadSlot",
+        "R124Port.BadLocal"
+      ],
+      "size": 113325
+    },
+    "Divisor03": {
+      "deps": [
+        "Divisor02",
+        "Waves09"
+      ],
+      "sources": [
+        "R124Port.BadSquares",
+        "R124Port.BadGlobal",
+        "R124Port.BadRestore",
+        "R124Port.BadReentry",
+        "R124Port.BadReturned",
+        "R124Port.BadMatch",
+        "R124Port.BadBijection",
+        "R124Port.BadTransfer",
+        "R124Port.BadEnergy",
+        "R124Port.BadCauchy",
+        "R124Port.BadScale",
+        "R124Port.BadResult",
+        "R124Port.RecenterPhi",
+        "R124Port.RecenterPoint",
+        "R124Port.RecenterTotal",
+        "R124Port.RecenterVariance",
+        "R124Port.RecenterSpread",
+        "R124Port.RecenterBudget",
+        "R124Port.RecenterSum",
+        "R124Port.RecenterResult",
+        "R124Port.CutWheel",
+        "R124Port.CutPrefix",
+        "R124Port.CutLog",
+        "R124Port.CutWeight",
+        "R124Port.CutSmall"
+      ],
+      "size": 113698
+    },
+    "Divisor04": {
+      "deps": [
+        "Divisor03",
+        "Basic03",
+        "Residue02",
+        "Residue01",
+        "Residue03",
+        "Divisor01",
+        "Divisor02"
+      ],
+      "sources": [
+        "R124Port.CutMargin",
+        "R124Port.CutBlocks",
+        "R124Port.CutFamilies",
+        "R124Port.CutSaving",
+        "R124Port.CutResult",
+        "R124Port.BoxWeil",
+        "R124Port.BoxPair",
+        "R124Port.BoxAverage",
+        "R124Port.BoxResidue",
+        "R124Port.BoxWeight",
+        "R124Port.BoxAll",
+        "R124Port.MovingBridge",
+        "R124Port.MovingLoss",
+        "R124Port.MovingMasked",
+        "R124Port.MovingStrand",
+        "R124Port.MovingBand",
+        "R124Port.MovingBDH",
+        "R124Port.MovingGood",
+        "R124Port.MovingZero",
+        "R124Port.MovingCell",
+        "R124Port.MovingShift",
+        "R124Port.MovingRect",
+        "R124Port.MovingParams",
+        "R124Port.MovingRows",
+        "R124Port.MovingFold",
+        "R124Port.MovingFit",
+        "R124Port.MovingShort",
+        "R124Port.MovingResult",
+        "R124Port.AdjustedGeometry",
+        "R124Port.PlacingBudget",
+        "R124Port.PlacingScale"
+      ],
+      "size": 113788
+    },
+    "Divisor05": {
+      "deps": [
+        "Divisor04",
+        "Divisor02",
+        "Waves09",
+        "Waves11"
+      ],
+      "sources": [
+        "R124Port.PlacingSupport",
+        "R124Port.SmallEncode",
+        "R124Port.SmallFibers",
+        "R124Port.SmallReindex",
+        "R124Port.PlacingProducts",
+        "R124Port.PlacingPush",
+        "R124Port.PlacingNorm",
+        "R124Port.TensorDual",
+        "R124Port.PlacingTensor",
+        "R124Port.TensorPartition",
+        "R124Port.PlacingFrame",
+        "R124Port.PlacingCheck",
+        "R124Port.AdjustedMix",
+        "R124Port.AdjustedOff",
+        "R124Port.AdjustedTable",
+        "R124Port.AdjustedFinish",
+        "R124Port.AdjustedHighCenter",
+        "R124Port.AdjustedHighActual",
+        "R124Port.AdjustedHighResult",
+        "R124Port.PlacingActual",
+        "R124Port.TensorFourier",
+        "R124Port.TensorHeight",
+        "R124Port.TensorOrder",
+        "R124Port.TensorLinear",
+        "R124Port.TensorLogic",
+        "R124Port.TensorPiece",
+        "R124Port.PathsLogic",
+        "R124Port.PathsWords",
+        "R124Port.PathsOrder"
+      ],
+      "size": 112484
+    },
+    "Divisor06": {
+      "deps": [
+        "Divisor05",
+        "Identity"
+      ],
+      "sources": [
+        "R124Port.PathsBranch",
+        "R124Port.PathsTotals",
+        "R124Port.PathsRegular",
+        "R124Port.PathsBin",
+        "R124Port.PathsSplit",
+        "R124Port.PathsJoin",
+        "R124Port.PathsCoords",
+        "R124Port.PathsExact",
+        "R124Port.PathsResult",
+        "R124Port.PathsSavings",
+        "R124Port.RayBeam",
+        "R124Port.RayAction",
+        "R124Port.RayPoint",
+        "R124Port.RayLog",
+        "R124Port.RayEnvelope",
+        "R124Port.RayThin",
+        "R124Port.RayNeeds",
+        "R124Port.RayClasses",
+        "R124Port.RayTarget",
+        "R124Port.RayResult",
+        "R124Port.SlabProduct",
+        "R124Port.SlabIdentity"
+      ],
+      "size": 94712
+    },
+    "Distribution01": {
+      "deps": [
+        "Basic04",
+        "Sum01",
+        "Divisor06"
+      ],
+      "sources": [
+        "R124Port.LaneLinear",
+        "R124Port.MeterFinish",
+        "R124Port.SlabScore",
+        "R124Port.SlabBound",
+        "R124Port.SlabNoise",
+        "R124Port.SlabGcd",
+        "R124Port.SlabPair",
+        "R124Port.SlabCluster",
+        "R124Port.SlabMedium",
+        "R124Port.SlabTag",
+        "R124Port.SlabStrand",
+        "R124Port.SlabMask",
+        "R124Port.SlabGrid",
+        "R124Port.SlabBar",
+        "R124Port.SlabDual",
+        "R124Port.SlabTriple",
+        "R124Port.SlabLarge",
+        "R124Port.SlabSize",
+        "R124Port.SlabList",
+        "R124Port.SlabSplit",
+        "R124Port.SlabClassify",
+        "R124Port.SlabCell",
+        "R124Port.SlabMesh",
+        "R124Port.SlabPack",
+        "R124Port.SlabStats",
+        "R124Port.SlabBasic",
+        "R124Port.SlabLambda"
+      ],
+      "size": 114359
+    },
+    "Distribution02": {
+      "deps": [
+        "Distribution01"
+      ],
+      "sources": [
+        "R124Port.SlabAlmost",
+        "R124Port.SlabSquares",
+        "R124Port.SlabSelect",
+        "R124Port.SlabPrime",
+        "R124Port.SlabTwin",
+        "R124Port.SlabShape",
+        "R124Port.SlabOuter",
+        "R124Port.SlabActual",
+        "R124Port.PanelMass",
+        "R124Port.PanelGood",
+        "R124Port.PanelScores",
+        "R124Port.PanelFrame",
+        "R124Port.PanelPick",
+        "R124Port.PanelTall",
+        "R124Port.PanelTop",
+        "R124Port.PanelPaid",
+        "R124Port.PanelMiddle",
+        "R124Port.PanelMediumExact",
+        "R124Port.PanelRange",
+        "R124Port.PanelProduct",
+        "R124Port.PanelCharge",
+        "R124Port.PanelResult",
+        "R124Port.TowerEntry",
+        "R124Port.TowerCRT",
+        "R124Port.TowerCore"
+      ],
+      "size": 112315
+    },
+    "Distribution03": {
+      "deps": [
+        "Distribution02",
+        "Distribution01",
+        "Sum01"
+      ],
+      "sources": [
+        "R124Port.TowerSum",
+        "R124Port.TowerDiscrepancy",
+        "R124Port.TowerProject",
+        "R124Port.TowerExhaust",
+        "R124Port.TowerLine",
+        "R124Port.TowerTerms",
+        "R124Port.TowerPowers",
+        "R124Port.TowerCompare",
+        "R124Port.TowerAverage",
+        "R124Port.TowerResult",
+        "R124Port.MeterResult",
+        "R124Port.LaneCore",
+        "R124Port.WaveTriangle",
+        "R124Port.WaveProjection",
+        "R124Port.WaveOrders",
+        "R124Port.WaveAcross",
+        "R124Port.WaveTotal",
+        "R124Port.WaveRadical",
+        "R124Port.WaveZeta",
+        "R124Port.WaveGround",
+        "R124Port.WaveGrowth"
+      ],
+      "size": 109984
+    },
+    "Distribution04": {
+      "deps": [
+        "Distribution03",
+        "WheelLogic",
+        "Costs01",
+        "Costs02",
+        "Costs03",
+        "Costs04",
+        "Costs05",
+        "Costs06",
+        "Costs07",
+        "Costs08",
+        "Costs09",
+        "Costs10",
+        "Costs11",
+        "Costs12",
+        "Costs13",
+        "Costs14",
+        "Costs15",
+        "Costs16",
+        "Costs17",
+        "Costs18",
+        "Costs19",
+        "Costs20",
+        "Costs21",
+        "Costs22",
+        "Costs23",
+        "Costs24",
+        "Costs25"
+      ],
+      "sources": [
+        "R124Port.WavePeak",
+        "R124Port.WheelProof",
+        "R124Port.WheelJoin"
+      ],
+      "size": 28199
+    },
+    "Conclusion01": {
+      "deps": [
+        "Distribution03",
+        "Distribution04",
+        "Value0101",
+        "Value0201",
+        "Value0301",
+        "Value0401",
+        "Value0501",
+        "Value0601",
+        "Value0701",
+        "Value0801",
+        "Value0901",
+        "Value1001",
+        "Value1101",
+        "Value1201",
+        "Value1301",
+        "Value1401",
+        "Value1501",
+        "Value1601",
+        "Value1701",
+        "Value1801",
+        "Value1901",
+        "Value2001",
+        "Value2101",
+        "Value2201",
+        "Value2301",
+        "Value2401",
+        "Cut01",
+        "Integration02"
+      ],
+      "sources": [
+        "R124Port.LaneGate",
+        "R124Port.LaneMean",
+        "R124Port.LaneCombine",
+        "R124Port.LaneCharge",
+        "R124Port.LaneTotal",
+        "R124Port.LaneLedger",
+        "R124Port.LaneGroup0",
+        "R124Port.LaneGroup1",
+        "R124Port.LaneGroup2",
+        "R124Port.LaneGroup3",
+        "R124Port.LaneGroup4",
+        "R124Port.LaneGroup5",
+        "R124Port.LaneResult",
+        "R124Port.LaneKnown",
+        "R124Port.ThreePowers"
+      ],
+      "size": 77912
+    },
+    "": {
+      "deps": [
+        "Conclusion01"
+      ],
+      "sources": [],
+      "size": 2041
+    }
+  }
+}

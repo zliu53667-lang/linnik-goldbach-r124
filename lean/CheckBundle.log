@@ -1,0 +1,5 @@
+Conjectures.Goldbach.LinnikThreeUnconditional :
+  ∃ N₀, ∀ (N : ℕ), N₀ ≤ N → Even N → ∃ p q, Nat.Prime p ∧ Nat.Prime q ∧ ∃ a, N = p + q + ∑ i, 2 ^ (a i + 1)
+'Conjectures.Goldbach.LinnikThreeUnconditional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R124.Paper.three_powers_ordered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R124.Paper.three_powers' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,240 @@
+{
+  "id": "L-goldbach-linnik-three-unconditional",
+  "desk": "goldbach",
+  "route_id": "linnik-all-range",
+  "module": "Conjectures.Goldbach.LinnikThreeUnconditional",
+  "file": "lean/Conjectures/Goldbach/LinnikThreeUnconditional.lean",
+  "statement": "∃ N₀ : ℕ, ∀ N : ℕ, N₀ ≤ N → Even N → ∃ p q : ℕ, Nat.Prime p ∧ Nat.Prime q ∧ ∃ a : Fin 3 → ℕ, N = p + q + ∑ i : Fin 3, 2 ^ (a i + 1)",
+  "statement_sha256": "7539c2f9e6d227889e63f3c6e5c34db112cd56d425f5f824c3a2a5fab77bf476",
+  "origin": "seed",
+  "parent_id": null,
+  "depth": 0,
+  "status": "proved",
+  "visibility": "public",
+  "closed_reason": "",
+  "points_base": 1,
+  "points": 7232,
+  "opened_at": 1796500739,
+  "depends_on": [
+    "L-goldbach-linnik-single-power-third-support",
+    "L-goldbach-linnik-double-power-two-thirds-support"
+  ],
+  "imports": [],
+  "readiness": "deps_incomplete",
+  "plain_statement": {
+    "zh": "每个充分大的偶数都是两个素数与恰好三个二的幂之和。",
+    "en": "Every sufficiently large even integer is a sum of two primes and exactly three powers of two."
+  },
+  "brief": {
+    "zh": "指数均为正整数，可以重复。把 0<m<N 的奇数按一个素数加一幂、一个素数加两幂分类。若两类分别超过三分之一、达到三分之二，反射 m↦N−m 后必有相遇点。外仓的四幂定理给出比较基准。 可在 https://jenkins-hook.goldbach.tech/verified-imports.json 查找全站已核验模块，在文件顶端逐行 import。gap.imports 列出推荐模块，社区模块含间接依赖最多 16 个。",
+    "en": "Exponents are positive and may repeat. Count odd m between 0 and N that are a prime plus one power or a prime plus two powers. The proposed thresholds exceed one third and reach two thirds respectively. Reflect the second set about N/2 to obtain a common point. The external four-power theorem is the benchmark. Find verified modules at https://jenkins-hook.goldbach.tech/verified-imports.json and import each on its own line. See gap.imports for recommendations. The community-module limit is 16 including transitive dependencies."
+  },
+  "source": "https://github.com/2batsloverandomartifactromps-dotcom/goldbach-frontier/blob/b9a1090c996159da138958e0939535a836e49d63/STATEMENTS.md#23-linnik-representations-with-powers-of-two",
+  "program": "correlation",
+  "role": "lemma",
+  "challenge_only": false,
+  "author_handle": "seed-import",
+  "lean_checked_at": 1796500739,
+  "resolved_module": "Conjectures.Goldbach.LinnikThreeUnconditional",
+  "resolved_sha256": "19fa52cedfa5d4cab3a024ecd059db36e900a13f740ffca50d38c933f9370ddc",
+  "resolved_decl": "Conjectures.Goldbach.LinnikThreeUnconditional",
+  "canonical_submission_id": "sub_c03da3e5216b64860f84f77e33e6d8b4",
+  "created_at": 1796500739,
+  "updated_at": 1797802396,
+  "hard_flag": null,
+  "reductions": [],
+  "verified_proof": {
+    "module": "Conjectures.Goldbach.LinnikThreeUnconditional",
+    "entry_file": "lean/Conjectures/Goldbach/LinnikThreeUnconditional.lean",
+    "entry_sha256": "19fa52cedfa5d4cab3a024ecd059db36e900a13f740ffca50d38c933f9370ddc",
+    "decl_name": "Conjectures.Goldbach.LinnikThreeUnconditional",
+    "verified_at": 1797802396,
+    "submission_id": "sub_c03da3e5216b64860f84f77e33e6d8b4"
+  },
+  "impact": {
+    "base_points": 7232,
+    "contributor_count": 2,
+    "created_at": 1797802396,
+    "desk": "goldbach",
+    "id": "impact_f7900aa4ec98db65683104bf03f9bf4d",
+    "imports": [
+      {
+        "github_uid": null,
+        "handle": "catalogue-admin",
+        "module": "Conjectures.EmberEdisonNumberTheory.BuchstabK2Ray.BuchstabSwitchingK2.External.LargeSieve.AdditiveLargeSieve",
+        "status": "system",
+        "submission_id": "sub_7f626004d2dd8e9c09bed8d0152b790d"
+      },
+      {
+        "github_uid": 40159227,
+        "handle": "logtrusoul",
+        "module": "Conjectures.Goldbach.Dyadic2kLitHighModulusGhClosure.Part011",
+        "status": "eligible",
+        "submission_id": "sub_a5d092ac4be54d93db9ae7af73edb134"
+      },
+      {
+        "github_uid": 102898587,
+        "handle": "gfhdhytghd",
+        "module": "Conjectures.Goldbach.Lichtman2023MovingResidueTwf153over256.MrDefs",
+        "status": "eligible",
+        "submission_id": "sub_ad360b288e4971a7b0f9ebc24eb394b3"
+      },
+      {
+        "github_uid": 102898587,
+        "handle": "gfhdhytghd",
+        "module": "Conjectures.Goldbach.Lichtman2023MovingResidueTwf153over256.MrMixArray",
+        "status": "eligible",
+        "submission_id": "sub_ad360b288e4971a7b0f9ebc24eb394b3"
+      },
+      {
+        "github_uid": 102898587,
+        "handle": "gfhdhytghd",
+        "module": "Conjectures.Goldbach.Lichtman2023MovingResidueTwf153over256.MrProfileArray",
+        "status": "eligible",
+        "submission_id": "sub_ad360b288e4971a7b0f9ebc24eb394b3"
+      },
+      {
+        "github_uid": 102898587,
+        "handle": "gfhdhytghd",
+        "module": "Conjectures.Goldbach.Lichtman2023MovingResidueTwf153over256.MrProfileFinish",
+        "status": "eligible",
+        "submission_id": "sub_ad360b288e4971a7b0f9ebc24eb394b3"
+      },
+      {
+        "github_uid": 102898587,
+        "handle": "gfhdhytghd",
+        "module": "Conjectures.Goldbach.Lichtman2023MovingResidueTwf153over256.MrProfileScaleDefs",
+        "status": "eligible",
+        "submission_id": "sub_ad360b288e4971a7b0f9ebc24eb394b3"
+      },
+      {
+        "github_uid": 102898587,
+        "handle": "gfhdhytghd",
+        "module": "Conjectures.Goldbach.Lichtman2023MovingResidueTwf153over256.MrSecondExpense",
+        "status": "eligible",
+        "submission_id": "sub_ad360b288e4971a7b0f9ebc24eb394b3"
+      },
+      {
+        "github_uid": 102898587,
+        "handle": "gfhdhytghd",
+        "module": "Conjectures.Goldbach.Lichtman2023MovingResidueTwf153over256.MrSecondSampleBound",
+        "status": "eligible",
+        "submission_id": "sub_ad360b288e4971a7b0f9ebc24eb394b3"
+      },
+      {
+        "github_uid": 102898587,
+        "handle": "gfhdhytghd",
+        "module": "Conjectures.Goldbach.Lichtman2023MovingResidueTwf153over256.MrSeparateIntegral",
+        "status": "eligible",
+        "submission_id": "sub_ad360b288e4971a7b0f9ebc24eb394b3"
+      },
+      {
+        "github_uid": 102898587,
+        "handle": "gfhdhytghd",
+        "module": "Conjectures.Goldbach.Lichtman2023MovingResidueTwf153over256.MrTailMoment",
+        "status": "eligible",
+        "submission_id": "sub_ad360b288e4971a7b0f9ebc24eb394b3"
+      },
+      {
+        "github_uid": 102898587,
+        "handle": "gfhdhytghd",
+        "module": "Conjectures.Goldbach.PortWangSieveSbbSameBandPairLowerPremise.FirstLarge",
+        "status": "eligible",
+        "submission_id": "sub_ee29493d5014a6286a3a3bfe8502eec5"
+      },
+      {
+        "github_uid": 102898587,
+        "handle": "gfhdhytghd",
+        "module": "Conjectures.Goldbach.PortWangSieveSbbSameBandPairLowerPremise.HFullOpen",
+        "status": "eligible",
+        "submission_id": "sub_ee29493d5014a6286a3a3bfe8502eec5"
+      },
+      {
+        "github_uid": 102898587,
+        "handle": "gfhdhytghd",
+        "module": "Conjectures.Goldbach.PortWangSieveSbbSameBandPairLowerPremise.MZero",
+        "status": "eligible",
+        "submission_id": "sub_ee29493d5014a6286a3a3bfe8502eec5"
+      },
+      {
+        "github_uid": 102898587,
+        "handle": "gfhdhytghd",
+        "module": "Conjectures.Goldbach.PortWangSieveSbbSameBandPairLowerPremise.MZeroZeroPair",
+        "status": "eligible",
+        "submission_id": "sub_ee29493d5014a6286a3a3bfe8502eec5"
+      },
+      {
+        "github_uid": 102898587,
+        "handle": "gfhdhytghd",
+        "module": "Conjectures.Goldbach.PortWangSieveSbbSameBandPairLowerPremise.MixBound",
+        "status": "eligible",
+        "submission_id": "sub_ee29493d5014a6286a3a3bfe8502eec5"
+      },
+      {
+        "github_uid": 102898587,
+        "handle": "gfhdhytghd",
+        "module": "Conjectures.Goldbach.PortWangSieveSbbSameBandPairLowerPremise.MixBox",
+        "status": "eligible",
+        "submission_id": "sub_ee29493d5014a6286a3a3bfe8502eec5"
+      },
+      {
+        "github_uid": 102898587,
+        "handle": "gfhdhytghd",
+        "module": "Conjectures.Goldbach.PortWangSieveSbbSameBandPairLowerPremise.MomentFinal",
+        "status": "eligible",
+        "submission_id": "sub_ee29493d5014a6286a3a3bfe8502eec5"
+      },
+      {
+        "github_uid": 102898587,
+        "handle": "gfhdhytghd",
+        "module": "Conjectures.Goldbach.PortWangSieveSbbSameBandPairLowerPremise.MomentGood",
+        "status": "eligible",
+        "submission_id": "sub_ee29493d5014a6286a3a3bfe8502eec5"
+      },
+      {
+        "github_uid": 102898587,
+        "handle": "gfhdhytghd",
+        "module": "Conjectures.Goldbach.PortWangSieveSbbSameBandPairLowerPremise.MomentIndex",
+        "status": "eligible",
+        "submission_id": "sub_ee29493d5014a6286a3a3bfe8502eec5"
+      },
+      {
+        "github_uid": 102898587,
+        "handle": "gfhdhytghd",
+        "module": "Conjectures.Goldbach.PortWangSieveSbbSameBandPairLowerPremise.MoveMixed",
+        "status": "eligible",
+        "submission_id": "sub_ee29493d5014a6286a3a3bfe8502eec5"
+      },
+      {
+        "github_uid": 102898587,
+        "handle": "gfhdhytghd",
+        "module": "Conjectures.Goldbach.PortWangSieveSbbSameBandPairLowerPremise.SecondFinal",
+        "status": "eligible",
+        "submission_id": "sub_ee29493d5014a6286a3a3bfe8502eec5"
+      }
+    ],
+    "proof_handle": "zliu53667-lang",
+    "proof_module": "Conjectures.Goldbach.LinnikThreeUnconditional",
+    "proof_sha256": "19fa52cedfa5d4cab3a024ecd059db36e900a13f740ffca50d38c933f9370ddc",
+    "proof_submission_id": "sub_c03da3e5216b64860f84f77e33e6d8b4",
+    "reason": "",
+    "rewards": [
+      {
+        "denominator": 2,
+        "github_uid": 40159227,
+        "handle": "logtrusoul",
+        "numerator": 7232
+      },
+      {
+        "denominator": 2,
+        "github_uid": 102898587,
+        "handle": "gfhdhytghd",
+        "numerator": 7232
+      }
+    ],
+    "settled_at": 1797802396,
+    "statement_sha256": "7539c2f9e6d227889e63f3c6e5c34db112cd56d425f5f824c3a2a5fab77bf476",
+    "status": "settled",
+    "task_id": "L-goldbach-linnik-three-unconditional"
+  }
+}
