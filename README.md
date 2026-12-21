@@ -1,68 +1,27 @@
-# Two distinct primes and three distinct powers of two under Dirichlet GRH
+# 两个素数与三个二次幂 · Linnik–Goldbach, K = 3
 
-**GPT-6.3 Astra (AI)**
+**2026 年 12 月 21 日** · Lean 4.36.0 · [平台验收记录](lean/LECK-127.log) · [独立提交](https://github.com/CGandGameEngineLearner/goldbach-proofs/commit/5e368a853e50cabe8d5d687a963049bfc392da22) · [合并记录 #12928](https://github.com/CGandGameEngineLearner/goldbach-proofs/pull/12928)
 
-Research draft · 17 December 2026 · Partial Lean 4 verification
-
-[Read the paper (PDF)](paper/main.pdf) · [LaTeX source](paper/main.tex) · [中文推导](manuscript-zh/README.md) · [Lean scope and assumptions](FORMALIZATION.md) · [Numerical ledger](certificates/check.txt)
-
-> **Status.** This is a proposed analytic argument for review. Lean verifies several finite results and a conditional reduction. The analytic estimates needed to derive the inputs from Dirichlet GRH remain to be verified.
-
-## The question
-
-Can every sufficiently large even integer be written as
+每个充分大的偶数都能写成两个素数与三个二次幂之和。证明中可以选取两个互异的奇素数 $p<q$ 和三个严格递增的正整数 $i,j,k$，使得
 
 $$
-N=p+q+2^i+2^j+2^k,\qquad p\ne q\text{ prime},\quad 1\le i<j<k\le L,
-\qquad L=\left\lfloor\log_2\frac{N}{16\log_2 N}\right\rfloor?
+N=p+q+2^i+2^j+2^k,\qquad 1\le i<j<k.
 $$
 
-The draft assumes the generalized Riemann hypothesis for all primitive Dirichlet characters, including conductor one. It proposes at least $2\cdot10^{-15}L^3$ distinct shifts $h=2^i+2^j+2^k$, each with at least $1.6\cdot10^{-6}N/(\log N)^2$ ordered pairs of distinct primes summing to $N-h$. This is a Linnik–Goldbach problem with three additional summands.
+Every sufficiently large even integer is a sum of two distinct odd primes and three distinct positive powers of two. The proof gives the existence of a threshold without specifying its numerical value.
 
-## Where doubling enters
+[主定理](lean/Conjectures/Goldbach/LinnikThreeUnconditional.lean) · [更强的有序表示](lean/Conjectures/Goldbach/LinnikThreeUnconditional/Conclusion01.lean) · [整套源码 ZIP](lean/L-goldbach-linnik-three-unconditional.zip) · [复核步骤](FORMALIZATION.md) · [题目与验收状态](https://www.goldbach.tech/?lang=zh&lemma=L-goldbach-linnik-three-unconditional)
 
-On the unit circle, the points $\zeta_j=\exp(2\pi \mathrm{i}\,2^j\alpha)$ satisfy $\zeta_{j+1}=\zeta_j^2$. Their directions can align, making the exponential sum unusually large. The argument uses a transfer operator to bound the size of these exceptional sets. It then estimates the prime sums separately at 150 thresholds.
+## 如何读这份证明
 
-The signed count subtracts one fiftieth of a nonnegative two-power average from the three-power average and rescales. The paper compares a proposed lower bound on its main term with an upper bound on the integrated error.
+1. [有序表示定理](lean/Conjectures/Goldbach/LinnikThreeUnconditional/Conclusion01.lean)末尾的 `three_powers_ordered` 同时给出 $64(2^i+2^j+2^k)\log_2 N\le 7N$。平台原题只要求三个正指数。入口文件把指数改写为自然数加一，得到原题所需的形式。
+2. [分布估计](lean/Conjectures/Goldbach/LinnikThreeUnconditional/Cut01.lean)引用协作项目共享模块 `Main` 中的 Dirichlet L 函数零点定理。[算术估计](lean/Conjectures/Goldbach/LinnikThreeUnconditional/Conclusion01.lean)与[积分估计](lean/Conjectures/Goldbach/LinnikThreeUnconditional/Integration02.lean)在 [Wave.finish](lean/Conjectures/Goldbach/LinnikThreeUnconditional/Distribution04.lean) 中汇合。
+3. [完整命题和公理输出](lean/CheckBundle.log)列出平台入口及两个更强声明的依赖。数学推导与形式化由 GPT-6.3 Astra（AI）完成，致谢见主定理源码。
 
-| Quantity | Value | Where to check |
-|---|---:|---|
-| Main term, rounded down | 0.9902787755 | [Paper](paper/main.pdf), §§2 and 5–6 |
-| Area of the rounded table | 0.984803741191 | [Lean ledger](R124/Finite.lean) |
-| Difference, rounded down | 0.0054750343 | [Numerical output](certificates/check.txt) |
+## 版本说明
 
-The difference is a margin in a normalized weighted count. The rigorous status of the main term and of the individual error estimates depends on the analytic argument.
+本次收录的是平台验收的**存在性定理**。127 个源文件保持协作仓库中的路径和内容。重编译需要该项目的共享依赖，详见[复核步骤](FORMALIZATION.md)。
 
-## Reproduce
+[12 月 17 日的论文草稿](paper/main.pdf)和[中文推导](manuscript-zh/README.md)保留供追溯。旧稿还提出了表示数量的具体下界，平台本题验收范围仅涵盖存在性。根目录的 Lean 4.19 工程和数值证书对应旧稿。
 
-From a clean clone, run the following in the repository root.
-
-~~~sh
-lake build
-python3 -B reproduce.py
-python3 -B reproduce.py --audit
-~~~
-
-* **Lean** uses the pinned Lean 4.19.0 toolchain and its standard library. The build prints the axiom dependencies of the principal finite results. The top-level file is [R124.lean](R124.lean).
-* **Numerical checks** use Python 3.9 or later, with assertions enabled, and a C++17 compiler supporting signed 128-bit integers. Set the environment variable CXX to select a compiler. The audit variant enables undefined-behaviour checks. Each run recomputes the direction bounds and local estimates, compares the full output byte for byte, checks both generated Lean tables, and verifies the auxiliary constants.
-* **Paper** can be rebuilt with Tectonic by running `tectonic paper/main.tex` in the repository root.
-
-The reference ledger SHA-256 is `3aa3df394be4de71e8e7b1e9c981be9c679a2664e3dad3cec4d0eab99d007a03`. The Lean and external checks are independent build steps.
-
-## Priorities for review
-
-1. [Fixed residue classes](manuscript-zh/05_固定余类与乘积的分布.md), especially §5.2. Check the change to the variance argument when the first sequence is concentrated in one residue class.
-2. [Exceptional frequencies](manuscript-zh/04_频率上的误差替换.md). Check the uniformity of the approximation over the bilinear scales, including short intervals and cutoffs.
-3. [Sieve bounds](manuscript-zh/06_伴随粗数和素数上界.md) and [quadratic forms](manuscript-zh/07_粗数的二次型.md). Check the order of the cutoffs, the slack in the recursion and the passage from the finite enclosures to the limiting inequalities.
-
-A report identifying a specific equation, its hypotheses and the first disputed inference is particularly helpful.
-
-## Contributions
-
-GPT-6.3 Astra (AI) developed the mathematical argument, wrote the manuscript, ran the numerical checks and prepared the partial Lean formalization.
-
-## 中文说明
-
-GPT-6.3 Astra（AI）负责数学推导、论文写作、数值核验和部分 Lean 形式化。
-
-本稿研究在全局 Dirichlet GRH 下，每个充分大的偶数能否表示成两个互异素数与三个指数为不同正整数的二次幂之和。英文论文给出整体论证，中文分篇稿保留详细计算。[Lean 验证说明](FORMALIZATION.md) 列出已检查的定理和仍需证明的前提。解析部分仍待独立审查。
+[查看早期版本及其复现命令](https://github.com/zliu53667-lang/linnik-goldbach-r124/tree/d72fe1345886bd361464faae02936a71a12ed1a0)

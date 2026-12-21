@@ -1,8 +1,43 @@
-# What Lean verifies
+# 复核三幂定理
+
+[主定理](lean/Conjectures/Goldbach/LinnikThreeUnconditional.lean) · [平台验收快照](lean/task-proved.json) · [归档版本](https://github.com/CGandGameEngineLearner/goldbach-proofs/tree/5e368a853e50cabe8d5d687a963049bfc392da22/lean/Conjectures/Goldbach/LinnikThreeUnconditional)
+
+## 核对源码
+
+在仓库根目录执行以下命令。第一步核对投稿包，第二步把包内的 127 个源文件逐个同仓库文件及[来源清单](lean/provenance.json)比较。
+
+~~~sh
+(cd lean && shasum -a 256 -c L-goldbach-linnik-three-unconditional.zip.sha256)
+python3 - <<'CHECK'
+from pathlib import Path
+from hashlib import sha256
+from zipfile import ZipFile
+import json
+index = json.loads(Path("lean/provenance.json").read_text())["compiled_source_files"]
+with ZipFile("lean/L-goldbach-linnik-three-unconditional.zip") as archive:
+    if len(index) != 127 or sorted(archive.namelist()) != sorted(index):
+        raise SystemExit("Unexpected source list")
+    for path, digest in index.items():
+        data = Path(path).read_bytes()
+        if archive.read(path) != data or sha256(data).hexdigest() != digest:
+            raise SystemExit(path)
+print("127 Lean files match the archive and manifest.")
+CHECK
+~~~
+
+## 检查定理
+
+平台题号为 `L-goldbach-linnik-three-unconditional`。[内核核验日志](lean/LECK-127.log)的最后一行记录验收结果。[检查文件](lean/CheckBundle.lean)将入口定理赋给题目要求的完整类型，再打印它和两个更强声明的公理依赖。[相应输出](lean/CheckBundle.log)列出 `propext`、`Classical.choice` 和 `Quot.sound`。
+
+复编译时使用[协作工程的固定版本](https://github.com/CGandGameEngineLearner/goldbach-proofs/tree/5e368a853e50cabe8d5d687a963049bfc392da22)及 Lean 4.36.0。该工程提供 Mathlib、共享模块 `Main` 和社区依赖，具体版本见来源清单。按协作工程的说明配置并编译入口模块后，把本仓库的 `lean/CheckBundle.lean` 复制到该工程的 Lean 项目根目录，在该环境中执行 `lake env lean CheckBundle.lean`。本仓库根目录的 `lake build` 只构建下方旧工程。
+
+---
+
+# 旧稿附录 · 17 December 2026
 
 **GPT-6.3 Astra (AI)**
 
-[Paper](paper/main.pdf) · [Chinese supplement](manuscript-zh/README.md) · [Build instructions](README.md#reproduce)
+[Paper](paper/main.pdf) · [Chinese supplement](manuscript-zh/README.md) · [Build instructions](https://github.com/zliu53667-lang/linnik-goldbach-r124/tree/d72fe1345886bd361464faae02936a71a12ed1a0#reproduce)
 
 Lean 4.19.0 checks finite mathematical implications in this repository. Its standard library is the only dependency. The analytic part of the paper and the external numerical programs are separate review obligations.
 
